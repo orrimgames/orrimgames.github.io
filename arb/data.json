@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-11-29T12:10:42Z",
-  "ts": 1795954242.2136574,
-  "scan_seconds": 14.8,
+  "generated_at": "2026-11-29T12:15:35Z",
+  "ts": 1795954535.8619876,
+  "scan_seconds": 10.0,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 284 binary + 1702 multi | kalshi: 5000 events -> 75 binary + 4748 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 283 binary + 1703 multi | kalshi: 5000 events -> 75 binary + 4748 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -182,11 +182,11 @@
    "venue": "polymarket",
    "event": "Total commitments for the over.computer public sale on MetaDAO",
    "n_legs": 14,
-   "gross": 0.817,
-   "fees": 0.00180055,
-   "net": 0.8151994499999999,
-   "capital": 0.18480055,
-   "roi": 4.4112393063765225,
+   "gross": 0.8140000000000001,
+   "fees": 0.00182994,
+   "net": 0.81217006,
+   "capital": 0.18782994,
+   "roi": 4.323964858850512,
    "url": "https://polymarket.com/event/total-commitments-for-the-over-computer-public-sale-on-metadao",
    "neg_risk": false,
    "coverage": "14/14",
@@ -242,13 +242,13 @@
     },
     {
      "label": ">10M",
-     "ask": 0.007,
+     "ask": 0.011,
      "fee": 0.01,
      "token": "107518412783289712985512950898608910389613433685459890683835422046016662993730"
     },
     {
      "label": ">15M",
-     "ask": 0.006,
+     "ask": 0.005,
      "fee": 0.01,
      "token": "70268355176283926699129393829986546564943170519300444762316635329299517384734"
     },
@@ -2171,6 +2171,66 @@
    "event_slug": "world-cup-2030-location-of-final-20260805200159829"
   },
   {
+   "venue": "polymarket",
+   "event": "Brazil GDP Growth in Q3 2026 (QoQ)?",
+   "n_legs": 7,
+   "gross": 0.0050000000000000044,
+   "fees": 0.00660449,
+   "net": -0.0016044899999999957,
+   "capital": 1.00160449,
+   "roi": -0.0016019197358030969,
+   "url": "https://polymarket.com/event/brazil-gdp-growth-in-q3-2026-qoq",
+   "neg_risk": true,
+   "coverage": "7/7",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "<-0.3%",
+     "ask": 0.267,
+     "fee": 0.01,
+     "token": "89668175962268775579156032483300556241997798289086522152774179382532025370793"
+    },
+    {
+     "label": "-0.3% to -0.1%",
+     "ask": 0.5,
+     "fee": 0.01,
+     "token": "29718400685072615360997403613419270260186219262175158534115878273071750346230"
+    },
+    {
+     "label": "0.0% to 0.2%",
+     "ask": 0.058,
+     "fee": 0.01,
+     "token": "110441938068770825708421802822506161576294917755107482718557238867939280780665"
+    },
+    {
+     "label": "0.3% to 0.5%",
+     "ask": 0.038,
+     "fee": 0.01,
+     "token": "71376627309555980313428227425250764433978130157526652349384134099608771887584"
+    },
+    {
+     "label": "0.6% to 0.8%",
+     "ask": 0.077,
+     "fee": 0.01,
+     "token": "31858020118385387120319679964944793138631285152541174461944685201847614732637"
+    },
+    {
+     "label": "0.9% to 1.1%",
+     "ask": 0.05,
+     "fee": 0.01,
+     "token": "94117128565873872443024116890043399382523136073502005628867606058472404163763"
+    },
+    {
+     "label": "\u22651.2%",
+     "ask": 0.005,
+     "fee": 0.01,
+     "token": "36807767131790144274017675044659394180099819894648421429227546205759523909872"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "brazil-gdp-growth-in-q3-2026-qoq"
+  },
+  {
    "venue": "kalshi",
    "event": "Who will be the next President of the Federal Reserve Bank of Atlanta?",
    "n_legs": 5,
@@ -2265,60 +2325,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "spain-general-election-pnv-of-seats"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Which blocs will support the next Israeli government?",
-   "n_legs": 6,
-   "gross": 0.0020000000000000018,
-   "fees": 0.0303444,
-   "net": -0.0283444,
-   "capital": 1.0283444,
-   "roi": -0.027563139352924954,
-   "url": "https://polymarket.com/event/which-blocs-will-support-the-next-israeli-government",
-   "neg_risk": true,
-   "coverage": "6/6",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Change bloc + Haredim",
-     "ask": 0.051,
-     "fee": 0.05,
-     "token": "105555871562298188337654942351022122710040081774004265858449004595573664754657"
-    },
-    {
-     "label": "Change bloc + Arab parties",
-     "ask": 0.012,
-     "fee": 0.05,
-     "token": "100283121538287273885136819071711504857787661103411356120507509301457018781269"
-    },
-    {
-     "label": "Change bloc + Arab parties + Haredim",
-     "ask": 0.57,
-     "fee": 0.05,
-     "token": "96263321130163509106190194760498431304661958178904636985688834025899187664140"
-    },
-    {
-     "label": "Unity government",
-     "ask": 0.225,
-     "fee": 0.05,
-     "token": "33014181351885992244507498695848677015088282658018871998586133609611636775238"
-    },
-    {
-     "label": "Other",
-     "ask": 0.031,
-     "fee": 0.05,
-     "token": "105941985844253545680316676280801823778950758691401266795628626971378200953061"
-    },
-    {
-     "label": "No government formed",
-     "ask": 0.109,
-     "fee": 0.05,
-     "token": "90869347877765909475671583388598759455388280272992236816124362120521420749356"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-blocs-will-support-the-next-israeli-government"
   },
   {
    "venue": "kalshi",
