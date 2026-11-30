@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T22:30:37Z",
-  "ts": 1796077837.7146301,
-  "scan_seconds": 9.0,
+  "generated_at": "2026-11-30T22:35:46Z",
+  "ts": 1796078146.2777996,
+  "scan_seconds": 14.7,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 387 binary + 1564 multi | kalshi: 5000 events -> 74 binary + 4748 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 379 binary + 1573 multi | kalshi: 5000 events -> 74 binary + 4748 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -138,13 +138,61 @@
   },
   {
    "venue": "polymarket",
+   "event": "Which airlines will announce bankruptcy by December 31?",
+   "n_legs": 5,
+   "gross": 0.825,
+   "fees": 0.008421650000000001,
+   "net": 0.81657835,
+   "capital": 0.18342165,
+   "roi": 4.451919116418373,
+   "url": "https://polymarket.com/event/which-airlines-will-announce-bankruptcy-by-december-31",
+   "neg_risk": false,
+   "coverage": "5/5",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "JetBlue",
+     "ask": 0.026,
+     "fee": 0.05,
+     "token": "43189525341286428006037829166805362430553448919739594544321456027456468090013"
+    },
+    {
+     "label": "Frontier Airlines",
+     "ask": 0.04,
+     "fee": 0.05,
+     "token": "39391509171640834796560178345692346704872686982928443894110354152382935105727"
+    },
+    {
+     "label": "Allegiant",
+     "ask": 0.027,
+     "fee": 0.05,
+     "token": "94586216364474420202384812749147220324226476972551995934942954277338151848295"
+    },
+    {
+     "label": "American Airlines",
+     "ask": 0.051,
+     "fee": 0.05,
+     "token": "4389578737854318272860354599326450105358402190561789680537804211598990621504"
+    },
+    {
+     "label": "Alaska Airlines",
+     "ask": 0.031,
+     "fee": 0.05,
+     "token": "52380235690534955309187112828636447176248413524546658736228363369602832818316"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-airlines-will-announce-bankruptcy-by-december-31"
+  },
+  {
+   "venue": "polymarket",
    "event": "Who will Xi Jinping purge in 2026?",
    "n_legs": 9,
-   "gross": 0.821,
-   "fees": 0.00175213,
-   "net": 0.81924787,
-   "capital": 0.18075212999999998,
-   "roi": 4.532438262276633,
+   "gross": 0.813,
+   "fees": 0.00182845,
+   "net": 0.81117155,
+   "capital": 0.18882845,
+   "roi": 4.295812151188023,
    "url": "https://polymarket.com/event/who-will-xi-jinping-purge-in-2026",
    "neg_risk": false,
    "coverage": "9/9",
@@ -200,61 +248,13 @@
     },
     {
      "label": "Dong Jun",
-     "ask": 0.019,
+     "ask": 0.027,
      "fee": 0.01,
      "token": "94682101068932958799725513761285751302283930658061696701163765971507016646808"
     }
    ],
    "kind": "intra-event",
    "event_slug": "who-will-xi-jinping-purge-in-2026"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Which airlines will announce bankruptcy by December 31?",
-   "n_legs": 5,
-   "gross": 0.825,
-   "fees": 0.008421650000000001,
-   "net": 0.81657835,
-   "capital": 0.18342165,
-   "roi": 4.451919116418373,
-   "url": "https://polymarket.com/event/which-airlines-will-announce-bankruptcy-by-december-31",
-   "neg_risk": false,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "JetBlue",
-     "ask": 0.026,
-     "fee": 0.05,
-     "token": "43189525341286428006037829166805362430553448919739594544321456027456468090013"
-    },
-    {
-     "label": "Frontier Airlines",
-     "ask": 0.04,
-     "fee": 0.05,
-     "token": "39391509171640834796560178345692346704872686982928443894110354152382935105727"
-    },
-    {
-     "label": "Allegiant",
-     "ask": 0.027,
-     "fee": 0.05,
-     "token": "94586216364474420202384812749147220324226476972551995934942954277338151848295"
-    },
-    {
-     "label": "American Airlines",
-     "ask": 0.051,
-     "fee": 0.05,
-     "token": "4389578737854318272860354599326450105358402190561789680537804211598990621504"
-    },
-    {
-     "label": "Alaska Airlines",
-     "ask": 0.031,
-     "fee": 0.05,
-     "token": "52380235690534955309187112828636447176248413524546658736228363369602832818316"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-airlines-will-announce-bankruptcy-by-december-31"
   },
   {
    "venue": "polymarket",
@@ -524,11 +524,11 @@
    "venue": "polymarket",
    "event": "Next Google Gemini Pro Model: Arena Debut?",
    "n_legs": 6,
-   "gross": 0.746,
-   "fees": 0.0121067,
-   "net": 0.7338933,
-   "capital": 0.26610670000000003,
-   "roi": 2.7578911015769236,
+   "gross": 0.75,
+   "fees": 0.0119335,
+   "net": 0.7380665,
+   "capital": 0.2619335,
+   "roi": 2.8177629054702815,
    "url": "https://polymarket.com/event/next-google-gemini-pro-model-arena-debut",
    "neg_risk": false,
    "coverage": "6/6",
@@ -536,7 +536,7 @@
    "legs": [
     {
      "label": "1480+",
-     "ask": 0.034,
+     "ask": 0.044,
      "fee": 0.05,
      "token": "37228355403085489631690834179158267510372738945596020309386005794735726177993"
     },
@@ -566,7 +566,7 @@
     },
     {
      "label": "1470+",
-     "ask": 0.054,
+     "ask": 0.04,
      "fee": 0.05,
      "token": "98294806074299790213625887159464175881931188208288410936234193467702062160830"
     }
@@ -578,11 +578,11 @@
    "venue": "polymarket",
    "event": "Opensea FDV above ___ one day after launch?",
    "n_legs": 8,
-   "gross": 0.716,
-   "fees": 0.00272684,
-   "net": 0.71327316,
-   "capital": 0.28672684,
-   "roi": 2.487640013052144,
+   "gross": 0.718,
+   "fees": 0.00270862,
+   "net": 0.7152913799999999,
+   "capital": 0.28470861999999997,
+   "roi": 2.512362920378034,
    "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "8/8",
@@ -590,13 +590,13 @@
    "legs": [
     {
      "label": "$500M ",
-     "ask": 0.051,
+     "ask": 0.05,
      "fee": 0.01,
      "token": "42645635688384173938505005153732536262139883933750646945028210271328873690888"
     },
     {
      "label": "$1B",
-     "ask": 0.041,
+     "ask": 0.04,
      "fee": 0.01,
      "token": "55736535775539231856682158017890031261644294952589300517957218393676136917293"
     },
@@ -626,13 +626,13 @@
     },
     {
      "label": "$100M",
-     "ask": 0.039,
+     "ask": 0.04,
      "fee": 0.01,
      "token": "15390584632108771016450588704807221443840679092964759511537241445184106992060"
     },
     {
      "label": "$300M",
-     "ask": 0.038,
+     "ask": 0.037,
      "fee": 0.01,
      "token": "46636592743319383924405256772168587714503779223013840936712367884124732324660"
     }
@@ -762,67 +762,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "Ink FDV above ___ one day after launch?",
-   "n_legs": 6,
-   "gross": 0.698,
-   "fees": 0.0028308400000000003,
-   "net": 0.69516916,
-   "capital": 0.30483084,
-   "roi": 2.280507969600451,
-   "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$100M",
-     "ask": 0.086,
-     "fee": 0.01,
-     "token": "76031544377055892909634427325494065810670102278524674929544175839523888572965"
-    },
-    {
-     "label": "$500M ",
-     "ask": 0.05,
-     "fee": 0.01,
-     "token": "111038777903810500955184501816954346973829614534020117303301259782775956752807"
-    },
-    {
-     "label": "$1B",
-     "ask": 0.029,
-     "fee": 0.01,
-     "token": "1669403929476904842828383184875082532297077185996813535692439685266884704967"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.033,
-     "fee": 0.01,
-     "token": "28866225543465128139768756566484608339364822624537993610950548450652388284923"
-    },
-    {
-     "label": "$3B",
-     "ask": 0.023,
-     "fee": 0.01,
-     "token": "62836153256928133814009769001621857001861776619852327874384799258416226066078"
-    },
-    {
-     "label": "$250M",
-     "ask": 0.081,
-     "fee": 0.01,
-     "token": "49751776725733588244395184486412039518296526355814856771895286561834282437757"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "ink-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
    "event": "Felix FDV above ___ one day after launch?",
    "n_legs": 10,
-   "gross": 0.6970000000000001,
-   "fees": 0.0029080300000000003,
-   "net": 0.6940919700000001,
-   "capital": 0.30590803,
-   "roi": 2.268956359203778,
+   "gross": 0.7010000000000001,
+   "fees": 0.00287171,
+   "net": 0.6981282900000001,
+   "capital": 0.30187171,
+   "roi": 2.312665502838938,
    "url": "https://polymarket.com/event/felix-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "10/10",
@@ -884,13 +830,67 @@
     },
     {
      "label": "$25M",
-     "ask": 0.048,
+     "ask": 0.044,
      "fee": 0.01,
      "token": "36780688419748310429823834153895565417163369985387937312847203605971229642989"
     }
    ],
    "kind": "intra-event",
    "event_slug": "felix-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Ink FDV above ___ one day after launch?",
+   "n_legs": 6,
+   "gross": 0.698,
+   "fees": 0.0028308400000000003,
+   "net": 0.69516916,
+   "capital": 0.30483084,
+   "roi": 2.280507969600451,
+   "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$100M",
+     "ask": 0.086,
+     "fee": 0.01,
+     "token": "76031544377055892909634427325494065810670102278524674929544175839523888572965"
+    },
+    {
+     "label": "$500M ",
+     "ask": 0.05,
+     "fee": 0.01,
+     "token": "111038777903810500955184501816954346973829614534020117303301259782775956752807"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.029,
+     "fee": 0.01,
+     "token": "1669403929476904842828383184875082532297077185996813535692439685266884704967"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.033,
+     "fee": 0.01,
+     "token": "28866225543465128139768756566484608339364822624537993610950548450652388284923"
+    },
+    {
+     "label": "$3B",
+     "ask": 0.023,
+     "fee": 0.01,
+     "token": "62836153256928133814009769001621857001861776619852327874384799258416226066078"
+    },
+    {
+     "label": "$250M",
+     "ask": 0.081,
+     "fee": 0.01,
+     "token": "49751776725733588244395184486412039518296526355814856771895286561834282437757"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "ink-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -1046,11 +1046,11 @@
    "venue": "polymarket",
    "event": "Which countries will recognize Israel by December 31?",
    "n_legs": 16,
-   "gross": 0.605,
+   "gross": 0.604,
    "fees": 0.0,
-   "net": 0.605,
-   "capital": 0.395,
-   "roi": 1.5316455696202531,
+   "net": 0.604,
+   "capital": 0.396,
+   "roi": 1.525252525252525,
    "url": "https://polymarket.com/event/which-countries-will-recognize-israel-by-december-31",
    "neg_risk": false,
    "coverage": "16/16",
@@ -1130,7 +1130,7 @@
     },
     {
      "label": "Indonesia",
-     "ask": 0.028,
+     "ask": 0.029,
      "fee": 0.0,
      "token": "46467850666586016891017914548299567275100357929816009318356054834604477300488"
     },
@@ -1160,11 +1160,11 @@
    "venue": "polymarket",
    "event": "Reya FDV above ___ one day after launch?",
    "n_legs": 8,
-   "gross": 0.598,
-   "fees": 0.00379348,
-   "net": 0.59420652,
-   "capital": 0.40579348000000004,
-   "roi": 1.4643077064717744,
+   "gross": 0.599,
+   "fees": 0.00378445,
+   "net": 0.5952155499999999,
+   "capital": 0.40478445,
+   "roi": 1.4704506311939598,
    "url": "https://polymarket.com/event/reya-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "8/8",
@@ -1202,7 +1202,7 @@
     },
     {
      "label": "$400M",
-     "ask": 0.049,
+     "ask": 0.048,
      "fee": 0.01,
      "token": "73267706047103031036392501830346257031758527085670026582489921982591918498087"
     },
@@ -1256,11 +1256,11 @@
    "venue": "polymarket",
    "event": "What will Jensen Huang say during his GTC Washington, D.C. keynote?",
    "n_legs": 12,
-   "gross": 0.562,
-   "fees": 0.00420024,
-   "net": 0.5577997600000001,
-   "capital": 0.44220024,
-   "roi": 1.2614189445035129,
+   "gross": 0.5680000000000001,
+   "fees": 0.00414464,
+   "net": 0.56385536,
+   "capital": 0.43614464,
+   "roi": 1.2928173552700317,
    "url": "https://polymarket.com/event/what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote",
    "neg_risk": false,
    "coverage": "12/12",
@@ -1280,7 +1280,7 @@
     },
     {
      "label": "Apology",
-     "ask": 0.036,
+     "ask": 0.032,
      "fee": 0.01,
      "token": "30938541782228351912817964044283362662478936429277720063558536232730872327229"
     },
@@ -1316,7 +1316,7 @@
     },
     {
      "label": "Colette / Kress",
-     "ask": 0.043,
+     "ask": 0.041,
      "fee": 0.01,
      "token": "25549925588865511560408675319968535764022086998820929939529235413187650825409"
     },
@@ -1341,6 +1341,42 @@
    ],
    "kind": "intra-event",
    "event_slug": "what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Shapiro's Democratic nomination odds hit __ by December 31?",
+   "n_legs": 3,
+   "gross": 0.56,
+   "fees": 0.003654,
+   "net": 0.556346,
+   "capital": 0.443654,
+   "roi": 1.2540087545700027,
+   "url": "https://polymarket.com/event/shapiros-democratic-nomination-odds-hit-by-december-31",
+   "neg_risk": false,
+   "coverage": "3/3",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "\u2191 10%",
+     "ask": 0.07,
+     "fee": 0.01,
+     "token": "48377571788673959738159709190969809585459068150295922818803044639480095428089"
+    },
+    {
+     "label": "\u2191 8%",
+     "ask": 0.16,
+     "fee": 0.01,
+     "token": "73742136587988885314705549915139046700362558196778322252335422913659662223606"
+    },
+    {
+     "label": "\u2193 4%",
+     "ask": 0.21,
+     "fee": 0.01,
+     "token": "96854363939910901956581166918391596941789476564000058535269468639324575145238"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "shapiros-democratic-nomination-odds-hit-by-december-31"
   },
   {
    "venue": "polymarket",
@@ -1386,49 +1422,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "Shapiro's Democratic nomination odds hit __ by December 31?",
-   "n_legs": 3,
-   "gross": 0.48,
-   "fees": 0.0040539999999999994,
-   "net": 0.475946,
-   "capital": 0.524054,
-   "roi": 0.9082002999690871,
-   "url": "https://polymarket.com/event/shapiros-democratic-nomination-odds-hit-by-december-31",
-   "neg_risk": false,
-   "coverage": "3/3",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "\u2191 10%",
-     "ask": 0.07,
-     "fee": 0.01,
-     "token": "48377571788673959738159709190969809585459068150295922818803044639480095428089"
-    },
-    {
-     "label": "\u2191 8%",
-     "ask": 0.16,
-     "fee": 0.01,
-     "token": "73742136587988885314705549915139046700362558196778322252335422913659662223606"
-    },
-    {
-     "label": "\u2193 4%",
-     "ask": 0.29,
-     "fee": 0.01,
-     "token": "96854363939910901956581166918391596941789476564000058535269468639324575145238"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "shapiros-democratic-nomination-odds-hit-by-december-31"
-  },
-  {
-   "venue": "polymarket",
    "event": "Which banks will fail by end of 2026?",
    "n_legs": 19,
-   "gross": 0.469,
+   "gross": 0.46799999999999997,
    "fees": 0.0,
-   "net": 0.469,
-   "capital": 0.531,
-   "roi": 0.8832391713747645,
+   "net": 0.46799999999999997,
+   "capital": 0.532,
+   "roi": 0.8796992481203006,
    "url": "https://polymarket.com/event/which-banks-will-fail-by-end-of-2026",
    "neg_risk": false,
    "coverage": "19/19",
@@ -1514,7 +1514,7 @@
     },
     {
      "label": "BNY",
-     "ask": 0.031,
+     "ask": 0.037,
      "fee": 0.0,
      "token": "13812555616675601939269224526796444427521400990045363433787099193001274187756"
     },
@@ -1532,13 +1532,13 @@
     },
     {
      "label": "Lloyds",
-     "ask": 0.031,
+     "ask": 0.027,
      "fee": 0.0,
      "token": "93951640006004545114747906321790762616026434289530238715245617552466377275167"
     },
     {
      "label": "BMO",
-     "ask": 0.016,
+     "ask": 0.015,
      "fee": 0.0,
      "token": "59596027787048340831404902580965508429356912591806873277634572873919158636902"
     },
@@ -1556,11 +1556,11 @@
    "venue": "polymarket",
    "event": "Which countries will join the Mecca Agreement by December 31?",
    "n_legs": 16,
-   "gross": 0.363,
+   "gross": 0.357,
    "fees": 0.0,
-   "net": 0.363,
-   "capital": 0.637,
-   "roi": 0.5698587127158555,
+   "net": 0.357,
+   "capital": 0.643,
+   "roi": 0.5552099533437014,
    "url": "https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31",
    "neg_risk": false,
    "coverage": "16/16",
@@ -1640,7 +1640,7 @@
     },
     {
      "label": "Sudan",
-     "ask": 0.012,
+     "ask": 0.018,
      "fee": 0.0,
      "token": "48847075294473151203811807423695277375374561817292156832530999004995673404553"
     },
@@ -1670,11 +1670,11 @@
    "venue": "polymarket",
    "event": "What kind of product will OpenAI announce in 2026?",
    "n_legs": 10,
-   "gross": 0.37,
-   "fees": 0.0291183,
-   "net": 0.3408817,
-   "capital": 0.6591183,
-   "roi": 0.5171783274717149,
+   "gross": 0.373,
+   "fees": 0.02898525,
+   "net": 0.34401475,
+   "capital": 0.65598525,
+   "roi": 0.5244245202159652,
    "url": "https://polymarket.com/event/what-kind-of-product-will-openai-announce-in-2026",
    "neg_risk": false,
    "coverage": "10/10",
@@ -1718,7 +1718,7 @@
     },
     {
      "label": "Phone",
-     "ask": 0.058,
+     "ask": 0.055,
      "fee": 0.05,
      "token": "4967389004560237148087059097306936016483726557350463241288661442119258090198"
     },
@@ -1922,11 +1922,11 @@
    "venue": "polymarket",
    "event": "Who will be arrested before 2027?",
    "n_legs": 24,
-   "gross": 0.255,
-   "fees": 0.0070966300000000005,
-   "net": 0.24790337,
-   "capital": 0.75209663,
-   "roi": 0.3296163818736962,
+   "gross": 0.254,
+   "fees": 0.00710592,
+   "net": 0.24689408000000002,
+   "capital": 0.75310592,
+   "roi": 0.32783446981800385,
    "url": "https://polymarket.com/event/who-will-be-arrested-before-2027",
    "neg_risk": false,
    "coverage": "24/24",
@@ -2006,7 +2006,7 @@
     },
     {
      "label": "Candace Owens",
-     "ask": 0.035,
+     "ask": 0.036,
      "fee": 0.01,
      "token": "47264700355280111220763983503506940668039621201599440140931837330593348899023"
     },
@@ -2084,11 +2084,11 @@
    "venue": "polymarket",
    "event": "Highest 7-day average ship traffic through the Bab el-Mandeb Strait by December 31?",
    "n_legs": 6,
-   "gross": 0.21000000000000008,
-   "fees": 0.004376140000000001,
-   "net": 0.20562386000000007,
-   "capital": 0.7943761399999999,
-   "roi": 0.2588494916274803,
+   "gross": 0.19000000000000006,
+   "fees": 0.00434014,
+   "net": 0.18565986000000007,
+   "capital": 0.81434014,
+   "roi": 0.22798809843758908,
    "url": "https://polymarket.com/event/highest-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-by-december-31",
    "neg_risk": false,
    "coverage": "6/6",
@@ -2096,7 +2096,7 @@
    "legs": [
     {
      "label": "30+",
-     "ask": 0.58,
+     "ask": 0.6,
      "fee": 0.01,
      "token": "95987997600346006649009296459736635201104065235763466263194153781064533653409"
     },
@@ -2456,11 +2456,11 @@
    "venue": "polymarket",
    "event": "Will AOC announce a run for Senate or President before 2028?",
    "n_legs": 3,
-   "gross": 0.01100000000000001,
-   "fees": 0.00489939,
-   "net": 0.00610061000000001,
-   "capital": 0.9938993899999999,
-   "roi": 0.006138055885113291,
+   "gross": 0.014000000000000012,
+   "fees": 0.0048725999999999995,
+   "net": 0.009127400000000013,
+   "capital": 0.9908726,
+   "roi": 0.009211476833651484,
    "url": "https://polymarket.com/event/will-aoc-announce-a-run-for-senate-or-president-before-2028",
    "neg_risk": true,
    "coverage": "3/3",
@@ -2480,7 +2480,7 @@
     },
     {
      "label": "Neither",
-     "ask": 0.055,
+     "ask": 0.052,
      "fee": 0.01,
      "token": "112799546057799297735111252657882906927863187049799433450936336695222238039879"
     }
@@ -2492,11 +2492,11 @@
    "venue": "polymarket",
    "event": "Next Millennium Prize Problem an AI lab announces solved?",
    "n_legs": 6,
-   "gross": 0.03300000000000003,
-   "fees": 0.02942035,
-   "net": 0.003579650000000028,
-   "capital": 0.99642035,
-   "roi": 0.0035925099281643815,
+   "gross": 0.03200000000000003,
+   "fees": 0.029465,
+   "net": 0.002535000000000027,
+   "capital": 0.9974649999999999,
+   "roi": 0.0025414425568817223,
    "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
    "neg_risk": true,
    "coverage": "6/6",
@@ -2534,55 +2534,13 @@
     },
     {
      "label": "No solution by Dec 31, 2027",
-     "ask": 0.053,
+     "ask": 0.054,
      "fee": 0.05,
      "token": "30500546747312370672108002034406431538511288799914390408472695258565878727559"
     }
    ],
    "kind": "intra-event",
    "event_slug": "which-millennium-prize-problem-will-ai-solve-next"
-  },
-  {
-   "venue": "polymarket",
-   "event": "How many West Nile neuroinvasive disease cases will be reported among New York City residents in 2026?",
-   "n_legs": 4,
-   "gross": 0.0010000000000000009,
-   "fees": 0.0014152099999999996,
-   "net": -0.00041520999999999876,
-   "capital": 1.0004152099999999,
-   "roi": -0.0004150376722081213,
-   "url": "https://polymarket.com/event/west-nile-neuroinvasive-cases-nyc-2026-20260820104404",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Fewer than 20",
-     "ask": 0.029,
-     "fee": 0.01,
-     "token": "70979394732756244847125222197035760025467821854983233543261942708050338595699"
-    },
-    {
-     "label": "20 to 34",
-     "ask": 0.022,
-     "fee": 0.01,
-     "token": "44283750433616468198031892983591012070460688920686843774741002647050323088338"
-    },
-    {
-     "label": "35 to 49",
-     "ask": 0.925,
-     "fee": 0.01,
-     "token": "3856184513385696379073249510699919841151911073407662370597126855607949606559"
-    },
-    {
-     "label": "50 or more",
-     "ask": 0.023,
-     "fee": 0.01,
-     "token": "26142927526730059946219243966435981116406033880810747199010404595844188920358"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "west-nile-neuroinvasive-cases-nyc-2026-20260820104404"
   },
   {
    "venue": "kalshi",
