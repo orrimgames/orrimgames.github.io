@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T18:50:41Z",
-  "ts": 1796064641.9447076,
-  "scan_seconds": 12.9,
+  "generated_at": "2026-11-30T18:55:35Z",
+  "ts": 1796064935.9164534,
+  "scan_seconds": 10.5,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 354 binary + 1626 multi | kalshi: 5000 events -> 75 binary + 4748 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 357 binary + 1621 multi | kalshi: 5000 events -> 75 binary + 4748 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -1038,13 +1038,61 @@
   },
   {
    "venue": "polymarket",
+   "event": "Pro Football: Malik Willis 2026-27 Regular Season Passing Yards",
+   "n_legs": 5,
+   "gross": 0.696,
+   "fees": 0.0138805,
+   "net": 0.6821195,
+   "capital": 0.3178805,
+   "roi": 2.14583624978569,
+   "url": "https://polymarket.com/event/malik-willis-passing-yards-2026-27",
+   "neg_risk": false,
+   "coverage": "5/5",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "2,449.5+ passing yards",
+     "ask": 0.108,
+     "fee": 0.05,
+     "token": "4444038844854586754712619151350057033612516117059577394197040682947512392689"
+    },
+    {
+     "label": "2,699.5+ passing yards",
+     "ask": 0.11,
+     "fee": 0.05,
+     "token": "14961350932172055258521120825969875558684711159157454638000397212160950234553"
+    },
+    {
+     "label": "2,949.5+ passing yards",
+     "ask": 0.039,
+     "fee": 0.05,
+     "token": "77928580441106956130694790490985765027634814172020359348360093457749455435908"
+    },
+    {
+     "label": "3,199.5+ passing yards",
+     "ask": 0.024,
+     "fee": 0.05,
+     "token": "19420300806281922704291946720609486017558934813678359991321032024109273784917"
+    },
+    {
+     "label": "3,449.5+ passing yards",
+     "ask": 0.023,
+     "fee": 0.05,
+     "token": "109257690405729346073213887788108792595102091596100409653799853817403461026230"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "malik-willis-passing-yards-2026-27"
+  },
+  {
+   "venue": "polymarket",
    "event": "What will Jensen Huang say during his GTC Washington, D.C. keynote?",
    "n_legs": 12,
-   "gross": 0.688,
-   "fees": 0.00302592,
-   "net": 0.6849740799999999,
-   "capital": 0.31502592,
-   "roi": 2.1743419716066534,
+   "gross": 0.6739999999999999,
+   "fees": 0.00315484,
+   "net": 0.6708451599999999,
+   "capital": 0.32915484,
+   "roi": 2.038083839204673,
    "url": "https://polymarket.com/event/what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote",
    "neg_risk": false,
    "coverage": "12/12",
@@ -1094,13 +1142,13 @@
     },
     {
      "label": "Vera Rubin",
-     "ask": 0.024,
+     "ask": 0.023,
      "fee": 0.01,
      "token": "13767207797120899200628026966748977661456420393245049107928199403077785386167"
     },
     {
      "label": "Colette / Kress",
-     "ask": 0.031,
+     "ask": 0.046,
      "fee": 0.01,
      "token": "25549925588865511560408675319968535764022086998820929939529235413187650825409"
     },
@@ -1125,54 +1173,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Pro Football: Malik Willis 2026-27 Regular Season Passing Yards",
-   "n_legs": 5,
-   "gross": 0.696,
-   "fees": 0.0138805,
-   "net": 0.6821195,
-   "capital": 0.3178805,
-   "roi": 2.14583624978569,
-   "url": "https://polymarket.com/event/malik-willis-passing-yards-2026-27",
-   "neg_risk": false,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "2,449.5+ passing yards",
-     "ask": 0.108,
-     "fee": 0.05,
-     "token": "4444038844854586754712619151350057033612516117059577394197040682947512392689"
-    },
-    {
-     "label": "2,699.5+ passing yards",
-     "ask": 0.11,
-     "fee": 0.05,
-     "token": "14961350932172055258521120825969875558684711159157454638000397212160950234553"
-    },
-    {
-     "label": "2,949.5+ passing yards",
-     "ask": 0.039,
-     "fee": 0.05,
-     "token": "77928580441106956130694790490985765027634814172020359348360093457749455435908"
-    },
-    {
-     "label": "3,199.5+ passing yards",
-     "ask": 0.024,
-     "fee": 0.05,
-     "token": "19420300806281922704291946720609486017558934813678359991321032024109273784917"
-    },
-    {
-     "label": "3,449.5+ passing yards",
-     "ask": 0.023,
-     "fee": 0.05,
-     "token": "109257690405729346073213887788108792595102091596100409653799853817403461026230"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "malik-willis-passing-yards-2026-27"
   },
   {
    "venue": "polymarket",
@@ -2328,6 +2328,144 @@
   },
   {
    "venue": "polymarket",
+   "event": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
+   "n_legs": 20,
+   "gross": 0.121,
+   "fees": 0.04189455,
+   "net": 0.07910545,
+   "capital": 0.92089455,
+   "roi": 0.08590066039591612,
+   "url": "https://polymarket.com/event/pgl-major-singapore-2026-player-to-record-a-1v5-clutch",
+   "neg_risk": false,
+   "coverage": "20/20",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "ZywOo",
+     "ask": 0.052,
+     "fee": 0.05,
+     "token": "99227901190501579561957390362616777701286408452572252686946373601731147297702"
+    },
+    {
+     "label": "donk",
+     "ask": 0.048,
+     "fee": 0.05,
+     "token": "17345147351972146419134400165789143345324298248976329289312304733184446329415"
+    },
+    {
+     "label": "ropz",
+     "ask": 0.05,
+     "fee": 0.05,
+     "token": "33189299276725824835223096720184894437672327552283180983373366928453875067576"
+    },
+    {
+     "label": "m0NESY",
+     "ask": 0.05,
+     "fee": 0.05,
+     "token": "92977123607581555098034797666469445640454487028471665628152036844067106773929"
+    },
+    {
+     "label": "sh1ro",
+     "ask": 0.051,
+     "fee": 0.05,
+     "token": "11028952380987344531549406940175758975683655482243224852401773654463792963919"
+    },
+    {
+     "label": "molodoy",
+     "ask": 0.041,
+     "fee": 0.05,
+     "token": "24555614746766765965689199181814244390787009813312802613822339138392862187498"
+    },
+    {
+     "label": "flameZ",
+     "ask": 0.048,
+     "fee": 0.05,
+     "token": "35408499525480364432929926487065734102738661118828832425427510603910813361514"
+    },
+    {
+     "label": "frozen",
+     "ask": 0.013,
+     "fee": 0.05,
+     "token": "37933725724486287564853480656268568224165460661273733230156965485293861699124"
+    },
+    {
+     "label": "KSCERATO",
+     "ask": 0.051,
+     "fee": 0.05,
+     "token": "89455279416807622771666084079039994676096315246031821264103100837975228175412"
+    },
+    {
+     "label": "Spinx",
+     "ask": 0.05,
+     "fee": 0.05,
+     "token": "59925519003670036021791650265592748462575002750908881156469807550304164178379"
+    },
+    {
+     "label": "Twistzz",
+     "ask": 0.027,
+     "fee": 0.05,
+     "token": "56631710576421537724885008591676295552436404910212479277688237454052400777321"
+    },
+    {
+     "label": "mezii",
+     "ask": 0.057,
+     "fee": 0.05,
+     "token": "54129904924244797822085717658381339408735977727102829074413995978265442520198"
+    },
+    {
+     "label": "Senzu",
+     "ask": 0.02,
+     "fee": 0.05,
+     "token": "17489969665914085256782042208886907420684418385283368079782508502304515961861"
+    },
+    {
+     "label": "XANTARES",
+     "ask": 0.047,
+     "fee": 0.05,
+     "token": "107657222708186870512587751094639742259445635179474285855691526358100285654019"
+    },
+    {
+     "label": "YEKINDAR",
+     "ask": 0.05,
+     "fee": 0.05,
+     "token": "101337117776164090680448750537368113072696517777173712513711049804505493663425"
+    },
+    {
+     "label": "xertioN",
+     "ask": 0.042,
+     "fee": 0.05,
+     "token": "15534978460185845675931563181944565890833099543588345059295179181314580830685"
+    },
+    {
+     "label": "torzsi",
+     "ask": 0.05,
+     "fee": 0.05,
+     "token": "4733470175609053592434982098037995348218846410103489324621940200659848623280"
+    },
+    {
+     "label": "NiKo",
+     "ask": 0.05,
+     "fee": 0.05,
+     "token": "84828867600803442620648180242944033708754679348704306375706881899495274254161"
+    },
+    {
+     "label": "iM",
+     "ask": 0.037,
+     "fee": 0.05,
+     "token": "114565700445124596062444286812156586129950727036923792035013764790311708769930"
+    },
+    {
+     "label": "b1t",
+     "ask": 0.045,
+     "fee": 0.05,
+     "token": "87558103226015684478019538097237118145404414901938055810021096104334404708202"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "pgl-major-singapore-2026-player-to-record-a-1v5-clutch"
+  },
+  {
+   "venue": "polymarket",
    "event": "Which countries will Trump make new trade deals with before 2027?",
    "n_legs": 17,
    "gross": 0.06499999999999995,
@@ -2642,11 +2780,11 @@
    "venue": "polymarket",
    "event": "Next Millennium Prize Problem an AI lab announces solved?",
    "n_legs": 6,
-   "gross": 0.020000000000000018,
-   "fees": 0.028350300000000002,
-   "net": -0.008350299999999984,
-   "capital": 1.0083503,
-   "roi": -0.00828114991387416,
+   "gross": 0.019000000000000017,
+   "fees": 0.02839275,
+   "net": -0.009392749999999984,
+   "capital": 1.00939275,
+   "roi": -0.009305347200086373,
    "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
    "neg_risk": true,
    "coverage": "6/6",
@@ -2678,7 +2816,7 @@
     },
     {
      "label": "Yang-Mills",
-     "ask": 0.075,
+     "ask": 0.076,
      "fee": 0.05,
      "token": "87258957446167628400774072344996016047563723429033361753715807011875444523296"
     },
@@ -2739,48 +2877,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "KXNEXTATLFED-30JAN01"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Jon Ossoff 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.0050000000000000044,
-   "fees": 0.034023750000000005,
-   "net": -0.02902375,
-   "capital": 1.02902375,
-   "roi": -0.028205131319855352,
-   "url": "https://polymarket.com/event/jon-ossoff-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce Dem run before 2028",
-     "ask": 0.43,
-     "fee": 0.05,
-     "token": "60306148030895482485580510981141068620773392389347363126120039578639053820402"
-    },
-    {
-     "label": "Runs and loses Dem nomination",
-     "ask": 0.31,
-     "fee": 0.05,
-     "token": "81962063037136311319825555851326114589769415227056262300097445037712371048971"
-    },
-    {
-     "label": "Wins Dem nomination and loses general",
-     "ask": 0.105,
-     "fee": 0.05,
-     "token": "102391990815054456326370859536798011923430400934265263334794557778763920248241"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.15,
-     "fee": 0.05,
-     "token": "110099586904016531012124815900126602104872285210704410043997800838183931201887"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "jon-ossoff-2028-election-exact-outcome"
   },
   {
    "venue": "kalshi",
