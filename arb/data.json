@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T10:00:41Z",
-  "ts": 1796119241.6483307,
-  "scan_seconds": 9.5,
+  "generated_at": "2026-12-01T10:05:52Z",
+  "ts": 1796119552.1754494,
+  "scan_seconds": 11.8,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 443 binary + 1565 multi | kalshi: 5000 events -> 74 binary + 4744 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 441 binary + 1567 multi | kalshi: 5000 events -> 74 binary + 4744 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -16,42 +16,6 @@
  },
  "intra_binary": [],
  "intra_event": [
-  {
-   "venue": "polymarket",
-   "event": "Consensys IPO closing market cap above ___ ?",
-   "n_legs": 3,
-   "gross": 0.872,
-   "fees": 0.00122226,
-   "net": 0.87077774,
-   "capital": 0.12922226,
-   "roi": 6.738604788370052,
-   "url": "https://polymarket.com/event/consensys-ipo-closing-market-cap-above",
-   "neg_risk": false,
-   "coverage": "3/3",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$1B",
-     "ask": 0.037,
-     "fee": 0.01,
-     "token": "73186602572996399039512908758032713401027509740424057747695798608438369774367"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.034,
-     "fee": 0.01,
-     "token": "53431607780108312118529894316638730898056867191206531730181786369235995357233"
-    },
-    {
-     "label": "$3B",
-     "ask": 0.057,
-     "fee": 0.01,
-     "token": "100053070271083919715825174428042762682570047698117969561192721260051515162849"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "consensys-ipo-closing-market-cap-above"
-  },
   {
    "venue": "polymarket",
    "event": "Theo FDV above ___ one day after launch?",
@@ -93,6 +57,42 @@
    ],
    "kind": "intra-event",
    "event_slug": "theo-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Consensys IPO closing market cap above ___ ?",
+   "n_legs": 3,
+   "gross": 0.848,
+   "fees": 0.00142914,
+   "net": 0.8465708599999999,
+   "capital": 0.15342914,
+   "roi": 5.517666722240638,
+   "url": "https://polymarket.com/event/consensys-ipo-closing-market-cap-above",
+   "neg_risk": false,
+   "coverage": "3/3",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$1B",
+     "ask": 0.037,
+     "fee": 0.01,
+     "token": "73186602572996399039512908758032713401027509740424057747695798608438369774367"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.034,
+     "fee": 0.01,
+     "token": "53431607780108312118529894316638730898056867191206531730181786369235995357233"
+    },
+    {
+     "label": "$3B",
+     "ask": 0.081,
+     "fee": 0.01,
+     "token": "100053070271083919715825174428042762682570047698117969561192721260051515162849"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "consensys-ipo-closing-market-cap-above"
   },
   {
    "venue": "polymarket",
@@ -338,11 +338,11 @@
    "venue": "polymarket",
    "event": "Ostium FDV above ___ one day after launch?",
    "n_legs": 11,
-   "gross": 0.768,
-   "fees": 0.0022673199999999998,
-   "net": 0.76573268,
-   "capital": 0.23426732,
-   "roi": 3.268627822267314,
+   "gross": 0.769,
+   "fees": 0.00225767,
+   "net": 0.76674233,
+   "capital": 0.23325767,
+   "roi": 3.287104471205599,
    "url": "https://polymarket.com/event/ostium-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "11/11",
@@ -374,7 +374,7 @@
     },
     {
      "label": "$700M",
-     "ask": 0.018,
+     "ask": 0.017,
      "fee": 0.01,
      "token": "35129453318541121256752047793125409661628469584351486170287400640080920251765"
     },
@@ -806,11 +806,11 @@
    "venue": "polymarket",
    "event": "Opensea FDV above ___ one day after launch?",
    "n_legs": 8,
-   "gross": 0.72,
-   "fees": 0.00268922,
-   "net": 0.7173107799999999,
-   "capital": 0.28268921999999996,
-   "roi": 2.537453603642898,
+   "gross": 0.7210000000000001,
+   "fees": 0.00268011,
+   "net": 0.7183198900000001,
+   "capital": 0.28168011,
+   "roi": 2.5501264182266903,
    "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "8/8",
@@ -854,7 +854,7 @@
     },
     {
      "label": "$100M",
-     "ask": 0.045,
+     "ask": 0.044,
      "fee": 0.01,
      "token": "15390584632108771016450588704807221443840679092964759511537241445184106992060"
     },
@@ -1524,96 +1524,6 @@
   },
   {
    "venue": "polymarket",
-   "event": "What will Jensen Huang say during his GTC Washington, D.C. keynote?",
-   "n_legs": 12,
-   "gross": 0.554,
-   "fees": 0.0042711,
-   "net": 0.5497289000000001,
-   "capital": 0.45027110000000004,
-   "roi": 1.2208842628363226,
-   "url": "https://polymarket.com/event/what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote",
-   "neg_risk": false,
-   "coverage": "12/12",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "AI (30+ times)",
-     "ask": 0.039,
-     "fee": 0.01,
-     "token": "83949431767637580571219853544459825521632100381879988933859546510189998735717"
-    },
-    {
-     "label": "Million / Billion / Trillion (30+ times)",
-     "ask": 0.013,
-     "fee": 0.01,
-     "token": "6954260437125010119536076948848204199539974933189498695041082859041419798950"
-    },
-    {
-     "label": "Apology",
-     "ask": 0.042,
-     "fee": 0.01,
-     "token": "30938541782228351912817964044283362662478936429277720063558536232730872327229"
-    },
-    {
-     "label": "China / Chinese",
-     "ask": 0.04,
-     "fee": 0.01,
-     "token": "38538335650295177307274739060849998247776934264090034128744661764445924738507"
-    },
-    {
-     "label": "Trump",
-     "ask": 0.054,
-     "fee": 0.01,
-     "token": "897730198897484305474772703621707620766316859642044522237143809678662165831"
-    },
-    {
-     "label": "SI / Super Intelligence",
-     "ask": 0.05,
-     "fee": 0.01,
-     "token": "53886782680645116768249462019489873863668996000913657737027874583184148521591"
-    },
-    {
-     "label": "Blackwell",
-     "ask": 0.018,
-     "fee": 0.01,
-     "token": "99802186677679816330412041325552823192705561550175909225887494990444688512458"
-    },
-    {
-     "label": "Vera Rubin",
-     "ask": 0.051,
-     "fee": 0.01,
-     "token": "13767207797120899200628026966748977661456420393245049107928199403077785386167"
-    },
-    {
-     "label": "Colette / Kress",
-     "ask": 0.027,
-     "fee": 0.01,
-     "token": "25549925588865511560408675319968535764022086998820929939529235413187650825409"
-    },
-    {
-     "label": "Affair / Spy",
-     "ask": 0.029,
-     "fee": 0.01,
-     "token": "50714355329061058696510180239478253379981451905701044039778551755453293584159"
-    },
-    {
-     "label": "My Family",
-     "ask": 0.057,
-     "fee": 0.01,
-     "token": "69913363663539525572533198885113293060928629740922652417727491217355211580072"
-    },
-    {
-     "label": "Stock Market / 401K",
-     "ask": 0.026,
-     "fee": 0.01,
-     "token": "92687959874008977302656367271495781353411029126313067421859148692863211942702"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote"
-  },
-  {
-   "venue": "polymarket",
    "event": "Democratic 2028 presidential odds hit __ by December 31?",
    "n_legs": 4,
    "gross": 0.507,
@@ -1653,6 +1563,96 @@
    ],
    "kind": "intra-event",
    "event_slug": "democratic-2028-presidential-odds-hit-by-december-31"
+  },
+  {
+   "venue": "polymarket",
+   "event": "What will Jensen Huang say during his GTC Washington, D.C. keynote?",
+   "n_legs": 12,
+   "gross": 0.482,
+   "fees": 0.00486902,
+   "net": 0.47713098,
+   "capital": 0.52286902,
+   "roi": 0.9125248613888044,
+   "url": "https://polymarket.com/event/what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote",
+   "neg_risk": false,
+   "coverage": "12/12",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "AI (30+ times)",
+     "ask": 0.039,
+     "fee": 0.01,
+     "token": "83949431767637580571219853544459825521632100381879988933859546510189998735717"
+    },
+    {
+     "label": "Million / Billion / Trillion (30+ times)",
+     "ask": 0.013,
+     "fee": 0.01,
+     "token": "6954260437125010119536076948848204199539974933189498695041082859041419798950"
+    },
+    {
+     "label": "Apology",
+     "ask": 0.12,
+     "fee": 0.01,
+     "token": "30938541782228351912817964044283362662478936429277720063558536232730872327229"
+    },
+    {
+     "label": "China / Chinese",
+     "ask": 0.035,
+     "fee": 0.01,
+     "token": "38538335650295177307274739060849998247776934264090034128744661764445924738507"
+    },
+    {
+     "label": "Trump",
+     "ask": 0.054,
+     "fee": 0.01,
+     "token": "897730198897484305474772703621707620766316859642044522237143809678662165831"
+    },
+    {
+     "label": "SI / Super Intelligence",
+     "ask": 0.05,
+     "fee": 0.01,
+     "token": "53886782680645116768249462019489873863668996000913657737027874583184148521591"
+    },
+    {
+     "label": "Blackwell",
+     "ask": 0.018,
+     "fee": 0.01,
+     "token": "99802186677679816330412041325552823192705561550175909225887494990444688512458"
+    },
+    {
+     "label": "Vera Rubin",
+     "ask": 0.051,
+     "fee": 0.01,
+     "token": "13767207797120899200628026966748977661456420393245049107928199403077785386167"
+    },
+    {
+     "label": "Colette / Kress",
+     "ask": 0.026,
+     "fee": 0.01,
+     "token": "25549925588865511560408675319968535764022086998820929939529235413187650825409"
+    },
+    {
+     "label": "Affair / Spy",
+     "ask": 0.029,
+     "fee": 0.01,
+     "token": "50714355329061058696510180239478253379981451905701044039778551755453293584159"
+    },
+    {
+     "label": "My Family",
+     "ask": 0.057,
+     "fee": 0.01,
+     "token": "69913363663539525572533198885113293060928629740922652417727491217355211580072"
+    },
+    {
+     "label": "Stock Market / 401K",
+     "ask": 0.026,
+     "fee": 0.01,
+     "token": "92687959874008977302656367271495781353411029126313067421859148692863211942702"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote"
   },
   {
    "venue": "polymarket",
@@ -2360,11 +2360,11 @@
    "venue": "polymarket",
    "event": "Canadian unwrought aluminum duty rate on December 31, 2027?",
    "n_legs": 6,
-   "gross": 0.0010000000000000009,
-   "fees": 0.00690507,
-   "net": -0.005905069999999999,
-   "capital": 1.00590507,
-   "roi": -0.005870404848441611,
+   "gross": 0.0030000000000000027,
+   "fees": 0.0068874900000000005,
+   "net": -0.003887489999999998,
+   "capital": 1.00388749,
+   "roi": -0.0038724359439920877,
    "url": "https://polymarket.com/event/section-232-rate-on-canadian-primary-aluminum",
    "neg_risk": true,
    "coverage": "6/6",
@@ -2378,7 +2378,7 @@
     },
     {
      "label": ">0-20%",
-     "ask": 0.042,
+     "ask": 0.041,
      "fee": 0.01,
      "token": "73726593698413542358609855098857801039490785715753288353519853950382411068495"
     },
@@ -2396,7 +2396,7 @@
     },
     {
      "label": ">50%",
-     "ask": 0.08,
+     "ask": 0.079,
      "fee": 0.01,
      "token": "104219497979440208250500980708544282049453705486484799606331062579261441965722"
     },
@@ -2456,11 +2456,11 @@
    "venue": "polymarket",
    "event": "OpenAI IPO Closing Market Cap",
    "n_legs": 7,
-   "gross": 0.02400000000000002,
-   "fees": 0.0385936,
-   "net": -0.014593599999999977,
-   "capital": 1.0145936,
-   "roi": -0.014383690179003669,
+   "gross": 0.027000000000000024,
+   "fees": 0.03853285,
+   "net": -0.011532849999999976,
+   "capital": 1.01153285,
+   "roi": -0.01140135982731552,
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
    "neg_risk": true,
    "coverage": "7/7",
@@ -2504,7 +2504,7 @@
     },
     {
      "label": "No IPO by December 31, 2027",
-     "ask": 0.299,
+     "ask": 0.296,
      "fee": 0.05,
      "token": "65635846672230517938250725434521085140827228441803710554357924247471745513898"
     }
