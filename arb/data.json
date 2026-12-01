@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T07:15:40Z",
-  "ts": 1796109340.462777,
-  "scan_seconds": 13.3,
+  "generated_at": "2026-12-01T07:20:47Z",
+  "ts": 1796109647.363684,
+  "scan_seconds": 13.5,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 433 binary + 1575 multi | kalshi: 5000 events -> 74 binary + 4744 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 433 binary + 1580 multi | kalshi: 5000 events -> 74 binary + 4744 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -16,6 +16,42 @@
  },
  "intra_binary": [],
  "intra_event": [
+  {
+   "venue": "polymarket",
+   "event": "Consensys IPO closing market cap above ___ ?",
+   "n_legs": 3,
+   "gross": 0.869,
+   "fees": 0.0012487499999999999,
+   "net": 0.86775125,
+   "capital": 0.13224875,
+   "roi": 6.561508142799081,
+   "url": "https://polymarket.com/event/consensys-ipo-closing-market-cap-above",
+   "neg_risk": false,
+   "coverage": "3/3",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$1B",
+     "ask": 0.037,
+     "fee": 0.01,
+     "token": "73186602572996399039512908758032713401027509740424057747695798608438369774367"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.034,
+     "fee": 0.01,
+     "token": "53431607780108312118529894316638730898056867191206531730181786369235995357233"
+    },
+    {
+     "label": "$3B",
+     "ask": 0.06,
+     "fee": 0.01,
+     "token": "100053070271083919715825174428042762682570047698117969561192721260051515162849"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "consensys-ipo-closing-market-cap-above"
+  },
   {
    "venue": "polymarket",
    "event": "Theo FDV above ___ one day after launch?",
@@ -57,42 +93,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "theo-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Consensys IPO closing market cap above ___ ?",
-   "n_legs": 3,
-   "gross": 0.844,
-   "fees": 0.0014625,
-   "net": 0.8425374999999999,
-   "capital": 0.1574625,
-   "roi": 5.35071842502183,
-   "url": "https://polymarket.com/event/consensys-ipo-closing-market-cap-above",
-   "neg_risk": false,
-   "coverage": "3/3",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$1B",
-     "ask": 0.037,
-     "fee": 0.01,
-     "token": "73186602572996399039512908758032713401027509740424057747695798608438369774367"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.034,
-     "fee": 0.01,
-     "token": "53431607780108312118529894316638730898056867191206531730181786369235995357233"
-    },
-    {
-     "label": "$3B",
-     "ask": 0.085,
-     "fee": 0.01,
-     "token": "100053070271083919715825174428042762682570047698117969561192721260051515162849"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "consensys-ipo-closing-market-cap-above"
   },
   {
    "venue": "polymarket",
@@ -218,11 +218,11 @@
    "venue": "polymarket",
    "event": "StandX FDV above ___ one day after launch?",
    "n_legs": 11,
-   "gross": 0.796,
-   "fees": 0.00199666,
-   "net": 0.7940033400000001,
-   "capital": 0.20599666000000003,
-   "roi": 3.8544476400733876,
+   "gross": 0.7969999999999999,
+   "fees": 0.00198691,
+   "net": 0.79501309,
+   "capital": 0.20498691000000002,
+   "roi": 3.8783602816394467,
    "url": "https://polymarket.com/event/standx-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "11/11",
@@ -278,7 +278,7 @@
     },
     {
      "label": "$10B",
-     "ask": 0.013,
+     "ask": 0.012,
      "fee": 0.01,
      "token": "95534434999296497184506608723915109703063669617513491421335057715681127323952"
     },
@@ -338,11 +338,11 @@
    "venue": "polymarket",
    "event": "Ostium FDV above ___ one day after launch?",
    "n_legs": 11,
-   "gross": 0.768,
-   "fees": 0.00226708,
-   "net": 0.76573292,
-   "capital": 0.23426708000000002,
-   "roi": 3.2686321953558304,
+   "gross": 0.767,
+   "fees": 0.00227649,
+   "net": 0.76472351,
+   "capital": 0.23527649,
+   "roi": 3.2503184232304725,
    "url": "https://polymarket.com/event/ostium-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "11/11",
@@ -362,7 +362,7 @@
     },
     {
      "label": "$50M",
-     "ask": 0.029,
+     "ask": 0.03,
      "fee": 0.01,
      "token": "53992420100435277392856566453062156937173735686022755966612892390150121733037"
     },
@@ -546,60 +546,6 @@
   },
   {
    "venue": "polymarket",
-   "event": "What will be in a US-Iran deal in 2026?",
-   "n_legs": 6,
-   "gross": 0.748,
-   "fees": 0.0,
-   "net": 0.748,
-   "capital": 0.252,
-   "roi": 2.9682539682539684,
-   "url": "https://polymarket.com/event/what-will-be-in-a-us-iran-deal-in-2026-20260624150226501",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "1+ Year Enrichment Moratorium",
-     "ask": 0.05,
-     "fee": 0.0,
-     "token": "96459096350293979949150549694293228485495944927529905541533983606476871296950"
-    },
-    {
-     "label": "Uranium Enrichment % Cap (1+ Year)",
-     "ask": 0.035,
-     "fee": 0.0,
-     "token": "34121477552603842220562776406803032728334731986482841432311709319160089219357"
-    },
-    {
-     "label": "\u22645% Uranium Enrichment Cap (1+ Year)",
-     "ask": 0.04,
-     "fee": 0.0,
-     "token": "114245191503232465363315640409504870951153657459002191006584916453493620924528"
-    },
-    {
-     "label": "Iran Reconstruction Funding",
-     "ask": 0.06,
-     "fee": 0.0,
-     "token": "17306927942046812963523554047158683729350184908440966752162806116949623483484"
-    },
-    {
-     "label": "Dilution of Iran's Uranium",
-     "ask": 0.032,
-     "fee": 0.0,
-     "token": "32959319162469428241742931252794025673861016626327139344084864031443960739513"
-    },
-    {
-     "label": "Enriched Uranium Surrender",
-     "ask": 0.035,
-     "fee": 0.0,
-     "token": "91018615335730146607757681488229678302578412531919233895751415772249975890108"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "what-will-be-in-a-us-iran-deal-in-2026-20260624150226501"
-  },
-  {
-   "venue": "polymarket",
    "event": "Pacifica FDV above ___ one day after launch?",
    "n_legs": 9,
    "gross": 0.749,
@@ -672,13 +618,67 @@
   },
   {
    "venue": "polymarket",
+   "event": "What will be in a US-Iran deal in 2026?",
+   "n_legs": 6,
+   "gross": 0.744,
+   "fees": 0.0,
+   "net": 0.744,
+   "capital": 0.256,
+   "roi": 2.90625,
+   "url": "https://polymarket.com/event/what-will-be-in-a-us-iran-deal-in-2026-20260624150226501",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "1+ Year Enrichment Moratorium",
+     "ask": 0.05,
+     "fee": 0.0,
+     "token": "96459096350293979949150549694293228485495944927529905541533983606476871296950"
+    },
+    {
+     "label": "Uranium Enrichment % Cap (1+ Year)",
+     "ask": 0.035,
+     "fee": 0.0,
+     "token": "34121477552603842220562776406803032728334731986482841432311709319160089219357"
+    },
+    {
+     "label": "\u22645% Uranium Enrichment Cap (1+ Year)",
+     "ask": 0.04,
+     "fee": 0.0,
+     "token": "114245191503232465363315640409504870951153657459002191006584916453493620924528"
+    },
+    {
+     "label": "Iran Reconstruction Funding",
+     "ask": 0.06,
+     "fee": 0.0,
+     "token": "17306927942046812963523554047158683729350184908440966752162806116949623483484"
+    },
+    {
+     "label": "Dilution of Iran's Uranium",
+     "ask": 0.036,
+     "fee": 0.0,
+     "token": "32959319162469428241742931252794025673861016626327139344084864031443960739513"
+    },
+    {
+     "label": "Enriched Uranium Surrender",
+     "ask": 0.035,
+     "fee": 0.0,
+     "token": "91018615335730146607757681488229678302578412531919233895751415772249975890108"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "what-will-be-in-a-us-iran-deal-in-2026-20260624150226501"
+  },
+  {
+   "venue": "polymarket",
    "event": "Opensea FDV above ___ one day after launch?",
    "n_legs": 8,
-   "gross": 0.731,
-   "fees": 0.00258793,
-   "net": 0.72841207,
-   "capital": 0.27158793000000003,
-   "roi": 2.6820487567323035,
+   "gross": 0.733,
+   "fees": 0.0025695699999999998,
+   "net": 0.73043043,
+   "capital": 0.26956957000000004,
+   "roi": 2.7096175209983824,
    "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "8/8",
@@ -710,7 +710,7 @@
     },
     {
      "label": "$2B",
-     "ask": 0.039,
+     "ask": 0.038,
      "fee": 0.01,
      "token": "3783874556587832518151104525711027133710881159533628607061884012946071097261"
     },
@@ -722,7 +722,7 @@
     },
     {
      "label": "$100M",
-     "ask": 0.044,
+     "ask": 0.043,
      "fee": 0.01,
      "token": "15390584632108771016450588704807221443840679092964759511537241445184106992060"
     },
@@ -740,11 +740,11 @@
    "venue": "polymarket",
    "event": "Next Google Gemini Pro Model: Arena Debut?",
    "n_legs": 6,
-   "gross": 0.732,
-   "fees": 0.012732400000000001,
-   "net": 0.7192676,
-   "capital": 0.2807324,
-   "roi": 2.5621111065199456,
+   "gross": 0.738,
+   "fees": 0.0124649,
+   "net": 0.7255351,
+   "capital": 0.2744649,
+   "roi": 2.643453133715823,
    "url": "https://polymarket.com/event/next-google-gemini-pro-model-arena-debut",
    "neg_risk": false,
    "coverage": "6/6",
@@ -752,13 +752,13 @@
    "legs": [
     {
      "label": "1480+",
-     "ask": 0.035,
+     "ask": 0.034,
      "fee": 0.05,
      "token": "37228355403085489631690834179158267510372738945596020309386005794735726177993"
     },
     {
      "label": "1490+",
-     "ask": 0.055,
+     "ask": 0.056,
      "fee": 0.05,
      "token": "5717213777158991755851161671784735239176114853982045661511655513077951811855"
     },
@@ -776,13 +776,13 @@
     },
     {
      "label": "1495+",
-     "ask": 0.054,
+     "ask": 0.056,
      "fee": 0.05,
      "token": "69345073575565588242189194892772551592901292816376992431290469884395002800745"
     },
     {
      "label": "1470+",
-     "ask": 0.061,
+     "ask": 0.053,
      "fee": 0.05,
      "token": "98294806074299790213625887159464175881931188208288410936234193467702062160830"
     }
@@ -846,13 +846,91 @@
   },
   {
    "venue": "polymarket",
+   "event": "Who will the OpenAI spy be accused of working for in 2026?",
+   "n_legs": 10,
+   "gross": 0.7010000000000001,
+   "fees": 0.0028561899999999998,
+   "net": 0.69814381,
+   "capital": 0.30185618999999997,
+   "roi": 2.3128358242380256,
+   "url": "https://polymarket.com/event/who-will-the-openai-spy-be-accused-of-working-for-in-2026",
+   "neg_risk": false,
+   "coverage": "10/10",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Russia",
+     "ask": 0.033,
+     "fee": 0.01,
+     "token": "44868496129491280411024077159580088649533958699334036666288002722959613735331"
+    },
+    {
+     "label": "China",
+     "ask": 0.025,
+     "fee": 0.01,
+     "token": "42802056449071358258663262282487068999114125444259398061544529321548335502298"
+    },
+    {
+     "label": "Saudi Arabia",
+     "ask": 0.09,
+     "fee": 0.01,
+     "token": "112345700333939970454826666446586994004044018300857002847664696316487198751831"
+    },
+    {
+     "label": "Iran",
+     "ask": 0.02,
+     "fee": 0.01,
+     "token": "8703481464672920548266869476836175670753443809342521190318143047775069538374"
+    },
+    {
+     "label": "Israel",
+     "ask": 0.016,
+     "fee": 0.01,
+     "token": "115266134789969867587257770232314768422132703148047057986112788570965012131499"
+    },
+    {
+     "label": "North Korea",
+     "ask": 0.037,
+     "fee": 0.01,
+     "token": "60788168319200834803581869000464133345831463966583505175730480375287726393324"
+    },
+    {
+     "label": "Google",
+     "ask": 0.016,
+     "fee": 0.01,
+     "token": "17946667349111966006028221273946835159035303024712045381373049296869700783159"
+    },
+    {
+     "label": "Meta",
+     "ask": 0.022,
+     "fee": 0.01,
+     "token": "59350064047730331402439308587260002261246184903300066641664992810295390535693"
+    },
+    {
+     "label": "Anthropic",
+     "ask": 0.019,
+     "fee": 0.01,
+     "token": "5010596662998262093335623536039314308682366970978956399522419591470418073117"
+    },
+    {
+     "label": "SpaceXAI / Elon Musk",
+     "ask": 0.021,
+     "fee": 0.01,
+     "token": "114908666831638060742677427106010762452550906576340160776575093930042251241244"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "who-will-the-openai-spy-be-accused-of-working-for-in-2026"
+  },
+  {
+   "venue": "polymarket",
    "event": "Abstract FDV above ___ one day after launch?",
    "n_legs": 9,
-   "gross": 0.7,
-   "fees": 0.00289862,
-   "net": 0.69710138,
-   "capital": 0.30289862,
-   "roi": 2.3014346516336057,
+   "gross": 0.7010000000000001,
+   "fees": 0.00288925,
+   "net": 0.6981107500000001,
+   "capital": 0.30188925,
+   "roi": 2.3124730343992046,
    "url": "https://polymarket.com/event/abstract-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "9/9",
@@ -872,7 +950,7 @@
     },
     {
      "label": "$600M",
-     "ask": 0.032,
+     "ask": 0.031,
      "fee": 0.01,
      "token": "114879246777746957563854865580834381829941131829173907409108025551635398937381"
     },
@@ -915,84 +993,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "abstract-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Who will the OpenAI spy be accused of working for in 2026?",
-   "n_legs": 10,
-   "gross": 0.6990000000000001,
-   "fees": 0.00288287,
-   "net": 0.6961171300000001,
-   "capital": 0.30388286999999997,
-   "roi": 2.290741593956909,
-   "url": "https://polymarket.com/event/who-will-the-openai-spy-be-accused-of-working-for-in-2026",
-   "neg_risk": false,
-   "coverage": "10/10",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Russia",
-     "ask": 0.033,
-     "fee": 0.01,
-     "token": "44868496129491280411024077159580088649533958699334036666288002722959613735331"
-    },
-    {
-     "label": "China",
-     "ask": 0.025,
-     "fee": 0.01,
-     "token": "42802056449071358258663262282487068999114125444259398061544529321548335502298"
-    },
-    {
-     "label": "Saudi Arabia",
-     "ask": 0.08,
-     "fee": 0.01,
-     "token": "112345700333939970454826666446586994004044018300857002847664696316487198751831"
-    },
-    {
-     "label": "Iran",
-     "ask": 0.02,
-     "fee": 0.01,
-     "token": "8703481464672920548266869476836175670753443809342521190318143047775069538374"
-    },
-    {
-     "label": "Israel",
-     "ask": 0.016,
-     "fee": 0.01,
-     "token": "115266134789969867587257770232314768422132703148047057986112788570965012131499"
-    },
-    {
-     "label": "North Korea",
-     "ask": 0.049,
-     "fee": 0.01,
-     "token": "60788168319200834803581869000464133345831463966583505175730480375287726393324"
-    },
-    {
-     "label": "Google",
-     "ask": 0.016,
-     "fee": 0.01,
-     "token": "17946667349111966006028221273946835159035303024712045381373049296869700783159"
-    },
-    {
-     "label": "Meta",
-     "ask": 0.022,
-     "fee": 0.01,
-     "token": "59350064047730331402439308587260002261246184903300066641664992810295390535693"
-    },
-    {
-     "label": "Anthropic",
-     "ask": 0.019,
-     "fee": 0.01,
-     "token": "5010596662998262093335623536039314308682366970978956399522419591470418073117"
-    },
-    {
-     "label": "SpaceXAI / Elon Musk",
-     "ask": 0.021,
-     "fee": 0.01,
-     "token": "114908666831638060742677427106010762452550906576340160776575093930042251241244"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "who-will-the-openai-spy-be-accused-of-working-for-in-2026"
   },
   {
    "venue": "polymarket",
@@ -1088,11 +1088,11 @@
    "venue": "polymarket",
    "event": "Which countries will recognize Israel by December 31?",
    "n_legs": 16,
-   "gross": 0.641,
+   "gross": 0.642,
    "fees": 0.0,
-   "net": 0.641,
-   "capital": 0.359,
-   "roi": 1.785515320334262,
+   "net": 0.642,
+   "capital": 0.358,
+   "roi": 1.793296089385475,
    "url": "https://polymarket.com/event/which-countries-will-recognize-israel-by-december-31",
    "neg_risk": false,
    "coverage": "16/16",
@@ -1160,7 +1160,7 @@
     },
     {
      "label": "Kuwait",
-     "ask": 0.031,
+     "ask": 0.03,
      "fee": 0.0,
      "token": "6597567716906659210734412187060302708545871029155693646874836858425710157506"
     },
@@ -1202,11 +1202,11 @@
    "venue": "polymarket",
    "event": "Which Senators will vote for the Clarity Act?",
    "n_legs": 15,
-   "gross": 0.629,
-   "fees": 0.00358351,
-   "net": 0.62541649,
-   "capital": 0.37458351,
-   "roi": 1.6696316663806157,
+   "gross": 0.631,
+   "fees": 0.0035646299999999996,
+   "net": 0.62743537,
+   "capital": 0.37256463,
+   "roi": 1.6840980583690943,
    "url": "https://polymarket.com/event/which-senators-will-vote-for-the-clarity-act-20260729190926658",
    "neg_risk": false,
    "coverage": "15/15",
@@ -1238,7 +1238,7 @@
     },
     {
      "label": "Kirsten Gillibrand",
-     "ask": 0.029,
+     "ask": 0.027,
      "fee": 0.01,
      "token": "1297331976271599467920977419123411198075604661787023951471785552162240887068"
     },
@@ -1550,11 +1550,11 @@
    "venue": "polymarket",
    "event": "Democratic 2028 presidential odds hit __ by December 31?",
    "n_legs": 4,
-   "gross": 0.44400000000000006,
-   "fees": 0.00363606,
-   "net": 0.44036394000000006,
-   "capital": 0.55963606,
-   "roi": 0.7868755633795294,
+   "gross": 0.46799999999999997,
+   "fees": 0.00356758,
+   "net": 0.46443241999999996,
+   "capital": 0.53556758,
+   "roi": 0.8671779946052744,
    "url": "https://polymarket.com/event/democratic-2028-presidential-odds-hit-by-december-31",
    "neg_risk": false,
    "coverage": "4/4",
@@ -1562,13 +1562,13 @@
    "legs": [
     {
      "label": "\u2191 75%",
-     "ask": 0.046,
+     "ask": 0.042,
      "fee": 0.01,
      "token": "105489969050032233439143399445907130754224210317733613352298571274866380120323"
     },
     {
      "label": "\u2191 70%",
-     "ask": 0.43,
+     "ask": 0.41,
      "fee": 0.01,
      "token": "99924985459174807912905088098188460537077509259191979212811700892664044360760"
     },
@@ -1590,103 +1590,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "What will Jensen Huang say during his GTC Washington, D.C. keynote?",
-   "n_legs": 12,
-   "gross": 0.41100000000000003,
-   "fees": 0.00540615,
-   "net": 0.40559385000000003,
-   "capital": 0.59440615,
-   "roi": 0.6823513686727501,
-   "url": "https://polymarket.com/event/what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote",
-   "neg_risk": false,
-   "coverage": "12/12",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "AI (30+ times)",
-     "ask": 0.039,
-     "fee": 0.01,
-     "token": "83949431767637580571219853544459825521632100381879988933859546510189998735717"
-    },
-    {
-     "label": "Million / Billion / Trillion (30+ times)",
-     "ask": 0.016,
-     "fee": 0.01,
-     "token": "6954260437125010119536076948848204199539974933189498695041082859041419798950"
-    },
-    {
-     "label": "Apology",
-     "ask": 0.042,
-     "fee": 0.01,
-     "token": "30938541782228351912817964044283362662478936429277720063558536232730872327229"
-    },
-    {
-     "label": "China / Chinese",
-     "ask": 0.076,
-     "fee": 0.01,
-     "token": "38538335650295177307274739060849998247776934264090034128744661764445924738507"
-    },
-    {
-     "label": "Trump",
-     "ask": 0.043,
-     "fee": 0.01,
-     "token": "897730198897484305474772703621707620766316859642044522237143809678662165831"
-    },
-    {
-     "label": "SI / Super Intelligence",
-     "ask": 0.174,
-     "fee": 0.01,
-     "token": "53886782680645116768249462019489873863668996000913657737027874583184148521591"
-    },
-    {
-     "label": "Blackwell",
-     "ask": 0.03,
-     "fee": 0.01,
-     "token": "99802186677679816330412041325552823192705561550175909225887494990444688512458"
-    },
-    {
-     "label": "Vera Rubin",
-     "ask": 0.035,
-     "fee": 0.01,
-     "token": "13767207797120899200628026966748977661456420393245049107928199403077785386167"
-    },
-    {
-     "label": "Colette / Kress",
-     "ask": 0.029,
-     "fee": 0.01,
-     "token": "25549925588865511560408675319968535764022086998820929939529235413187650825409"
-    },
-    {
-     "label": "Affair / Spy",
-     "ask": 0.03,
-     "fee": 0.01,
-     "token": "50714355329061058696510180239478253379981451905701044039778551755453293584159"
-    },
-    {
-     "label": "My Family",
-     "ask": 0.049,
-     "fee": 0.01,
-     "token": "69913363663539525572533198885113293060928629740922652417727491217355211580072"
-    },
-    {
-     "label": "Stock Market / 401K",
-     "ask": 0.026,
-     "fee": 0.01,
-     "token": "92687959874008977302656367271495781353411029126313067421859148692863211942702"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote"
-  },
-  {
-   "venue": "polymarket",
    "event": "Pro Football: Dolphins 2026 Win Total",
    "n_legs": 5,
-   "gross": 0.42000000000000004,
-   "fees": 0.021630899999999998,
-   "net": 0.39836910000000003,
-   "capital": 0.6016309,
-   "roi": 0.6621486695580298,
+   "gross": 0.42500000000000004,
+   "fees": 0.021395149999999998,
+   "net": 0.40360485000000007,
+   "capital": 0.59639515,
+   "roi": 0.6767406643062072,
    "url": "https://polymarket.com/event/pro-football-miami-dolphins-2026-win-total",
    "neg_risk": false,
    "coverage": "5/5",
@@ -1718,13 +1628,103 @@
     },
     {
      "label": "6.5+ Wins",
-     "ask": 0.031,
+     "ask": 0.026,
      "fee": 0.05,
      "token": "94215037314751311741360173167825036703134504179986551807275033005576064340539"
     }
    ],
    "kind": "intra-event",
    "event_slug": "pro-football-miami-dolphins-2026-win-total"
+  },
+  {
+   "venue": "polymarket",
+   "event": "What will Jensen Huang say during his GTC Washington, D.C. keynote?",
+   "n_legs": 12,
+   "gross": 0.40900000000000003,
+   "fees": 0.00541335,
+   "net": 0.40358665000000005,
+   "capital": 0.59641335,
+   "roi": 0.6766894973092069,
+   "url": "https://polymarket.com/event/what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote",
+   "neg_risk": false,
+   "coverage": "12/12",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "AI (30+ times)",
+     "ask": 0.039,
+     "fee": 0.01,
+     "token": "83949431767637580571219853544459825521632100381879988933859546510189998735717"
+    },
+    {
+     "label": "Million / Billion / Trillion (30+ times)",
+     "ask": 0.016,
+     "fee": 0.01,
+     "token": "6954260437125010119536076948848204199539974933189498695041082859041419798950"
+    },
+    {
+     "label": "Apology",
+     "ask": 0.042,
+     "fee": 0.01,
+     "token": "30938541782228351912817964044283362662478936429277720063558536232730872327229"
+    },
+    {
+     "label": "China / Chinese",
+     "ask": 0.072,
+     "fee": 0.01,
+     "token": "38538335650295177307274739060849998247776934264090034128744661764445924738507"
+    },
+    {
+     "label": "Trump",
+     "ask": 0.043,
+     "fee": 0.01,
+     "token": "897730198897484305474772703621707620766316859642044522237143809678662165831"
+    },
+    {
+     "label": "SI / Super Intelligence",
+     "ask": 0.179,
+     "fee": 0.01,
+     "token": "53886782680645116768249462019489873863668996000913657737027874583184148521591"
+    },
+    {
+     "label": "Blackwell",
+     "ask": 0.028,
+     "fee": 0.01,
+     "token": "99802186677679816330412041325552823192705561550175909225887494990444688512458"
+    },
+    {
+     "label": "Vera Rubin",
+     "ask": 0.036,
+     "fee": 0.01,
+     "token": "13767207797120899200628026966748977661456420393245049107928199403077785386167"
+    },
+    {
+     "label": "Colette / Kress",
+     "ask": 0.029,
+     "fee": 0.01,
+     "token": "25549925588865511560408675319968535764022086998820929939529235413187650825409"
+    },
+    {
+     "label": "Affair / Spy",
+     "ask": 0.03,
+     "fee": 0.01,
+     "token": "50714355329061058696510180239478253379981451905701044039778551755453293584159"
+    },
+    {
+     "label": "My Family",
+     "ask": 0.05,
+     "fee": 0.01,
+     "token": "69913363663539525572533198885113293060928629740922652417727491217355211580072"
+    },
+    {
+     "label": "Stock Market / 401K",
+     "ask": 0.027,
+     "fee": 0.01,
+     "token": "92687959874008977302656367271495781353411029126313067421859148692863211942702"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote"
   },
   {
    "venue": "polymarket",
@@ -1776,127 +1776,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "Which countries will join the Mecca Agreement by December 31?",
-   "n_legs": 16,
-   "gross": 0.33899999999999997,
-   "fees": 0.0,
-   "net": 0.33899999999999997,
-   "capital": 0.661,
-   "roi": 0.51285930408472,
-   "url": "https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31",
-   "neg_risk": false,
-   "coverage": "16/16",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Iran",
-     "ask": 0.016,
-     "fee": 0.0,
-     "token": "69730672367665042323706027712231702873085206095159248399266773095635484054923"
-    },
-    {
-     "label": "Algeria",
-     "ask": 0.026,
-     "fee": 0.0,
-     "token": "50974238182199384071029064250793530135430791634851661143630699955272915675010"
-    },
-    {
-     "label": "Bahrain",
-     "ask": 0.037,
-     "fee": 0.0,
-     "token": "46140001548735860080644191659823542496232948108116043362874053701899358016210"
-    },
-    {
-     "label": "Egypt",
-     "ask": 0.089,
-     "fee": 0.0,
-     "token": "71394101186351864440570390726581579675331288558545561836324317116410400078757"
-    },
-    {
-     "label": "Iraq",
-     "ask": 0.027,
-     "fee": 0.0,
-     "token": "110677523290107798054853242994430438647909339951405354198536176294507931936506"
-    },
-    {
-     "label": "Jordan",
-     "ask": 0.059,
-     "fee": 0.0,
-     "token": "5846857265344990769603349188907191972125881612952512263034185660295288395166"
-    },
-    {
-     "label": "Kuwait",
-     "ask": 0.098,
-     "fee": 0.0,
-     "token": "88360002116463706956855461717863218906677039269312773374637265396371322592151"
-    },
-    {
-     "label": "Lebanon",
-     "ask": 0.04,
-     "fee": 0.0,
-     "token": "105889120528353629266000681364686789599810076927203056760790051419971695319422"
-    },
-    {
-     "label": "Morocco",
-     "ask": 0.039,
-     "fee": 0.0,
-     "token": "14427136089182583173491093930274666653959072554145261038627610168750977773293"
-    },
-    {
-     "label": "Oman",
-     "ask": 0.011,
-     "fee": 0.0,
-     "token": "95453953488191138775401856886658553327891676591131909091758223331730325581626"
-    },
-    {
-     "label": "Qatar",
-     "ask": 0.031,
-     "fee": 0.0,
-     "token": "74672712251238887391117977761107663473493368332822228550115427179991638350360"
-    },
-    {
-     "label": "Somalia",
-     "ask": 0.018,
-     "fee": 0.0,
-     "token": "88903081506798621276307159600058875772561360883686410545254104416655546187151"
-    },
-    {
-     "label": "Sudan",
-     "ask": 0.037,
-     "fee": 0.0,
-     "token": "48847075294473151203811807423695277375374561817292156832530999004995673404553"
-    },
-    {
-     "label": "Syria",
-     "ask": 0.07,
-     "fee": 0.0,
-     "token": "110423716205980586413454899479921466632109072455516873680195774458335273763038"
-    },
-    {
-     "label": "United Arab Emirates",
-     "ask": 0.03,
-     "fee": 0.0,
-     "token": "87694926298625575711211683655986875135626992755960555300408454969417733711546"
-    },
-    {
-     "label": "Yemen",
-     "ask": 0.033,
-     "fee": 0.0,
-     "token": "5708305540594522416472371370405611641520183458195646614651535696252023880651"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-countries-will-join-the-mecca-agreement-by-december-31"
-  },
-  {
-   "venue": "polymarket",
    "event": "What kind of product will OpenAI announce in 2026?",
    "n_legs": 10,
-   "gross": 0.355,
-   "fees": 0.02970655,
-   "net": 0.32529345,
-   "capital": 0.67470655,
-   "roi": 0.48212582195919096,
+   "gross": 0.362,
+   "fees": 0.0294155,
+   "net": 0.3325845,
+   "capital": 0.6674155,
+   "roi": 0.49831701541243795,
    "url": "https://polymarket.com/event/what-kind-of-product-will-openai-announce-in-2026",
    "neg_risk": false,
    "coverage": "10/10",
@@ -1940,7 +1826,7 @@
     },
     {
      "label": "Phone",
-     "ask": 0.072,
+     "ask": 0.065,
      "fee": 0.05,
      "token": "4967389004560237148087059097306936016483726557350463241288661442119258090198"
     },
@@ -1952,19 +1838,133 @@
     },
     {
      "label": "Head-mounted display",
-     "ask": 0.064,
+     "ask": 0.066,
      "fee": 0.05,
      "token": "24535511360909789070465577593343267401226583512825755634755701071660338255675"
     },
     {
      "label": "Computer (Laptop/Desktop)",
-     "ask": 0.121,
+     "ask": 0.119,
      "fee": 0.05,
      "token": "15596881315836367767699003429490212721537835348949574643253042524587080151396"
     }
    ],
    "kind": "intra-event",
    "event_slug": "what-kind-of-product-will-openai-announce-in-2026"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Which countries will join the Mecca Agreement by December 31?",
+   "n_legs": 16,
+   "gross": 0.32799999999999996,
+   "fees": 0.0,
+   "net": 0.32799999999999996,
+   "capital": 0.672,
+   "roi": 0.488095238095238,
+   "url": "https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31",
+   "neg_risk": false,
+   "coverage": "16/16",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Iran",
+     "ask": 0.016,
+     "fee": 0.0,
+     "token": "69730672367665042323706027712231702873085206095159248399266773095635484054923"
+    },
+    {
+     "label": "Algeria",
+     "ask": 0.026,
+     "fee": 0.0,
+     "token": "50974238182199384071029064250793530135430791634851661143630699955272915675010"
+    },
+    {
+     "label": "Bahrain",
+     "ask": 0.037,
+     "fee": 0.0,
+     "token": "46140001548735860080644191659823542496232948108116043362874053701899358016210"
+    },
+    {
+     "label": "Egypt",
+     "ask": 0.089,
+     "fee": 0.0,
+     "token": "71394101186351864440570390726581579675331288558545561836324317116410400078757"
+    },
+    {
+     "label": "Iraq",
+     "ask": 0.027,
+     "fee": 0.0,
+     "token": "110677523290107798054853242994430438647909339951405354198536176294507931936506"
+    },
+    {
+     "label": "Jordan",
+     "ask": 0.059,
+     "fee": 0.0,
+     "token": "5846857265344990769603349188907191972125881612952512263034185660295288395166"
+    },
+    {
+     "label": "Kuwait",
+     "ask": 0.097,
+     "fee": 0.0,
+     "token": "88360002116463706956855461717863218906677039269312773374637265396371322592151"
+    },
+    {
+     "label": "Lebanon",
+     "ask": 0.04,
+     "fee": 0.0,
+     "token": "105889120528353629266000681364686789599810076927203056760790051419971695319422"
+    },
+    {
+     "label": "Morocco",
+     "ask": 0.039,
+     "fee": 0.0,
+     "token": "14427136089182583173491093930274666653959072554145261038627610168750977773293"
+    },
+    {
+     "label": "Oman",
+     "ask": 0.011,
+     "fee": 0.0,
+     "token": "95453953488191138775401856886658553327891676591131909091758223331730325581626"
+    },
+    {
+     "label": "Qatar",
+     "ask": 0.031,
+     "fee": 0.0,
+     "token": "74672712251238887391117977761107663473493368332822228550115427179991638350360"
+    },
+    {
+     "label": "Somalia",
+     "ask": 0.018,
+     "fee": 0.0,
+     "token": "88903081506798621276307159600058875772561360883686410545254104416655546187151"
+    },
+    {
+     "label": "Sudan",
+     "ask": 0.049,
+     "fee": 0.0,
+     "token": "48847075294473151203811807423695277375374561817292156832530999004995673404553"
+    },
+    {
+     "label": "Syria",
+     "ask": 0.07,
+     "fee": 0.0,
+     "token": "110423716205980586413454899479921466632109072455516873680195774458335273763038"
+    },
+    {
+     "label": "United Arab Emirates",
+     "ask": 0.03,
+     "fee": 0.0,
+     "token": "87694926298625575711211683655986875135626992755960555300408454969417733711546"
+    },
+    {
+     "label": "Yemen",
+     "ask": 0.033,
+     "fee": 0.0,
+     "token": "5708305540594522416472371370405611641520183458195646614651535696252023880651"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-countries-will-join-the-mecca-agreement-by-december-31"
   },
   {
    "venue": "kalshi",
@@ -2018,11 +2018,11 @@
    "venue": "polymarket",
    "event": "What will the average monthly Ethereum gas price hit before 2027?",
    "n_legs": 6,
-   "gross": 0.30400000000000005,
-   "fees": 0.0059287,
-   "net": 0.29807130000000004,
-   "capital": 0.7019287,
-   "roi": 0.4246461214650435,
+   "gross": 0.2929999999999999,
+   "fees": 0.00601439,
+   "net": 0.28698560999999995,
+   "capital": 0.7130143900000001,
+   "roi": 0.4024962385401505,
    "url": "https://polymarket.com/event/what-will-the-average-monthly-ethereum-gas-price-hit-before-2027",
    "neg_risk": false,
    "coverage": "6/6",
@@ -2054,7 +2054,7 @@
     },
     {
      "label": "25 Gwei",
-     "ask": 0.105,
+     "ask": 0.116,
      "fee": 0.01,
      "token": "4948120852309116508091614170839376668966884700948989771484997808380844459394"
     },
@@ -2072,11 +2072,11 @@
    "venue": "polymarket",
    "event": "Who will be arrested before 2027?",
    "n_legs": 24,
-   "gross": 0.268,
-   "fees": 0.00698418,
-   "net": 0.26101582,
-   "capital": 0.73898418,
-   "roi": 0.35320894149587884,
+   "gross": 0.258,
+   "fees": 0.00706118,
+   "net": 0.25093882,
+   "capital": 0.74906118,
+   "roi": 0.33500443848925665,
    "url": "https://polymarket.com/event/who-will-be-arrested-before-2027",
    "neg_risk": false,
    "coverage": "24/24",
@@ -2096,7 +2096,7 @@
     },
     {
      "label": "John Brennan",
-     "ask": 0.11,
+     "ask": 0.12,
      "fee": 0.01,
      "token": "52237802307682603480730971326661128666830204155629238033804488082727873604632"
     },
@@ -2234,11 +2234,11 @@
    "venue": "polymarket",
    "event": "Highest 7-day average ship traffic through the Bab el-Mandeb Strait by December 31?",
    "n_legs": 6,
-   "gross": 0.20100000000000007,
-   "fees": 0.00435083,
-   "net": 0.19664917000000007,
-   "capital": 0.80335083,
-   "roi": 0.24478616646229154,
+   "gross": 0.20300000000000007,
+   "fees": 0.00433127,
+   "net": 0.19866873000000007,
+   "capital": 0.8013312699999999,
+   "roi": 0.247923346358367,
    "url": "https://polymarket.com/event/highest-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-by-december-31",
    "neg_risk": false,
    "coverage": "6/6",
@@ -2270,7 +2270,7 @@
     },
     {
      "label": "50+",
-     "ask": 0.012,
+     "ask": 0.01,
      "fee": 0.01,
      "token": "113863012176330157213459680192836069539469490310007019473124101324269572527064"
     },
@@ -2336,11 +2336,11 @@
    "venue": "polymarket",
    "event": "Which countries will Trump make new trade deals with before 2027?",
    "n_legs": 17,
-   "gross": 0.061999999999999944,
-   "fees": 0.00874154,
-   "net": 0.053258459999999945,
-   "capital": 0.9467415400000001,
-   "roi": 0.056254487365157695,
+   "gross": 0.06699999999999995,
+   "fees": 0.00869661,
+   "net": 0.05830338999999995,
+   "capital": 0.94169661,
+   "roi": 0.06191313569664432,
    "url": "https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
    "neg_risk": false,
    "coverage": "17/17",
@@ -2348,7 +2348,7 @@
    "legs": [
     {
      "label": "European Union",
-     "ask": 0.037,
+     "ask": 0.036,
      "fee": 0.01,
      "token": "85643922016628571811423193599335422336417285757760469578880701276782581332320"
     },
@@ -2360,7 +2360,7 @@
     },
     {
      "label": "Canada",
-     "ask": 0.046,
+     "ask": 0.044,
      "fee": 0.01,
      "token": "102464696003391217714853409558435064773297058359680732644027894289877676255047"
     },
@@ -2408,13 +2408,13 @@
     },
     {
      "label": "South Korea",
-     "ask": 0.033,
+     "ask": 0.032,
      "fee": 0.01,
      "token": "37480061466688501596287441287412956096859286916194283564307593928320601178597"
     },
     {
      "label": "Israel",
-     "ask": 0.095,
+     "ask": 0.094,
      "fee": 0.01,
      "token": "13259153085399028359800260604087065927199218317292556631670408353753173925540"
     },
@@ -2558,11 +2558,11 @@
    "venue": "polymarket",
    "event": "World Cup 2030: Location of Final",
    "n_legs": 5,
-   "gross": 0.04799999999999993,
-   "fees": 0.0229499,
-   "net": 0.025050099999999933,
-   "capital": 0.9749499,
-   "roi": 0.025693730518870694,
+   "gross": 0.04699999999999993,
+   "fees": 0.022988750000000002,
+   "net": 0.02401124999999993,
+   "capital": 0.9759887500000001,
+   "roi": 0.024601974151853622,
    "url": "https://polymarket.com/event/world-cup-2030-location-of-final-20260805200159829",
    "neg_risk": true,
    "coverage": "5/5",
@@ -2588,7 +2588,7 @@
     },
     {
      "label": "Moroccan city",
-     "ask": 0.111,
+     "ask": 0.112,
      "fee": 0.05,
      "token": "55750867760304570135207227544961791115162053420892192977073686169020985193448"
     },
@@ -2601,6 +2601,66 @@
    ],
    "kind": "intra-event",
    "event_slug": "world-cup-2030-location-of-final-20260805200159829"
+  },
+  {
+   "venue": "polymarket",
+   "event": "OpenAI IPO Closing Market Cap",
+   "n_legs": 7,
+   "gross": 0.041999999999999926,
+   "fees": 0.038041200000000004,
+   "net": 0.003958799999999922,
+   "capital": 0.9960412000000001,
+   "roi": 0.003974534386730109,
+   "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
+   "neg_risk": true,
+   "coverage": "7/7",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "<500B",
+     "ask": 0.02,
+     "fee": 0.05,
+     "token": "114601374514602363994953134090498854694942144165145373434165375925420011593489"
+    },
+    {
+     "label": "500\u2013750B",
+     "ask": 0.035,
+     "fee": 0.05,
+     "token": "16431849415858885456221049616384331828049053247914187859344012689995986679551"
+    },
+    {
+     "label": "750B\u20131T",
+     "ask": 0.043,
+     "fee": 0.05,
+     "token": "71303623632029515181354276809222039562821444106606211512380907216622852730173"
+    },
+    {
+     "label": "1T\u20131.25T",
+     "ask": 0.15,
+     "fee": 0.05,
+     "token": "52275706593137793319318925926177756496204385627147209958254016456013188034724"
+    },
+    {
+     "label": "1.25T\u20131.5T",
+     "ask": 0.2,
+     "fee": 0.05,
+     "token": "9526007795082902399258386938460641599054284632702846609175989239215244504833"
+    },
+    {
+     "label": "1.5T+",
+     "ask": 0.231,
+     "fee": 0.05,
+     "token": "63793996707762588429087893110546889766612541662978180322747690538629665518484"
+    },
+    {
+     "label": "No IPO by December 31, 2027",
+     "ask": 0.279,
+     "fee": 0.05,
+     "token": "65635846672230517938250725434521085140827228441803710554357924247471745513898"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "openai-ipo-closing-market-cap-554"
   },
   {
    "venue": "polymarket",
@@ -2645,60 +2705,6 @@
    "event_slug": "andy-beshear-2028-election-exact-outcome"
   },
   {
-   "venue": "polymarket",
-   "event": "Next Millennium Prize Problem an AI lab announces solved?",
-   "n_legs": 6,
-   "gross": 0.0050000000000000044,
-   "fees": 0.030652750000000003,
-   "net": -0.02565275,
-   "capital": 1.02565275,
-   "roi": -0.02501114534134482,
-   "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-   "neg_risk": true,
-   "coverage": "6/6",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Birch and Swinnerton-Dyer",
-     "ask": 0.107,
-     "fee": 0.05,
-     "token": "45002854920632205842375008701834494919687123999359447430484085567728548529599"
-    },
-    {
-     "label": "Hodge Conjecture",
-     "ask": 0.07,
-     "fee": 0.05,
-     "token": "2476725205019729631424404750329035688450353560388947855064478812097488396326"
-    },
-    {
-     "label": "P versus NP",
-     "ask": 0.078,
-     "fee": 0.05,
-     "token": "42350636821320607409137206631220344948522585860907233938867086058208067378263"
-    },
-    {
-     "label": "Riemann Hypothesis",
-     "ask": 0.59,
-     "fee": 0.05,
-     "token": "86049549412527110401342651601582558086024426696929817872551303258295908746274"
-    },
-    {
-     "label": "Yang-Mills",
-     "ask": 0.084,
-     "fee": 0.05,
-     "token": "87258957446167628400774072344996016047563723429033361753715807011875444523296"
-    },
-    {
-     "label": "No solution by Dec 31, 2027",
-     "ask": 0.066,
-     "fee": 0.05,
-     "token": "30500546747312370672108002034406431538511288799914390408472695258565878727559"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-millennium-prize-problem-will-ai-solve-next"
-  },
-  {
    "venue": "kalshi",
    "event": "Will Deel or Rippling IPO first?",
    "n_legs": 2,
@@ -2730,63 +2736,57 @@
   },
   {
    "venue": "polymarket",
-   "event": "OpenAI IPO Closing Market Cap",
-   "n_legs": 7,
-   "gross": 0.006000000000000005,
-   "fees": 0.03930070000000001,
-   "net": -0.0333007,
-   "capital": 1.0333007,
-   "roi": -0.032227501636261355,
-   "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
+   "event": "Next Millennium Prize Problem an AI lab announces solved?",
+   "n_legs": 6,
+   "gross": 0.0030000000000000027,
+   "fees": 0.03302835,
+   "net": -0.030028349999999995,
+   "capital": 1.03002835,
+   "roi": -0.02915293545075725,
+   "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
    "neg_risk": true,
-   "coverage": "7/7",
+   "coverage": "6/6",
    "tier": 1,
    "legs": [
     {
-     "label": "<500B",
-     "ask": 0.02,
+     "label": "Birch and Swinnerton-Dyer",
+     "ask": 0.116,
      "fee": 0.05,
-     "token": "114601374514602363994953134090498854694942144165145373434165375925420011593489"
+     "token": "45002854920632205842375008701834494919687123999359447430484085567728548529599"
     },
     {
-     "label": "500\u2013750B",
-     "ask": 0.034,
+     "label": "Hodge Conjecture",
+     "ask": 0.089,
      "fee": 0.05,
-     "token": "16431849415858885456221049616384331828049053247914187859344012689995986679551"
+     "token": "2476725205019729631424404750329035688450353560388947855064478812097488396326"
     },
     {
-     "label": "750B\u20131T",
-     "ask": 0.043,
+     "label": "P versus NP",
+     "ask": 0.094,
      "fee": 0.05,
-     "token": "71303623632029515181354276809222039562821444106606211512380907216622852730173"
+     "token": "42350636821320607409137206631220344948522585860907233938867086058208067378263"
     },
     {
-     "label": "1T\u20131.25T",
-     "ask": 0.207,
+     "label": "Riemann Hypothesis",
+     "ask": 0.542,
      "fee": 0.05,
-     "token": "52275706593137793319318925926177756496204385627147209958254016456013188034724"
+     "token": "86049549412527110401342651601582558086024426696929817872551303258295908746274"
     },
     {
-     "label": "1.25T\u20131.5T",
-     "ask": 0.2,
+     "label": "Yang-Mills",
+     "ask": 0.09,
      "fee": 0.05,
-     "token": "9526007795082902399258386938460641599054284632702846609175989239215244504833"
+     "token": "87258957446167628400774072344996016047563723429033361753715807011875444523296"
     },
     {
-     "label": "1.5T+",
-     "ask": 0.216,
+     "label": "No solution by Dec 31, 2027",
+     "ask": 0.066,
      "fee": 0.05,
-     "token": "63793996707762588429087893110546889766612541662978180322747690538629665518484"
-    },
-    {
-     "label": "No IPO by December 31, 2027",
-     "ask": 0.274,
-     "fee": 0.05,
-     "token": "65635846672230517938250725434521085140827228441803710554357924247471745513898"
+     "token": "30500546747312370672108002034406431538511288799914390408472695258565878727559"
     }
    ],
    "kind": "intra-event",
-   "event_slug": "openai-ipo-closing-market-cap-554"
+   "event_slug": "which-millennium-prize-problem-will-ai-solve-next"
   },
   {
    "venue": "kalshi",
