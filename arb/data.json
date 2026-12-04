@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T14:35:52Z",
-  "ts": 1796394952.61725,
-  "scan_seconds": 18.1,
+  "generated_at": "2026-12-04T14:40:43Z",
+  "ts": 1796395243.3384504,
+  "scan_seconds": 12.2,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 287 binary + 1709 multi | kalshi: 5000 events -> 76 binary + 4741 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 292 binary + 1702 multi | kalshi: 5000 events -> 76 binary + 4741 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -126,6 +126,66 @@
   },
   {
    "venue": "polymarket",
+   "event": "Hyperbeat FDV above ___ one day after launch?",
+   "n_legs": 7,
+   "gross": 0.843,
+   "fees": 0.00152881,
+   "net": 0.8414711899999999,
+   "capital": 0.15852881,
+   "roi": 5.308001681208608,
+   "url": "https://polymarket.com/event/hyperbeat-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "7/7",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$10M",
+     "ask": 0.043,
+     "fee": 0.01,
+     "token": "65772851380363633379843416003553027491065910788009103002723487076614331531636"
+    },
+    {
+     "label": "$25M",
+     "ask": 0.013,
+     "fee": 0.01,
+     "token": "44037677528734997694595756236271521523823950190281601825184634217232352709386"
+    },
+    {
+     "label": "$50M",
+     "ask": 0.024,
+     "fee": 0.01,
+     "token": "69626151402846862779475550621233927524301107136544704332168040527442555586381"
+    },
+    {
+     "label": "$100M",
+     "ask": 0.024,
+     "fee": 0.01,
+     "token": "44218778953311166567287576054706650870870860822782747210216967205350297025914"
+    },
+    {
+     "label": "$200M",
+     "ask": 0.018,
+     "fee": 0.01,
+     "token": "12147714868577836886827219552791323325997760841002341170284163045474593490040"
+    },
+    {
+     "label": "$300M",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "105229225195694729109884261853015401461641813901578857476254639437552892601636"
+    },
+    {
+     "label": "$400M",
+     "ask": 0.02,
+     "fee": 0.01,
+     "token": "103684453972705941469792804949063651735729099530727127928334326095782955282758"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "hyperbeat-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
    "event": "What will be in a US-Iran deal in 2026?",
    "n_legs": 6,
    "gross": 0.841,
@@ -177,66 +237,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "what-will-be-in-a-us-iran-deal-in-2026-20260624150226501"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Hyperbeat FDV above ___ one day after launch?",
-   "n_legs": 7,
-   "gross": 0.842,
-   "fees": 0.00153832,
-   "net": 0.84046168,
-   "capital": 0.15953832,
-   "roi": 5.268086563779786,
-   "url": "https://polymarket.com/event/hyperbeat-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "7/7",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$10M",
-     "ask": 0.043,
-     "fee": 0.01,
-     "token": "65772851380363633379843416003553027491065910788009103002723487076614331531636"
-    },
-    {
-     "label": "$25M",
-     "ask": 0.013,
-     "fee": 0.01,
-     "token": "44037677528734997694595756236271521523823950190281601825184634217232352709386"
-    },
-    {
-     "label": "$50M",
-     "ask": 0.024,
-     "fee": 0.01,
-     "token": "69626151402846862779475550621233927524301107136544704332168040527442555586381"
-    },
-    {
-     "label": "$100M",
-     "ask": 0.025,
-     "fee": 0.01,
-     "token": "44218778953311166567287576054706650870870860822782747210216967205350297025914"
-    },
-    {
-     "label": "$200M",
-     "ask": 0.018,
-     "fee": 0.01,
-     "token": "12147714868577836886827219552791323325997760841002341170284163045474593490040"
-    },
-    {
-     "label": "$300M",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "105229225195694729109884261853015401461641813901578857476254639437552892601636"
-    },
-    {
-     "label": "$400M",
-     "ask": 0.02,
-     "fee": 0.01,
-     "token": "103684453972705941469792804949063651735729099530727127928334326095782955282758"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "hyperbeat-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -344,11 +344,11 @@
    "venue": "polymarket",
    "event": "Ostium FDV above ___ one day after launch?",
    "n_legs": 11,
-   "gross": 0.817,
-   "fees": 0.0017970100000000001,
-   "net": 0.81520299,
-   "capital": 0.18479700999999998,
-   "roi": 4.411342964910525,
+   "gross": 0.812,
+   "fees": 0.00184536,
+   "net": 0.81015464,
+   "capital": 0.18984536,
+   "roi": 4.267445040531936,
    "url": "https://polymarket.com/event/ostium-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "11/11",
@@ -380,7 +380,7 @@
     },
     {
      "label": "$700M",
-     "ask": 0.014,
+     "ask": 0.019,
      "fee": 0.01,
      "token": "35129453318541121256752047793125409661628469584351486170287400640080920251765"
     },
@@ -510,67 +510,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "\"Violent Night 2\" Rotten Tomatoes Score?",
-   "n_legs": 6,
-   "gross": 0.756,
-   "fees": 0.00224888,
-   "net": 0.75375112,
-   "capital": 0.24624888,
-   "roi": 3.060932175610301,
-   "url": "https://polymarket.com/event/violent-night-2-rotten-tomatoes-score-20261207",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "50+",
-     "ask": 0.125,
-     "fee": 0.01,
-     "token": "80300070770916229716405981758538525738719074556705402640201397076932625556570"
-    },
-    {
-     "label": "55+",
-     "ask": 0.042,
-     "fee": 0.01,
-     "token": "12164147613620620413994829000746689440557118852842423812018596559313889908142"
-    },
-    {
-     "label": "60+",
-     "ask": 0.032,
-     "fee": 0.01,
-     "token": "76381735728717033762997749569577772635914331518405977217912818703624747315334"
-    },
-    {
-     "label": "65+",
-     "ask": 0.017,
-     "fee": 0.01,
-     "token": "19270855231970535445492638332428953794575333115022198660586502914664947472880"
-    },
-    {
-     "label": "70+",
-     "ask": 0.017,
-     "fee": 0.01,
-     "token": "68062375087406857019294796745788805975669420303925157823522567672985149158360"
-    },
-    {
-     "label": "75+",
-     "ask": 0.011,
-     "fee": 0.01,
-     "token": "3671082639035071914959592612664151257267126926889254055789399319196215826473"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "violent-night-2-rotten-tomatoes-score-20261207"
-  },
-  {
-   "venue": "polymarket",
    "event": "Felix FDV above ___ one day after launch?",
    "n_legs": 10,
-   "gross": 0.749,
-   "fees": 0.00243097,
-   "net": 0.74656903,
-   "capital": 0.25343097,
-   "roi": 2.945847660212957,
+   "gross": 0.743,
+   "fees": 0.00248833,
+   "net": 0.74051167,
+   "capital": 0.25948833,
+   "roi": 2.85373785402989,
    "url": "https://polymarket.com/event/felix-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "10/10",
@@ -596,7 +542,7 @@
     },
     {
      "label": "$300M",
-     "ask": 0.019,
+     "ask": 0.025,
      "fee": 0.01,
      "token": "94195159380649683762164114216519545499991614727769221572315275622082093227806"
     },
@@ -639,6 +585,60 @@
    ],
    "kind": "intra-event",
    "event_slug": "felix-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
+   "event": "\"Violent Night 2\" Rotten Tomatoes Score?",
+   "n_legs": 6,
+   "gross": 0.739,
+   "fees": 0.00239901,
+   "net": 0.73660099,
+   "capital": 0.26339901,
+   "roi": 2.7965214827496885,
+   "url": "https://polymarket.com/event/violent-night-2-rotten-tomatoes-score-20261207",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "50+",
+     "ask": 0.125,
+     "fee": 0.01,
+     "token": "80300070770916229716405981758538525738719074556705402640201397076932625556570"
+    },
+    {
+     "label": "55+",
+     "ask": 0.062,
+     "fee": 0.01,
+     "token": "12164147613620620413994829000746689440557118852842423812018596559313889908142"
+    },
+    {
+     "label": "60+",
+     "ask": 0.032,
+     "fee": 0.01,
+     "token": "76381735728717033762997749569577772635914331518405977217912818703624747315334"
+    },
+    {
+     "label": "65+",
+     "ask": 0.017,
+     "fee": 0.01,
+     "token": "19270855231970535445492638332428953794575333115022198660586502914664947472880"
+    },
+    {
+     "label": "70+",
+     "ask": 0.014,
+     "fee": 0.01,
+     "token": "68062375087406857019294796745788805975669420303925157823522567672985149158360"
+    },
+    {
+     "label": "75+",
+     "ask": 0.011,
+     "fee": 0.01,
+     "token": "3671082639035071914959592612664151257267126926889254055789399319196215826473"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "violent-night-2-rotten-tomatoes-score-20261207"
   },
   {
    "venue": "polymarket",
@@ -980,11 +980,11 @@
    "venue": "polymarket",
    "event": "Ink FDV above ___ one day after launch?",
    "n_legs": 6,
-   "gross": 0.6519999999999999,
-   "fees": 0.0032448200000000003,
-   "net": 0.6487551799999999,
-   "capital": 0.35124482,
-   "roi": 1.8470170748710255,
+   "gross": 0.653,
+   "fees": 0.00323637,
+   "net": 0.64976363,
+   "capital": 0.35023637,
+   "roi": 1.855214608351497,
    "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "6/6",
@@ -998,7 +998,7 @@
     },
     {
      "label": "$500M ",
-     "ask": 0.078,
+     "ask": 0.077,
      "fee": 0.01,
      "token": "111038777903810500955184501816954346973829614534020117303301259782775956752807"
     },
@@ -1328,11 +1328,11 @@
    "venue": "polymarket",
    "event": "Hurupay FDV above ___ one day after launch?",
    "n_legs": 8,
-   "gross": 0.5880000000000001,
-   "fees": 0.00389592,
-   "net": 0.58410408,
-   "capital": 0.41589592,
-   "roi": 1.404447728171991,
+   "gross": 0.589,
+   "fees": 0.00388701,
+   "net": 0.5851129899999999,
+   "capital": 0.41488701,
+   "roi": 1.4102947932739565,
    "url": "https://polymarket.com/event/hurupay-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "8/8",
@@ -1358,7 +1358,7 @@
     },
     {
      "label": "$30M",
-     "ask": 0.055,
+     "ask": 0.054,
      "fee": 0.01,
      "token": "7466913300108188172966309158268426515809182974000783476833037730324135936451"
     },
@@ -1389,6 +1389,60 @@
    ],
    "kind": "intra-event",
    "event_slug": "hurupay-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
+   "event": "What will the average monthly Ethereum gas price hit before 2027?",
+   "n_legs": 6,
+   "gross": 0.534,
+   "fees": 0.00418612,
+   "net": 0.5298138800000001,
+   "capital": 0.47018612,
+   "roi": 1.1268173547955862,
+   "url": "https://polymarket.com/event/what-will-the-average-monthly-ethereum-gas-price-hit-before-2027",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "5 Gwei",
+     "ask": 0.16,
+     "fee": 0.01,
+     "token": "40857835778606083269545737690918842295223704526175143893728294436131619750624"
+    },
+    {
+     "label": "10 Gwei",
+     "ask": 0.046,
+     "fee": 0.01,
+     "token": "1838745771294831448190495448968644975418541349889644886835356979878842558421"
+    },
+    {
+     "label": "15 Gwei",
+     "ask": 0.044,
+     "fee": 0.01,
+     "token": "22288924670908790384358006219813319304106510679078416485972366735854158827132"
+    },
+    {
+     "label": "20 Gwei",
+     "ask": 0.074,
+     "fee": 0.01,
+     "token": "98781440823957607611119310151867652433846300646102154027323388160906374652595"
+    },
+    {
+     "label": "25 Gwei",
+     "ask": 0.104,
+     "fee": 0.01,
+     "token": "4948120852309116508091614170839376668966884700948989771484997808380844459394"
+    },
+    {
+     "label": "40 Gwei",
+     "ask": 0.038,
+     "fee": 0.01,
+     "token": "33175309972016000248263528387301108568617815485472844061570583804671647075556"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "what-will-the-average-monthly-ethereum-gas-price-hit-before-2027"
   },
   {
    "venue": "polymarket",
@@ -1455,60 +1509,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "reya-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "What will the average monthly Ethereum gas price hit before 2027?",
-   "n_legs": 6,
-   "gross": 0.521,
-   "fees": 0.00428003,
-   "net": 0.51671997,
-   "capital": 0.48328002999999997,
-   "roi": 1.0691937136322394,
-   "url": "https://polymarket.com/event/what-will-the-average-monthly-ethereum-gas-price-hit-before-2027",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "5 Gwei",
-     "ask": 0.17,
-     "fee": 0.01,
-     "token": "40857835778606083269545737690918842295223704526175143893728294436131619750624"
-    },
-    {
-     "label": "10 Gwei",
-     "ask": 0.05,
-     "fee": 0.01,
-     "token": "1838745771294831448190495448968644975418541349889644886835356979878842558421"
-    },
-    {
-     "label": "15 Gwei",
-     "ask": 0.044,
-     "fee": 0.01,
-     "token": "22288924670908790384358006219813319304106510679078416485972366735854158827132"
-    },
-    {
-     "label": "20 Gwei",
-     "ask": 0.074,
-     "fee": 0.01,
-     "token": "98781440823957607611119310151867652433846300646102154027323388160906374652595"
-    },
-    {
-     "label": "25 Gwei",
-     "ask": 0.104,
-     "fee": 0.01,
-     "token": "4948120852309116508091614170839376668966884700948989771484997808380844459394"
-    },
-    {
-     "label": "40 Gwei",
-     "ask": 0.037,
-     "fee": 0.01,
-     "token": "33175309972016000248263528387301108568617815485472844061570583804671647075556"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "what-will-the-average-monthly-ethereum-gas-price-hit-before-2027"
   },
   {
    "venue": "polymarket",
@@ -1676,11 +1676,11 @@
    "venue": "polymarket",
    "event": "Pro Football: Drake London 2026-27 Regular Season Receiving Touchdowns",
    "n_legs": 5,
-   "gross": 0.403,
-   "fees": 0.02485375,
-   "net": 0.37814625,
-   "capital": 0.62185375,
-   "roi": 0.6080951509900842,
+   "gross": 0.41200000000000003,
+   "fees": 0.024452800000000004,
+   "net": 0.38754720000000004,
+   "capital": 0.6124528,
+   "roi": 0.6327788851647017,
    "url": "https://polymarket.com/event/drake-london-receiving-touchdowns-2026-27",
    "neg_risk": false,
    "coverage": "5/5",
@@ -1706,7 +1706,7 @@
     },
     {
      "label": "9.5+ receiving TDs",
-     "ask": 0.059,
+     "ask": 0.05,
      "fee": 0.05,
      "token": "95141018849751632374965259391785405594450136832123896925469190982924142824866"
     },
@@ -1724,11 +1724,11 @@
    "venue": "polymarket",
    "event": "Will a coin launched in 2026 end the year in the top ___?",
    "n_legs": 4,
-   "gross": 0.34199999999999997,
-   "fees": 0.00467526,
-   "net": 0.33732473999999996,
-   "capital": 0.66267526,
-   "roi": 0.5090347570844881,
+   "gross": 0.34099999999999997,
+   "fees": 0.00468415,
+   "net": 0.33631584999999997,
+   "capital": 0.66368415,
+   "roi": 0.506740819409353,
    "url": "https://polymarket.com/event/will-a-coin-launched-in-2026-end-the-year-in-the-top",
    "neg_risk": false,
    "coverage": "4/4",
@@ -1754,7 +1754,7 @@
     },
     {
      "label": "5",
-     "ask": 0.055,
+     "ask": 0.056,
      "fee": 0.01,
      "token": "52658332730124572704825199031988556675993904690667767846332351415582217674795"
     }
@@ -1976,11 +1976,11 @@
    "venue": "polymarket",
    "event": "Rubio's Republican nomination odds hit __ by December 31?",
    "n_legs": 4,
-   "gross": 0.14,
-   "fees": 0.006331999999999999,
-   "net": 0.133668,
-   "capital": 0.866332,
-   "roi": 0.15429188809832722,
+   "gross": 0.18999999999999995,
+   "fees": 0.0061329999999999996,
+   "net": 0.18386699999999995,
+   "capital": 0.816133,
+   "roi": 0.2252904857419072,
    "url": "https://polymarket.com/event/rubios-republican-nomination-odds-hit-by-december-31",
    "neg_risk": false,
    "coverage": "4/4",
@@ -1988,13 +1988,13 @@
    "legs": [
     {
      "label": "\u2191 30%",
-     "ask": 0.33,
+     "ask": 0.3,
      "fee": 0.01,
      "token": "51796452264080903126501042458904861191108396696118105041771400209874408769139"
     },
     {
      "label": "\u2191 25%",
-     "ask": 0.29,
+     "ask": 0.27,
      "fee": 0.01,
      "token": "19585339358389342009505539894818053168666140203610379857492678539785293183973"
     },
@@ -2013,6 +2013,60 @@
    ],
    "kind": "intra-event",
    "event_slug": "rubios-republican-nomination-odds-hit-by-december-31"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Highest 7-day average ship traffic through the Bab el-Mandeb Strait by December 31?",
+   "n_legs": 6,
+   "gross": 0.17400000000000004,
+   "fees": 0.00404338,
+   "net": 0.16995662000000003,
+   "capital": 0.83004338,
+   "roi": 0.20475631044729256,
+   "url": "https://polymarket.com/event/highest-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-by-december-31",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "30+",
+     "ask": 0.64,
+     "fee": 0.01,
+     "token": "95987997600346006649009296459736635201104065235763466263194153781064533653409"
+    },
+    {
+     "label": "35+",
+     "ask": 0.09,
+     "fee": 0.01,
+     "token": "68017119695232920553210210331366023193315516170675718640552308224702990597857"
+    },
+    {
+     "label": "40+",
+     "ask": 0.027,
+     "fee": 0.01,
+     "token": "60467643013678234743773821567591782177039373208736504074452861439578657242192"
+    },
+    {
+     "label": "45+",
+     "ask": 0.056,
+     "fee": 0.01,
+     "token": "74139124787845753025846754481938497742116268979010523194430385579930255650646"
+    },
+    {
+     "label": "50+",
+     "ask": 0.004,
+     "fee": 0.01,
+     "token": "113863012176330157213459680192836069539469490310007019473124101324269572527064"
+    },
+    {
+     "label": "55+",
+     "ask": 0.009,
+     "fee": 0.01,
+     "token": "37885896249662990363855451644489469144232770610621287202514513811955153809400"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "highest-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-by-december-31"
   },
   {
    "venue": "kalshi",
@@ -2163,60 +2217,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "KXXISUCCESSOR-45JAN01"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Highest 7-day average ship traffic through the Bab el-Mandeb Strait by December 31?",
-   "n_legs": 6,
-   "gross": 0.04600000000000004,
-   "fees": 0.00363842,
-   "net": 0.04236158000000004,
-   "capital": 0.95763842,
-   "roi": 0.044235464153579006,
-   "url": "https://polymarket.com/event/highest-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-by-december-31",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "30+",
-     "ask": 0.76,
-     "fee": 0.01,
-     "token": "95987997600346006649009296459736635201104065235763466263194153781064533653409"
-    },
-    {
-     "label": "35+",
-     "ask": 0.09,
-     "fee": 0.01,
-     "token": "68017119695232920553210210331366023193315516170675718640552308224702990597857"
-    },
-    {
-     "label": "40+",
-     "ask": 0.035,
-     "fee": 0.01,
-     "token": "60467643013678234743773821567591782177039373208736504074452861439578657242192"
-    },
-    {
-     "label": "45+",
-     "ask": 0.056,
-     "fee": 0.01,
-     "token": "74139124787845753025846754481938497742116268979010523194430385579930255650646"
-    },
-    {
-     "label": "50+",
-     "ask": 0.004,
-     "fee": 0.01,
-     "token": "113863012176330157213459680192836069539469490310007019473124101324269572527064"
-    },
-    {
-     "label": "55+",
-     "ask": 0.009,
-     "fee": 0.01,
-     "token": "37885896249662990363855451644489469144232770610621287202514513811955153809400"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "highest-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-by-december-31"
   },
   {
    "venue": "polymarket",
@@ -2390,11 +2390,11 @@
    "venue": "polymarket",
    "event": "U.K. Annual Inflation 2026",
    "n_legs": 9,
-   "gross": 0.0020000000000000018,
-   "fees": 0.00542176,
-   "net": -0.0034217599999999985,
-   "capital": 1.00342176,
-   "roi": -0.0034100914853590564,
+   "gross": 0.0030000000000000027,
+   "fees": 0.00542247,
+   "net": -0.0024224699999999978,
+   "capital": 1.00242247,
+   "roi": -0.0024166158206728925,
    "url": "https://polymarket.com/event/uk-annual-inflation-in-2026",
    "neg_risk": true,
    "coverage": "9/9",
@@ -2438,7 +2438,7 @@
     },
     {
      "label": "3.5\u20133.9%",
-     "ask": 0.536,
+     "ask": 0.535,
      "fee": 0.01,
      "token": "107593745130639131117879088978522276178202216447775798463548111992845416662727"
     },
