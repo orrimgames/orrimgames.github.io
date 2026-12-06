@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T07:45:44Z",
-  "ts": 1796543144.5953834,
-  "scan_seconds": 14.1,
+  "generated_at": "2026-12-06T07:50:37Z",
+  "ts": 1796543437.3345413,
+  "scan_seconds": 9.8,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 287 binary + 1708 multi | kalshi: 5000 events -> 77 binary + 4736 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 288 binary + 1708 multi | kalshi: 5000 events -> 77 binary + 4736 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -320,11 +320,11 @@
    "venue": "polymarket",
    "event": "Pacifica FDV above ___ one day after launch?",
    "n_legs": 9,
-   "gross": 0.8140000000000001,
-   "fees": 0.0018197399999999998,
-   "net": 0.8121802600000001,
-   "capital": 0.18781973999999999,
-   "roi": 4.324253989490137,
+   "gross": 0.806,
+   "fees": 0.00189632,
+   "net": 0.8041036800000001,
+   "capital": 0.19589632,
+   "roi": 4.1047411202007265,
    "url": "https://polymarket.com/event/pacifica-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "9/9",
@@ -362,19 +362,19 @@
     },
     {
      "label": "$1B",
-     "ask": 0.018,
+     "ask": 0.019,
      "fee": 0.01,
      "token": "67849147834977248117510384775411225824950308388140345110360581181039651169382"
     },
     {
      "label": "$2B",
-     "ask": 0.02,
+     "ask": 0.023,
      "fee": 0.01,
      "token": "6084486765734652944861844492119387810746533873640431459232371811432651313364"
     },
     {
      "label": "$3B",
-     "ask": 0.02,
+     "ask": 0.024,
      "fee": 0.01,
      "token": "47408060630518902540138586789789908259894857122965376341769214000962535168498"
     },
@@ -1664,11 +1664,11 @@
    "venue": "polymarket",
    "event": "Cloudflare CEO's encryption warning: what was found?",
    "n_legs": 5,
-   "gross": 0.19900000000000007,
-   "fees": 0.027296950000000004,
-   "net": 0.17170305000000005,
-   "capital": 0.8282969499999999,
-   "roi": 0.20729648950174218,
+   "gross": 0.19799999999999995,
+   "fees": 0.027343800000000005,
+   "net": 0.17065619999999995,
+   "capital": 0.8293438000000001,
+   "roi": 0.20577256380285225,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
    "neg_risk": false,
    "coverage": "5/5",
@@ -1688,7 +1688,7 @@
     },
     {
      "label": "Post-quantum cryptography weakness",
-     "ask": 0.031,
+     "ask": 0.032,
      "fee": 0.05,
      "token": "678871187515123873767695242807108176624396358696165763564789410486466641920"
     },
@@ -2040,6 +2040,54 @@
   },
   {
    "venue": "polymarket",
+   "event": "Fed Decision in January?",
+   "n_legs": 5,
+   "gross": 0.008000000000000007,
+   "fees": 0.0053168600000000005,
+   "net": 0.0026831400000000066,
+   "capital": 0.99731686,
+   "roi": 0.002690358608797616,
+   "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+   "neg_risk": true,
+   "coverage": "5/5",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "50+ bps decrease",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "45053521911672808043600263178798111402897730682087979734684574823004307023433"
+    },
+    {
+     "label": "25 bps decrease",
+     "ask": 0.017,
+     "fee": 0.01,
+     "token": "55531205670373260499988385930313327116586167390725681551489621136380793885916"
+    },
+    {
+     "label": "No change",
+     "ask": 0.41,
+     "fee": 0.01,
+     "token": "63563009510989471204377539732457086916124654411092982704760023438039220215330"
+    },
+    {
+     "label": "25 bps increase",
+     "ask": 0.54,
+     "fee": 0.01,
+     "token": "58421987972100586826330616250690474504359298033602990223828098109695719571344"
+    },
+    {
+     "label": "50+ bps increase",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "42452047366442275682382090045397807109079755041679563479952649068752467853296"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "fed-decision-in-january-20260729233815502"
+  },
+  {
+   "venue": "polymarket",
    "event": "Bank of Korea Decision in February?",
    "n_legs": 5,
    "gross": 0.007000000000000006,
@@ -2085,54 +2133,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "bank-of-korea-decision-in-february-2027"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Fed Decision in January?",
-   "n_legs": 5,
-   "gross": 0.007000000000000006,
-   "fees": 0.0053266500000000005,
-   "net": 0.0016733500000000057,
-   "capital": 0.99832665,
-   "roi": 0.0016761547936239164,
-   "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
-   "neg_risk": true,
-   "coverage": "5/5",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "50+ bps decrease",
-     "ask": 0.011,
-     "fee": 0.01,
-     "token": "45053521911672808043600263178798111402897730682087979734684574823004307023433"
-    },
-    {
-     "label": "25 bps decrease",
-     "ask": 0.017,
-     "fee": 0.01,
-     "token": "55531205670373260499988385930313327116586167390725681551489621136380793885916"
-    },
-    {
-     "label": "No change",
-     "ask": 0.41,
-     "fee": 0.01,
-     "token": "63563009510989471204377539732457086916124654411092982704760023438039220215330"
-    },
-    {
-     "label": "25 bps increase",
-     "ask": 0.54,
-     "fee": 0.01,
-     "token": "58421987972100586826330616250690474504359298033602990223828098109695719571344"
-    },
-    {
-     "label": "50+ bps increase",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "42452047366442275682382090045397807109079755041679563479952649068752467853296"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "fed-decision-in-january-20260729233815502"
   },
   {
    "venue": "polymarket",
@@ -2193,6 +2193,60 @@
    ],
    "kind": "intra-event",
    "event_slug": "republican-nomination-odds-runner-up-on-december-31"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Next Millennium Prize Problem an AI lab announces solved?",
+   "n_legs": 6,
+   "gross": 0.03700000000000003,
+   "fees": 0.03891125,
+   "net": -0.0019112499999999685,
+   "capital": 1.00191125,
+   "roi": -0.0019076040916797456,
+   "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
+   "neg_risk": true,
+   "coverage": "6/6",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "Birch and Swinnerton-Dyer",
+     "ask": 0.142,
+     "fee": 0.05,
+     "token": "45002854920632205842375008701834494919687123999359447430484085567728548529599"
+    },
+    {
+     "label": "Hodge Conjecture",
+     "ask": 0.128,
+     "fee": 0.05,
+     "token": "2476725205019729631424404750329035688450353560388947855064478812097488396326"
+    },
+    {
+     "label": "P versus NP",
+     "ask": 0.119,
+     "fee": 0.05,
+     "token": "42350636821320607409137206631220344948522585860907233938867086058208067378263"
+    },
+    {
+     "label": "Riemann Hypothesis",
+     "ask": 0.315,
+     "fee": 0.05,
+     "token": "86049549412527110401342651601582558086024426696929817872551303258295908746274"
+    },
+    {
+     "label": "Yang-Mills",
+     "ask": 0.155,
+     "fee": 0.05,
+     "token": "87258957446167628400774072344996016047563723429033361753715807011875444523296"
+    },
+    {
+     "label": "No solution by Dec 31, 2027",
+     "ask": 0.104,
+     "fee": 0.05,
+     "token": "30500546747312370672108002034406431538511288799914390408472695258565878727559"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-millennium-prize-problem-will-ai-solve-next"
   },
   {
    "venue": "polymarket",
@@ -2283,120 +2337,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "world-cup-2030-location-of-final-20260805200159829"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Next Millennium Prize Problem an AI lab announces solved?",
-   "n_legs": 6,
-   "gross": 0.031000000000000028,
-   "fees": 0.03912245,
-   "net": -0.008122449999999976,
-   "capital": 1.00812245,
-   "roi": -0.008057007360564162,
-   "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-   "neg_risk": true,
-   "coverage": "6/6",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Birch and Swinnerton-Dyer",
-     "ask": 0.146,
-     "fee": 0.05,
-     "token": "45002854920632205842375008701834494919687123999359447430484085567728548529599"
-    },
-    {
-     "label": "Hodge Conjecture",
-     "ask": 0.128,
-     "fee": 0.05,
-     "token": "2476725205019729631424404750329035688450353560388947855064478812097488396326"
-    },
-    {
-     "label": "P versus NP",
-     "ask": 0.119,
-     "fee": 0.05,
-     "token": "42350636821320607409137206631220344948522585860907233938867086058208067378263"
-    },
-    {
-     "label": "Riemann Hypothesis",
-     "ask": 0.315,
-     "fee": 0.05,
-     "token": "86049549412527110401342651601582558086024426696929817872551303258295908746274"
-    },
-    {
-     "label": "Yang-Mills",
-     "ask": 0.157,
-     "fee": 0.05,
-     "token": "87258957446167628400774072344996016047563723429033361753715807011875444523296"
-    },
-    {
-     "label": "No solution by Dec 31, 2027",
-     "ask": 0.104,
-     "fee": 0.05,
-     "token": "30500546747312370672108002034406431538511288799914390408472695258565878727559"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-millennium-prize-problem-will-ai-solve-next"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Nvidia\u2019s Market Cap end of 2026?",
-   "n_legs": 7,
-   "gross": 0.0010000000000000009,
-   "fees": 0.01166525,
-   "net": -0.01066525,
-   "capital": 1.01066525,
-   "roi": -0.010552702786605158,
-   "url": "https://polymarket.com/event/nvidias-market-cap-end-of-2026",
-   "neg_risk": true,
-   "coverage": "7/7",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "<$4.00T",
-     "ask": 0.87,
-     "fee": 0.05,
-     "token": "75184185460235875385343932552601861806273235321353622101075745551195596449064"
-    },
-    {
-     "label": "$4.00-$4.50T",
-     "ask": 0.089,
-     "fee": 0.05,
-     "token": "102041721886250777497532572418729346305872600976251455605172500614649944174917"
-    },
-    {
-     "label": "$4.50-$5.00T",
-     "ask": 0.029,
-     "fee": 0.05,
-     "token": "14934983926418640689136901071814378074495122651676721041809827149815326961240"
-    },
-    {
-     "label": "$5.00-$5.50T",
-     "ask": 0.004,
-     "fee": 0.05,
-     "token": "32896989318913183324153793954869930155267157089711789688567429586839554119404"
-    },
-    {
-     "label": "$5.50-$6.00T",
-     "ask": 0.003,
-     "fee": 0.05,
-     "token": "113009634434159078071934610303798849630708950253281961068313022735692811020617"
-    },
-    {
-     "label": "$6.00-$6.50T",
-     "ask": 0.002,
-     "fee": 0.05,
-     "token": "75132648917556034456405542147310705139381370723687109089379609879636538296024"
-    },
-    {
-     "label": "$6.50T+",
-     "ask": 0.002,
-     "fee": 0.05,
-     "token": "1761579904159051621894166954544541653109537305966036071165487257861611970450"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "nvidias-market-cap-end-of-2026"
   },
   {
    "venue": "polymarket",
