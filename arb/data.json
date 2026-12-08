@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T07:30:42Z",
-  "ts": 1796715042.4252717,
-  "scan_seconds": 13.3,
+  "generated_at": "2026-12-08T07:35:36Z",
+  "ts": 1796715336.0814147,
+  "scan_seconds": 9.5,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 325 binary + 1712 multi | kalshi: 5000 events -> 76 binary + 4735 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 325 binary + 1711 multi | kalshi: 5000 events -> 76 binary + 4735 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -16,6 +16,36 @@
  },
  "intra_binary": [],
  "intra_event": [
+  {
+   "venue": "polymarket",
+   "event": "Melania Trump meets with ___ by December 31, 2026?",
+   "n_legs": 2,
+   "gross": 0.881,
+   "fees": 0.0,
+   "net": 0.881,
+   "capital": 0.11900000000000001,
+   "roi": 7.403361344537815,
+   "url": "https://polymarket.com/event/melania-trump-meets-with-by-december-31-2026",
+   "neg_risk": false,
+   "coverage": "2/2",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Putin",
+     "ask": 0.049,
+     "fee": 0.0,
+     "token": "60092783995096606676928001093465881698123086238340829500264557934842804337866"
+    },
+    {
+     "label": "Zelenskyy",
+     "ask": 0.07,
+     "fee": 0.0,
+     "token": "9952434636344933259362987430394616966571025089273231048832621461676665031560"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "melania-trump-meets-with-by-december-31-2026"
+  },
   {
    "venue": "polymarket",
    "event": "Opensea FDV above ___ one day after launch?",
@@ -81,36 +111,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "opensea-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Melania Trump meets with ___ by December 31, 2026?",
-   "n_legs": 2,
-   "gross": 0.871,
-   "fees": 0.0,
-   "net": 0.871,
-   "capital": 0.129,
-   "roi": 6.751937984496124,
-   "url": "https://polymarket.com/event/melania-trump-meets-with-by-december-31-2026",
-   "neg_risk": false,
-   "coverage": "2/2",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Putin",
-     "ask": 0.049,
-     "fee": 0.0,
-     "token": "60092783995096606676928001093465881698123086238340829500264557934842804337866"
-    },
-    {
-     "label": "Zelenskyy",
-     "ask": 0.08,
-     "fee": 0.0,
-     "token": "9952434636344933259362987430394616966571025089273231048832621461676665031560"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "melania-trump-meets-with-by-december-31-2026"
   },
   {
    "venue": "polymarket",
@@ -780,84 +780,6 @@
   },
   {
    "venue": "polymarket",
-   "event": "Felix FDV above ___ one day after launch?",
-   "n_legs": 10,
-   "gross": 0.6819999999999999,
-   "fees": 0.00303486,
-   "net": 0.67896514,
-   "capital": 0.32103486,
-   "roi": 2.1149265223097578,
-   "url": "https://polymarket.com/event/felix-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "10/10",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$5M",
-     "ask": 0.052,
-     "fee": 0.01,
-     "token": "77851040216661035473760752194168486946310069583277841832591814982236380754599"
-    },
-    {
-     "label": "$10M",
-     "ask": 0.065,
-     "fee": 0.01,
-     "token": "5287896130205052946726335356094936716609860444421844497713968886345720931504"
-    },
-    {
-     "label": "$100M",
-     "ask": 0.017,
-     "fee": 0.01,
-     "token": "18414096469624815518258920349667805905187879462576012688150318607961108247920"
-    },
-    {
-     "label": "$300M",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "94195159380649683762164114216519545499991614727769221572315275622082093227806"
-    },
-    {
-     "label": "$500M",
-     "ask": 0.022,
-     "fee": 0.01,
-     "token": "57546902899515206272720111660117907260570190042498242775180852728243090707631"
-    },
-    {
-     "label": "$800M",
-     "ask": 0.014,
-     "fee": 0.01,
-     "token": "32981629094092627246218386494091659900585027755012488513770918960329904649784"
-    },
-    {
-     "label": "$1B",
-     "ask": 0.017,
-     "fee": 0.01,
-     "token": "54680908629308567372419088206583289019461513164087232516018493918416314612495"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.007,
-     "fee": 0.01,
-     "token": "56940108685601594440972125972550948538859641414755179784371446688257727053902"
-    },
-    {
-     "label": "$50M",
-     "ask": 0.047,
-     "fee": 0.01,
-     "token": "45756521849283204520376114705690247294890438993605262871739375729455680988420"
-    },
-    {
-     "label": "$25M",
-     "ask": 0.062,
-     "fee": 0.01,
-     "token": "36780688419748310429823834153895565417163369985387937312847203605971229642989"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "felix-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
    "event": "Which country will join Abraham Accords before 2027?",
    "n_legs": 12,
    "gross": 0.675,
@@ -945,6 +867,84 @@
    ],
    "kind": "intra-event",
    "event_slug": "which-country-will-join-abraham-accords-before-2027"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Felix FDV above ___ one day after launch?",
+   "n_legs": 10,
+   "gross": 0.675,
+   "fees": 0.00309677,
+   "net": 0.6719032300000001,
+   "capital": 0.32809677000000004,
+   "roi": 2.047881269907046,
+   "url": "https://polymarket.com/event/felix-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "10/10",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$5M",
+     "ask": 0.052,
+     "fee": 0.01,
+     "token": "77851040216661035473760752194168486946310069583277841832591814982236380754599"
+    },
+    {
+     "label": "$10M",
+     "ask": 0.065,
+     "fee": 0.01,
+     "token": "5287896130205052946726335356094936716609860444421844497713968886345720931504"
+    },
+    {
+     "label": "$100M",
+     "ask": 0.017,
+     "fee": 0.01,
+     "token": "18414096469624815518258920349667805905187879462576012688150318607961108247920"
+    },
+    {
+     "label": "$300M",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "94195159380649683762164114216519545499991614727769221572315275622082093227806"
+    },
+    {
+     "label": "$500M",
+     "ask": 0.022,
+     "fee": 0.01,
+     "token": "57546902899515206272720111660117907260570190042498242775180852728243090707631"
+    },
+    {
+     "label": "$800M",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "32981629094092627246218386494091659900585027755012488513770918960329904649784"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.017,
+     "fee": 0.01,
+     "token": "54680908629308567372419088206583289019461513164087232516018493918416314612495"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.007,
+     "fee": 0.01,
+     "token": "56940108685601594440972125972550948538859641414755179784371446688257727053902"
+    },
+    {
+     "label": "$50M",
+     "ask": 0.047,
+     "fee": 0.01,
+     "token": "45756521849283204520376114705690247294890438993605262871739375729455680988420"
+    },
+    {
+     "label": "$25M",
+     "ask": 0.068,
+     "fee": 0.01,
+     "token": "36780688419748310429823834153895565417163369985387937312847203605971229642989"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "felix-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -2100,79 +2100,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "Which countries will send warships through the Strait of Hormuz by December 31?",
-   "n_legs": 8,
-   "gross": 0.126,
-   "fees": 0.0,
-   "net": 0.126,
-   "capital": 0.874,
-   "roi": 0.14416475972540047,
-   "url": "https://polymarket.com/event/which-countries-will-send-warships-through-the-strait-of-hormuz-by-december-31",
-   "neg_risk": false,
-   "coverage": "8/8",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "UK",
-     "ask": 0.115,
-     "fee": 0.0,
-     "token": "53274042942847003736347746362506259872291521804413825646380858756494494822691"
-    },
-    {
-     "label": "France",
-     "ask": 0.097,
-     "fee": 0.0,
-     "token": "79202842406180965058095458413691495170759288617074812098430482039205430628995"
-    },
-    {
-     "label": "US",
-     "ask": 0.2,
-     "fee": 0.0,
-     "token": "27679285987403497456765591293698661725641003495452054479864758024606233807091"
-    },
-    {
-     "label": "Netherlands",
-     "ask": 0.042,
-     "fee": 0.0,
-     "token": "74840077893460340978572026912455938178795898750999103500373738150453614960827"
-    },
-    {
-     "label": "Greece",
-     "ask": 0.051,
-     "fee": 0.0,
-     "token": "108805227921218003958269586357389126088206992167870047620739769123811960855593"
-    },
-    {
-     "label": "Italy",
-     "ask": 0.05,
-     "fee": 0.0,
-     "token": "96170398619212284077371078243673141600728900134321266819875617961195399130587"
-    },
-    {
-     "label": "Germany",
-     "ask": 0.245,
-     "fee": 0.0,
-     "token": "104921060062515226382726550563345328010610824635241807290042805765141417165675"
-    },
-    {
-     "label": "Australia",
-     "ask": 0.074,
-     "fee": 0.0,
-     "token": "71033650089318168439395822061338696150039516776352317139171243762452885106073"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-countries-will-send-warships-through-the-strait-of-hormuz-by-december-31"
-  },
-  {
-   "venue": "polymarket",
    "event": "Which math problems will AI labs announce solving in 2026?",
    "n_legs": 14,
-   "gross": 0.16100000000000003,
-   "fees": 0.03591405,
-   "net": 0.12508595000000003,
-   "capital": 0.87491405,
-   "roi": 0.14296941510997568,
+   "gross": 0.16200000000000003,
+   "fees": 0.0358674,
+   "net": 0.12613260000000004,
+   "capital": 0.8738674,
+   "roi": 0.14433837444902972,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
    "neg_risk": false,
    "coverage": "14/14",
@@ -2186,7 +2120,7 @@
     },
     {
      "label": "P versus NP",
-     "ask": 0.034,
+     "ask": 0.033,
      "fee": 0.05,
      "token": "96505396064363305948827141284702412708561911840162502675097671512882381021778"
     },
@@ -2267,6 +2201,72 @@
    "event_slug": "which-math-problems-will-ai-solve-in-2026"
   },
   {
+   "venue": "polymarket",
+   "event": "Which countries will send warships through the Strait of Hormuz by December 31?",
+   "n_legs": 8,
+   "gross": 0.126,
+   "fees": 0.0,
+   "net": 0.126,
+   "capital": 0.874,
+   "roi": 0.14416475972540047,
+   "url": "https://polymarket.com/event/which-countries-will-send-warships-through-the-strait-of-hormuz-by-december-31",
+   "neg_risk": false,
+   "coverage": "8/8",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "UK",
+     "ask": 0.115,
+     "fee": 0.0,
+     "token": "53274042942847003736347746362506259872291521804413825646380858756494494822691"
+    },
+    {
+     "label": "France",
+     "ask": 0.097,
+     "fee": 0.0,
+     "token": "79202842406180965058095458413691495170759288617074812098430482039205430628995"
+    },
+    {
+     "label": "US",
+     "ask": 0.2,
+     "fee": 0.0,
+     "token": "27679285987403497456765591293698661725641003495452054479864758024606233807091"
+    },
+    {
+     "label": "Netherlands",
+     "ask": 0.042,
+     "fee": 0.0,
+     "token": "74840077893460340978572026912455938178795898750999103500373738150453614960827"
+    },
+    {
+     "label": "Greece",
+     "ask": 0.051,
+     "fee": 0.0,
+     "token": "108805227921218003958269586357389126088206992167870047620739769123811960855593"
+    },
+    {
+     "label": "Italy",
+     "ask": 0.05,
+     "fee": 0.0,
+     "token": "96170398619212284077371078243673141600728900134321266819875617961195399130587"
+    },
+    {
+     "label": "Germany",
+     "ask": 0.245,
+     "fee": 0.0,
+     "token": "104921060062515226382726550563345328010610824635241807290042805765141417165675"
+    },
+    {
+     "label": "Australia",
+     "ask": 0.074,
+     "fee": 0.0,
+     "token": "71033650089318168439395822061338696150039516776352317139171243762452885106073"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-countries-will-send-warships-through-the-strait-of-hormuz-by-december-31"
+  },
+  {
    "venue": "kalshi",
    "event": "Who will be the next President of the Federal Reserve Bank of Atlanta?",
    "n_legs": 5,
@@ -2318,11 +2318,11 @@
    "venue": "polymarket",
    "event": "Will AOC announce a run for Senate or President before 2028?",
    "n_legs": 3,
-   "gross": 0.07000000000000006,
-   "fees": 0.005121580000000001,
-   "net": 0.06487842000000006,
-   "capital": 0.9351215799999999,
-   "roi": 0.06937966290971498,
+   "gross": 0.07100000000000006,
+   "fees": 0.00512139,
+   "net": 0.06587861000000006,
+   "capital": 0.9341213899999999,
+   "roi": 0.07052467774022396,
    "url": "https://polymarket.com/event/will-aoc-announce-a-run-for-senate-or-president-before-2028",
    "neg_risk": true,
    "coverage": "3/3",
@@ -2330,7 +2330,7 @@
    "legs": [
     {
      "label": "Senate",
-     "ask": 0.491,
+     "ask": 0.49,
      "fee": 0.01,
      "token": "15955335254587623951996931492421635331132397655069036024714198819424672744760"
     },
@@ -2402,11 +2402,11 @@
    "venue": "polymarket",
    "event": "Next Millennium Prize Problem an AI lab announces solved?",
    "n_legs": 6,
-   "gross": 0.08099999999999996,
-   "fees": 0.036665050000000005,
-   "net": 0.044334949999999956,
-   "capital": 0.95566505,
-   "roi": 0.046391724799394886,
+   "gross": 0.07599999999999996,
+   "fees": 0.0368526,
+   "net": 0.03914739999999996,
+   "capital": 0.9608526000000001,
+   "roi": 0.040742357360535796,
    "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
    "neg_risk": true,
    "coverage": "6/6",
@@ -2414,7 +2414,7 @@
    "legs": [
     {
      "label": "Birch and Swinnerton-Dyer",
-     "ask": 0.112,
+     "ask": 0.115,
      "fee": 0.05,
      "token": "45002854920632205842375008701834494919687123999359447430484085567728548529599"
     },
@@ -2438,7 +2438,7 @@
     },
     {
      "label": "Yang-Mills",
-     "ask": 0.141,
+     "ask": 0.143,
      "fee": 0.05,
      "token": "87258957446167628400774072344996016047563723429033361753715807011875444523296"
     },
