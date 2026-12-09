@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T11:30:46Z",
-  "ts": 1796815846.7991824,
-  "scan_seconds": 15.3,
+  "generated_at": "2026-12-09T11:35:36Z",
+  "ts": 1796816136.06727,
+  "scan_seconds": 10.1,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 315 binary + 1712 multi | kalshi: 5000 events -> 76 binary + 4734 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 314 binary + 1715 multi | kalshi: 5000 events -> 76 binary + 4734 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -62,11 +62,11 @@
    "venue": "polymarket",
    "event": "Opensea FDV above ___ one day after launch?",
    "n_legs": 8,
-   "gross": 0.888,
-   "fees": 0.0011032400000000001,
-   "net": 0.8868967600000001,
-   "capital": 0.11310324000000001,
-   "roi": 7.841479695895537,
+   "gross": 0.889,
+   "fees": 0.00109365,
+   "net": 0.8879063500000001,
+   "capital": 0.11209365,
+   "roi": 7.9211119452350784,
    "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "8/8",
@@ -110,7 +110,7 @@
     },
     {
      "label": "$100M",
-     "ask": 0.021,
+     "ask": 0.02,
      "fee": 0.01,
      "token": "15390584632108771016450588704807221443840679092964759511537241445184106992060"
     },
@@ -732,6 +732,66 @@
   },
   {
    "venue": "polymarket",
+   "event": "Kraken IPO closing market cap above ___ ?",
+   "n_legs": 7,
+   "gross": 0.786,
+   "fees": 0.0103574,
+   "net": 0.7756426000000001,
+   "capital": 0.22435739999999998,
+   "roi": 3.4571741337704935,
+   "url": "https://polymarket.com/event/kraken-ipo-closing-market-cap-above",
+   "neg_risk": false,
+   "coverage": "7/7",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$16B",
+     "ask": 0.03,
+     "fee": 0.05,
+     "token": "11294919492177693956868625986737965084690211705849586128412492516830905392085"
+    },
+    {
+     "label": "$18B",
+     "ask": 0.03,
+     "fee": 0.05,
+     "token": "100793661437270662345296113710745924474488921164312784980795887585850375214905"
+    },
+    {
+     "label": "$20B",
+     "ask": 0.024,
+     "fee": 0.05,
+     "token": "115105975393855984469276010917321434871302297218759589191448418779462105411998"
+    },
+    {
+     "label": "$22B",
+     "ask": 0.022,
+     "fee": 0.05,
+     "token": "72668334839025478329648046428816370143229036867080324138588091934443253366906"
+    },
+    {
+     "label": "$24B",
+     "ask": 0.028,
+     "fee": 0.05,
+     "token": "91027683713979671045745336397477298188194077466070308948719723741690140262890"
+    },
+    {
+     "label": "$26B",
+     "ask": 0.038,
+     "fee": 0.05,
+     "token": "92764803406599233737212525171851383164450836198775775873527523839222802477471"
+    },
+    {
+     "label": "$28B",
+     "ask": 0.042,
+     "fee": 0.05,
+     "token": "24493642852616005833747685040083820575708398364099011183039829026956567793445"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "kraken-ipo-closing-market-cap-above"
+  },
+  {
+   "venue": "polymarket",
    "event": "Abstract FDV above ___ one day after launch?",
    "n_legs": 9,
    "gross": 0.774,
@@ -801,66 +861,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "abstract-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Kraken IPO closing market cap above ___ ?",
-   "n_legs": 7,
-   "gross": 0.782,
-   "fees": 0.010547,
-   "net": 0.771453,
-   "capital": 0.228547,
-   "roi": 3.375467628102754,
-   "url": "https://polymarket.com/event/kraken-ipo-closing-market-cap-above",
-   "neg_risk": false,
-   "coverage": "7/7",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$16B",
-     "ask": 0.03,
-     "fee": 0.05,
-     "token": "11294919492177693956868625986737965084690211705849586128412492516830905392085"
-    },
-    {
-     "label": "$18B",
-     "ask": 0.03,
-     "fee": 0.05,
-     "token": "100793661437270662345296113710745924474488921164312784980795887585850375214905"
-    },
-    {
-     "label": "$20B",
-     "ask": 0.028,
-     "fee": 0.05,
-     "token": "115105975393855984469276010917321434871302297218759589191448418779462105411998"
-    },
-    {
-     "label": "$22B",
-     "ask": 0.022,
-     "fee": 0.05,
-     "token": "72668334839025478329648046428816370143229036867080324138588091934443253366906"
-    },
-    {
-     "label": "$24B",
-     "ask": 0.028,
-     "fee": 0.05,
-     "token": "91027683713979671045745336397477298188194077466070308948719723741690140262890"
-    },
-    {
-     "label": "$26B",
-     "ask": 0.038,
-     "fee": 0.05,
-     "token": "92764803406599233737212525171851383164450836198775775873527523839222802477471"
-    },
-    {
-     "label": "$28B",
-     "ask": 0.042,
-     "fee": 0.05,
-     "token": "24493642852616005833747685040083820575708398364099011183039829026956567793445"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "kraken-ipo-closing-market-cap-above"
   },
   {
    "venue": "polymarket",
@@ -1250,11 +1250,11 @@
    "venue": "polymarket",
    "event": "Democratic 2028 presidential odds hit __ by December 31?",
    "n_legs": 4,
-   "gross": 0.643,
-   "fees": 0.00288873,
-   "net": 0.64011127,
-   "capital": 0.35988873,
-   "roi": 1.7786366080427136,
+   "gross": 0.647,
+   "fees": 0.00285121,
+   "net": 0.64414879,
+   "capital": 0.35585121,
+   "roi": 1.8101632702049828,
    "url": "https://polymarket.com/event/democratic-2028-presidential-odds-hit-by-december-31",
    "neg_risk": false,
    "coverage": "4/4",
@@ -1262,7 +1262,7 @@
    "legs": [
     {
      "label": "\u2191 75%",
-     "ask": 0.033,
+     "ask": 0.029,
      "fee": 0.01,
      "token": "105489969050032233439143399445907130754224210317733613352298571274866380120323"
     },
@@ -2318,11 +2318,11 @@
    "venue": "polymarket",
    "event": "Which countries will send warships through the Strait of Hormuz by December 31?",
    "n_legs": 8,
-   "gross": 0.24,
+   "gross": 0.248,
    "fees": 0.0,
-   "net": 0.24,
-   "capital": 0.76,
-   "roi": 0.3157894736842105,
+   "net": 0.248,
+   "capital": 0.752,
+   "roi": 0.32978723404255317,
    "url": "https://polymarket.com/event/which-countries-will-send-warships-through-the-strait-of-hormuz-by-december-31",
    "neg_risk": false,
    "coverage": "8/8",
@@ -2342,7 +2342,7 @@
     },
     {
      "label": "US",
-     "ask": 0.15,
+     "ask": 0.18,
      "fee": 0.0,
      "token": "27679285987403497456765591293698661725641003495452054479864758024606233807091"
     },
@@ -2360,7 +2360,7 @@
     },
     {
      "label": "Italy",
-     "ask": 0.089,
+     "ask": 0.051,
      "fee": 0.0,
      "token": "96170398619212284077371078243673141600728900134321266819875617961195399130587"
     },
@@ -2384,11 +2384,11 @@
    "venue": "polymarket",
    "event": "Which math problems will AI labs announce solving in 2026?",
    "n_legs": 14,
-   "gross": 0.21299999999999997,
-   "fees": 0.035394550000000004,
-   "net": 0.17760544999999997,
-   "capital": 0.8223945500000001,
-   "roi": 0.2159613655027261,
+   "gross": 0.21199999999999997,
+   "fees": 0.0354376,
+   "net": 0.17656239999999995,
+   "capital": 0.8234376,
+   "roi": 0.21442110489003655,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
    "neg_risk": false,
    "coverage": "14/14",
@@ -2408,7 +2408,7 @@
     },
     {
      "label": "Yang-Mills",
-     "ask": 0.045,
+     "ask": 0.048,
      "fee": 0.05,
      "token": "94209667215500971514491091033339214974830110557589468166977746868579819459381"
     },
@@ -2420,7 +2420,7 @@
     },
     {
      "label": "Birch and Swinnerton-Dyer",
-     "ask": 0.039,
+     "ask": 0.038,
      "fee": 0.05,
      "token": "110116635052077774843634814102535026168681408625283790325167619375940800739356"
     },
@@ -2462,7 +2462,7 @@
     },
     {
      "label": "Hadamard Matrix Conjecture",
-     "ask": 0.032,
+     "ask": 0.031,
      "fee": 0.05,
      "token": "28407353159515638996382523890438627626569470310326864069634881396329723181449"
     },
@@ -2582,11 +2582,11 @@
    "venue": "kalshi",
    "event": "Who will be named as Xi Jinping's successor?",
    "n_legs": 14,
-   "gross": 0.18800000000000006,
+   "gross": 0.17800000000000005,
    "fees": 0.15,
-   "net": 0.03800000000000006,
-   "capital": 0.962,
-   "roi": 0.039501039501039566,
+   "net": 0.028000000000000053,
+   "capital": 0.972,
+   "roi": 0.028806584362139974,
    "url": "https://kalshi.com/events/KXXISUCCESSOR-45JAN01",
    "neg_risk": null,
    "coverage": "14/14",
@@ -2606,7 +2606,7 @@
     },
     {
      "label": "Li Qiang",
-     "ask": 0.24,
+     "ask": 0.25,
      "fee": 0.07,
      "ticker": "KXXISUCCESSOR-45JAN01-LQIA"
     },
@@ -2730,48 +2730,6 @@
   },
   {
    "venue": "polymarket",
-   "event": "Alexandria Ocasio-Cortez 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.008000000000000007,
-   "fees": 0.008029499999999998,
-   "net": -2.949999999999134e-05,
-   "capital": 1.0000295,
-   "roi": -2.949912977566296e-05,
-   "url": "https://polymarket.com/event/alexandria-ocasio-cortez-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce Dem run before 2028",
-     "ask": 0.91,
-     "fee": 0.05,
-     "token": "79294802136761341362193962797439703875645475647989523221062013991802418867755"
-    },
-    {
-     "label": "Runs and loses Dem nomination",
-     "ask": 0.03,
-     "fee": 0.05,
-     "token": "90327658103950502082587389512136546708826367979748731768953723010096831132897"
-    },
-    {
-     "label": "Wins Dem nomination and loses general",
-     "ask": 0.003,
-     "fee": 0.05,
-     "token": "30547890880126556392552632179691955111870636527411852423678563941503583776635"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.049,
-     "fee": 0.05,
-     "token": "50630714393566241096327036034463198233443557870920824040764613957902524150057"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "alexandria-ocasio-cortez-2028-election-exact-outcome"
-  },
-  {
-   "venue": "polymarket",
    "event": "P vs BQP proven equal or unequal by end of 2027?",
    "n_legs": 3,
    "gross": 0.020000000000000018,
@@ -2805,6 +2763,48 @@
    ],
    "kind": "intra-event",
    "event_slug": "p-vs-bqp-proven-equal-or-unequal-by-end-of-2027"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Alexandria Ocasio-Cortez 2028 election exact outcome?",
+   "n_legs": 4,
+   "gross": 0.007000000000000006,
+   "fees": 0.008079149999999998,
+   "net": -0.0010791499999999923,
+   "capital": 1.00107915,
+   "roi": -0.0010779866906627635,
+   "url": "https://polymarket.com/event/alexandria-ocasio-cortez-2028-election-exact-outcome",
+   "neg_risk": true,
+   "coverage": "4/4",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "Doesn't announce Dem run before 2028",
+     "ask": 0.91,
+     "fee": 0.05,
+     "token": "79294802136761341362193962797439703875645475647989523221062013991802418867755"
+    },
+    {
+     "label": "Runs and loses Dem nomination",
+     "ask": 0.03,
+     "fee": 0.05,
+     "token": "90327658103950502082587389512136546708826367979748731768953723010096831132897"
+    },
+    {
+     "label": "Wins Dem nomination and loses general",
+     "ask": 0.004,
+     "fee": 0.05,
+     "token": "30547890880126556392552632179691955111870636527411852423678563941503583776635"
+    },
+    {
+     "label": "Wins presidency",
+     "ask": 0.049,
+     "fee": 0.05,
+     "token": "50630714393566241096327036034463198233443557870920824040764613957902524150057"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "alexandria-ocasio-cortez-2028-election-exact-outcome"
   },
   {
    "venue": "polymarket",
@@ -2958,60 +2958,6 @@
   },
   {
    "venue": "polymarket",
-   "event": "Next Millennium Prize Problem an AI lab announces solved?",
-   "n_legs": 6,
-   "gross": 0.014000000000000012,
-   "fees": 0.0387404,
-   "net": -0.02474039999999999,
-   "capital": 1.0247404,
-   "roi": -0.024143090289013677,
-   "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-   "neg_risk": true,
-   "coverage": "6/6",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Birch and Swinnerton-Dyer",
-     "ask": 0.132,
-     "fee": 0.05,
-     "token": "45002854920632205842375008701834494919687123999359447430484085567728548529599"
-    },
-    {
-     "label": "Hodge Conjecture",
-     "ask": 0.125,
-     "fee": 0.05,
-     "token": "2476725205019729631424404750329035688450353560388947855064478812097488396326"
-    },
-    {
-     "label": "P versus NP",
-     "ask": 0.099,
-     "fee": 0.05,
-     "token": "42350636821320607409137206631220344948522585860907233938867086058208067378263"
-    },
-    {
-     "label": "Riemann Hypothesis",
-     "ask": 0.365,
-     "fee": 0.05,
-     "token": "86049549412527110401342651601582558086024426696929817872551303258295908746274"
-    },
-    {
-     "label": "Yang-Mills",
-     "ask": 0.134,
-     "fee": 0.05,
-     "token": "87258957446167628400774072344996016047563723429033361753715807011875444523296"
-    },
-    {
-     "label": "No solution by Dec 31, 2027",
-     "ask": 0.131,
-     "fee": 0.05,
-     "token": "30500546747312370672108002034406431538511288799914390408472695258565878727559"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-millennium-prize-problem-will-ai-solve-next"
-  },
-  {
-   "venue": "polymarket",
    "event": "Kamala Harris 2028 election exact outcome?",
    "n_legs": 4,
    "gross": 0.0040000000000000036,
@@ -3053,6 +2999,66 @@
    "event_slug": "kamala-harris-2028-election-exact-outcome"
   },
   {
+   "venue": "polymarket",
+   "event": "OpenAI IPO Closing Market Cap",
+   "n_legs": 7,
+   "gross": 0.013000000000000012,
+   "fees": 0.038434050000000004,
+   "net": -0.025434049999999993,
+   "capital": 1.02543405,
+   "roi": -0.024803204067584836,
+   "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
+   "neg_risk": true,
+   "coverage": "7/7",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "<500B",
+     "ask": 0.02,
+     "fee": 0.05,
+     "token": "114601374514602363994953134090498854694942144165145373434165375925420011593489"
+    },
+    {
+     "label": "500\u2013750B",
+     "ask": 0.039,
+     "fee": 0.05,
+     "token": "16431849415858885456221049616384331828049053247914187859344012689995986679551"
+    },
+    {
+     "label": "750B\u20131T",
+     "ask": 0.062,
+     "fee": 0.05,
+     "token": "71303623632029515181354276809222039562821444106606211512380907216622852730173"
+    },
+    {
+     "label": "1T\u20131.25T",
+     "ask": 0.191,
+     "fee": 0.05,
+     "token": "52275706593137793319318925926177756496204385627147209958254016456013188034724"
+    },
+    {
+     "label": "1.25T\u20131.5T",
+     "ask": 0.16,
+     "fee": 0.05,
+     "token": "9526007795082902399258386938460641599054284632702846609175989239215244504833"
+    },
+    {
+     "label": "1.5T+",
+     "ask": 0.163,
+     "fee": 0.05,
+     "token": "63793996707762588429087893110546889766612541662978180322747690538629665518484"
+    },
+    {
+     "label": "No IPO by December 31, 2027",
+     "ask": 0.352,
+     "fee": 0.05,
+     "token": "65635846672230517938250725434521085140827228441803710554357924247471745513898"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "openai-ipo-closing-market-cap-554"
+  },
+  {
    "venue": "kalshi",
    "event": "Will Deel or Rippling IPO first?",
    "n_legs": 2,
@@ -3081,66 +3087,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "KXDEELRIP-40"
-  },
-  {
-   "venue": "polymarket",
-   "event": "OpenAI IPO Closing Market Cap",
-   "n_legs": 7,
-   "gross": 0.008000000000000007,
-   "fees": 0.0386335,
-   "net": -0.030633499999999994,
-   "capital": 1.0306335,
-   "roi": -0.029722981059707446,
-   "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
-   "neg_risk": true,
-   "coverage": "7/7",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "<500B",
-     "ask": 0.02,
-     "fee": 0.05,
-     "token": "114601374514602363994953134090498854694942144165145373434165375925420011593489"
-    },
-    {
-     "label": "500\u2013750B",
-     "ask": 0.042,
-     "fee": 0.05,
-     "token": "16431849415858885456221049616384331828049053247914187859344012689995986679551"
-    },
-    {
-     "label": "750B\u20131T",
-     "ask": 0.062,
-     "fee": 0.05,
-     "token": "71303623632029515181354276809222039562821444106606211512380907216622852730173"
-    },
-    {
-     "label": "1T\u20131.25T",
-     "ask": 0.193,
-     "fee": 0.05,
-     "token": "52275706593137793319318925926177756496204385627147209958254016456013188034724"
-    },
-    {
-     "label": "1.25T\u20131.5T",
-     "ask": 0.16,
-     "fee": 0.05,
-     "token": "9526007795082902399258386938460641599054284632702846609175989239215244504833"
-    },
-    {
-     "label": "1.5T+",
-     "ask": 0.163,
-     "fee": 0.05,
-     "token": "63793996707762588429087893110546889766612541662978180322747690538629665518484"
-    },
-    {
-     "label": "No IPO by December 31, 2027",
-     "ask": 0.352,
-     "fee": 0.05,
-     "token": "65635846672230517938250725434521085140827228441803710554357924247471745513898"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "openai-ipo-closing-market-cap-554"
   },
   {
    "venue": "kalshi",
