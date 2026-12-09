@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T01:15:39Z",
-  "ts": 1796778939.9752867,
-  "scan_seconds": 15.4,
+  "generated_at": "2026-12-09T01:20:39Z",
+  "ts": 1796779239.8327003,
+  "scan_seconds": 10.2,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 312 binary + 1685 multi | kalshi: 5000 events -> 76 binary + 4734 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 311 binary + 1684 multi | kalshi: 5000 events -> 76 binary + 4734 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -726,6 +726,66 @@
   },
   {
    "venue": "polymarket",
+   "event": "Kraken IPO closing market cap above ___ ?",
+   "n_legs": 7,
+   "gross": 0.773,
+   "fees": 0.01096375,
+   "net": 0.76203625,
+   "capital": 0.23796375,
+   "roi": 3.2023207316240394,
+   "url": "https://polymarket.com/event/kraken-ipo-closing-market-cap-above",
+   "neg_risk": false,
+   "coverage": "7/7",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$16B",
+     "ask": 0.03,
+     "fee": 0.05,
+     "token": "11294919492177693956868625986737965084690211705849586128412492516830905392085"
+    },
+    {
+     "label": "$18B",
+     "ask": 0.029,
+     "fee": 0.05,
+     "token": "100793661437270662345296113710745924474488921164312784980795887585850375214905"
+    },
+    {
+     "label": "$20B",
+     "ask": 0.034,
+     "fee": 0.05,
+     "token": "115105975393855984469276010917321434871302297218759589191448418779462105411998"
+    },
+    {
+     "label": "$22B",
+     "ask": 0.022,
+     "fee": 0.05,
+     "token": "72668334839025478329648046428816370143229036867080324138588091934443253366906"
+    },
+    {
+     "label": "$24B",
+     "ask": 0.028,
+     "fee": 0.05,
+     "token": "91027683713979671045745336397477298188194077466070308948719723741690140262890"
+    },
+    {
+     "label": "$26B",
+     "ask": 0.038,
+     "fee": 0.05,
+     "token": "92764803406599233737212525171851383164450836198775775873527523839222802477471"
+    },
+    {
+     "label": "$28B",
+     "ask": 0.046,
+     "fee": 0.05,
+     "token": "24493642852616005833747685040083820575708398364099011183039829026956567793445"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "kraken-ipo-closing-market-cap-above"
+  },
+  {
+   "venue": "polymarket",
    "event": "Abstract FDV above ___ one day after launch?",
    "n_legs": 9,
    "gross": 0.764,
@@ -795,66 +855,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "abstract-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Kraken IPO closing market cap above ___ ?",
-   "n_legs": 7,
-   "gross": 0.771,
-   "fees": 0.011054350000000001,
-   "net": 0.75994565,
-   "capital": 0.24005435,
-   "roi": 3.1657233039101356,
-   "url": "https://polymarket.com/event/kraken-ipo-closing-market-cap-above",
-   "neg_risk": false,
-   "coverage": "7/7",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$16B",
-     "ask": 0.03,
-     "fee": 0.05,
-     "token": "11294919492177693956868625986737965084690211705849586128412492516830905392085"
-    },
-    {
-     "label": "$18B",
-     "ask": 0.029,
-     "fee": 0.05,
-     "token": "100793661437270662345296113710745924474488921164312784980795887585850375214905"
-    },
-    {
-     "label": "$20B",
-     "ask": 0.034,
-     "fee": 0.05,
-     "token": "115105975393855984469276010917321434871302297218759589191448418779462105411998"
-    },
-    {
-     "label": "$22B",
-     "ask": 0.022,
-     "fee": 0.05,
-     "token": "72668334839025478329648046428816370143229036867080324138588091934443253366906"
-    },
-    {
-     "label": "$24B",
-     "ask": 0.028,
-     "fee": 0.05,
-     "token": "91027683713979671045745336397477298188194077466070308948719723741690140262890"
-    },
-    {
-     "label": "$26B",
-     "ask": 0.038,
-     "fee": 0.05,
-     "token": "92764803406599233737212525171851383164450836198775775873527523839222802477471"
-    },
-    {
-     "label": "$28B",
-     "ask": 0.048,
-     "fee": 0.05,
-     "token": "24493642852616005833747685040083820575708398364099011183039829026956567793445"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "kraken-ipo-closing-market-cap-above"
   },
   {
    "venue": "polymarket",
@@ -2000,11 +2000,11 @@
    "venue": "polymarket",
    "event": "Which countries will send warships through the Strait of Hormuz by December 31?",
    "n_legs": 8,
-   "gross": 0.21199999999999997,
+   "gross": 0.21300000000000008,
    "fees": 0.0,
-   "net": 0.21199999999999997,
-   "capital": 0.788,
-   "roi": 0.2690355329949238,
+   "net": 0.21300000000000008,
+   "capital": 0.7869999999999999,
+   "roi": 0.27064803049555286,
    "url": "https://polymarket.com/event/which-countries-will-send-warships-through-the-strait-of-hormuz-by-december-31",
    "neg_risk": false,
    "coverage": "8/8",
@@ -2042,13 +2042,13 @@
     },
     {
      "label": "Italy",
-     "ask": 0.088,
+     "ask": 0.089,
      "fee": 0.0,
      "token": "96170398619212284077371078243673141600728900134321266819875617961195399130587"
     },
     {
      "label": "Germany",
-     "ask": 0.242,
+     "ask": 0.24,
      "fee": 0.0,
      "token": "104921060062515226382726550563345328010610824635241807290042805765141417165675"
     },
@@ -2103,6 +2103,108 @@
    ],
    "kind": "intra-event",
    "event_slug": "will-a-coin-launched-in-2026-end-the-year-in-the-top"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Which math problems will AI labs announce solving in 2026?",
+   "n_legs": 14,
+   "gross": 0.16100000000000003,
+   "fees": 0.037126150000000004,
+   "net": 0.12387385000000004,
+   "capital": 0.8761261499999999,
+   "roi": 0.1413881437051046,
+   "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+   "neg_risk": false,
+   "coverage": "14/14",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Riemann Hypothesis",
+     "ask": 0.25,
+     "fee": 0.05,
+     "token": "20749841130196303837148426451451645883604233475151483773090206836677732642979"
+    },
+    {
+     "label": "P versus NP",
+     "ask": 0.03,
+     "fee": 0.05,
+     "token": "96505396064363305948827141284702412708561911840162502675097671512882381021778"
+    },
+    {
+     "label": "Yang-Mills",
+     "ask": 0.044,
+     "fee": 0.05,
+     "token": "94209667215500971514491091033339214974830110557589468166977746868579819459381"
+    },
+    {
+     "label": "Hodge Conjecture",
+     "ask": 0.032,
+     "fee": 0.05,
+     "token": "37454371648135271822797369063459657892610029378025814496387218675567018092453"
+    },
+    {
+     "label": "Birch and Swinnerton-Dyer",
+     "ask": 0.039,
+     "fee": 0.05,
+     "token": "110116635052077774843634814102535026168681408625283790325167619375940800739356"
+    },
+    {
+     "label": "Collatz Conjecture",
+     "ask": 0.121,
+     "fee": 0.05,
+     "token": "99519234641592044951165231476159145288595780842756027109645005336321721811855"
+    },
+    {
+     "label": "Strong Goldbach Conjecture",
+     "ask": 0.026,
+     "fee": 0.05,
+     "token": "72260626054432457907538409745569939215960738646251471151238726449452425338840"
+    },
+    {
+     "label": "Twin Prime Conjecture",
+     "ask": 0.033,
+     "fee": 0.05,
+     "token": "67642197954042102335463115551501629949780721679887639626152422749903192524838"
+    },
+    {
+     "label": "Odd Perfect Number",
+     "ask": 0.038,
+     "fee": 0.05,
+     "token": "76281533683558844499834635149467916074255961917714556750723182022300053366778"
+    },
+    {
+     "label": "Legendre's Conjecture",
+     "ask": 0.033,
+     "fee": 0.05,
+     "token": "8286878577743795330743194003014558006285299201997266629364418325431867864747"
+    },
+    {
+     "label": "Hadwiger-Nelson Problem",
+     "ask": 0.05,
+     "fee": 0.05,
+     "token": "32138852937431811799568730103886532364445082989728803125055932433918315447118"
+    },
+    {
+     "label": "Hadamard Matrix Conjecture",
+     "ask": 0.033,
+     "fee": 0.05,
+     "token": "28407353159515638996382523890438627626569470310326864069634881396329723181449"
+    },
+    {
+     "label": "Beal's Conjecture",
+     "ask": 0.052,
+     "fee": 0.05,
+     "token": "17908868449964162673185340458157554798491829459593313830240253616192567168193"
+    },
+    {
+     "label": "Ramsey Number R(5,5)",
+     "ask": 0.058,
+     "fee": 0.05,
+     "token": "44072826364724963529753649201968640693951981749686961739575487010142285837031"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-math-problems-will-ai-solve-in-2026"
   },
   {
    "venue": "kalshi",
@@ -2199,108 +2301,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "jayden-daniels-passing-touchdowns-2026-27"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Which math problems will AI labs announce solving in 2026?",
-   "n_legs": 14,
-   "gross": 0.136,
-   "fees": 0.0380423,
-   "net": 0.09795770000000001,
-   "capital": 0.9020423,
-   "roi": 0.10859546165407101,
-   "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "neg_risk": false,
-   "coverage": "14/14",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Riemann Hypothesis",
-     "ask": 0.25,
-     "fee": 0.05,
-     "token": "20749841130196303837148426451451645883604233475151483773090206836677732642979"
-    },
-    {
-     "label": "P versus NP",
-     "ask": 0.03,
-     "fee": 0.05,
-     "token": "96505396064363305948827141284702412708561911840162502675097671512882381021778"
-    },
-    {
-     "label": "Yang-Mills",
-     "ask": 0.045,
-     "fee": 0.05,
-     "token": "94209667215500971514491091033339214974830110557589468166977746868579819459381"
-    },
-    {
-     "label": "Hodge Conjecture",
-     "ask": 0.031,
-     "fee": 0.05,
-     "token": "37454371648135271822797369063459657892610029378025814496387218675567018092453"
-    },
-    {
-     "label": "Birch and Swinnerton-Dyer",
-     "ask": 0.04,
-     "fee": 0.05,
-     "token": "110116635052077774843634814102535026168681408625283790325167619375940800739356"
-    },
-    {
-     "label": "Collatz Conjecture",
-     "ask": 0.146,
-     "fee": 0.05,
-     "token": "99519234641592044951165231476159145288595780842756027109645005336321721811855"
-    },
-    {
-     "label": "Strong Goldbach Conjecture",
-     "ask": 0.026,
-     "fee": 0.05,
-     "token": "72260626054432457907538409745569939215960738646251471151238726449452425338840"
-    },
-    {
-     "label": "Twin Prime Conjecture",
-     "ask": 0.033,
-     "fee": 0.05,
-     "token": "67642197954042102335463115551501629949780721679887639626152422749903192524838"
-    },
-    {
-     "label": "Odd Perfect Number",
-     "ask": 0.038,
-     "fee": 0.05,
-     "token": "76281533683558844499834635149467916074255961917714556750723182022300053366778"
-    },
-    {
-     "label": "Legendre's Conjecture",
-     "ask": 0.033,
-     "fee": 0.05,
-     "token": "8286878577743795330743194003014558006285299201997266629364418325431867864747"
-    },
-    {
-     "label": "Hadwiger-Nelson Problem",
-     "ask": 0.05,
-     "fee": 0.05,
-     "token": "32138852937431811799568730103886532364445082989728803125055932433918315447118"
-    },
-    {
-     "label": "Hadamard Matrix Conjecture",
-     "ask": 0.033,
-     "fee": 0.05,
-     "token": "28407353159515638996382523890438627626569470310326864069634881396329723181449"
-    },
-    {
-     "label": "Beal's Conjecture",
-     "ask": 0.051,
-     "fee": 0.05,
-     "token": "17908868449964162673185340458157554798491829459593313830240253616192567168193"
-    },
-    {
-     "label": "Ramsey Number R(5,5)",
-     "ask": 0.058,
-     "fee": 0.05,
-     "token": "44072826364724963529753649201968640693951981749686961739575487010142285837031"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-math-problems-will-ai-solve-in-2026"
   },
   {
    "venue": "polymarket",
