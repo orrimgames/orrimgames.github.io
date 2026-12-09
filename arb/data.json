@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T03:30:49Z",
-  "ts": 1796787049.3022554,
-  "scan_seconds": 15.5,
+  "generated_at": "2026-12-09T03:35:32Z",
+  "ts": 1796787332.391725,
+  "scan_seconds": 8.7,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 319 binary + 1671 multi | kalshi: 5000 events -> 76 binary + 4734 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 319 binary + 1672 multi | kalshi: 5000 events -> 76 binary + 4734 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -774,6 +774,66 @@
   },
   {
    "venue": "polymarket",
+   "event": "Kraken IPO closing market cap above ___ ?",
+   "n_legs": 7,
+   "gross": 0.777,
+   "fees": 0.01077995,
+   "net": 0.76622005,
+   "capital": 0.23377995000000001,
+   "roi": 3.2775267938931463,
+   "url": "https://polymarket.com/event/kraken-ipo-closing-market-cap-above",
+   "neg_risk": false,
+   "coverage": "7/7",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$16B",
+     "ask": 0.03,
+     "fee": 0.05,
+     "token": "11294919492177693956868625986737965084690211705849586128412492516830905392085"
+    },
+    {
+     "label": "$18B",
+     "ask": 0.028,
+     "fee": 0.05,
+     "token": "100793661437270662345296113710745924474488921164312784980795887585850375214905"
+    },
+    {
+     "label": "$20B",
+     "ask": 0.034,
+     "fee": 0.05,
+     "token": "115105975393855984469276010917321434871302297218759589191448418779462105411998"
+    },
+    {
+     "label": "$22B",
+     "ask": 0.022,
+     "fee": 0.05,
+     "token": "72668334839025478329648046428816370143229036867080324138588091934443253366906"
+    },
+    {
+     "label": "$24B",
+     "ask": 0.028,
+     "fee": 0.05,
+     "token": "91027683713979671045745336397477298188194077466070308948719723741690140262890"
+    },
+    {
+     "label": "$26B",
+     "ask": 0.038,
+     "fee": 0.05,
+     "token": "92764803406599233737212525171851383164450836198775775873527523839222802477471"
+    },
+    {
+     "label": "$28B",
+     "ask": 0.043,
+     "fee": 0.05,
+     "token": "24493642852616005833747685040083820575708398364099011183039829026956567793445"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "kraken-ipo-closing-market-cap-above"
+  },
+  {
+   "venue": "polymarket",
    "event": "Abstract FDV above ___ one day after launch?",
    "n_legs": 9,
    "gross": 0.766,
@@ -843,66 +903,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "abstract-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Kraken IPO closing market cap above ___ ?",
-   "n_legs": 7,
-   "gross": 0.773,
-   "fees": 0.010965349999999999,
-   "net": 0.76203465,
-   "capital": 0.23796535000000002,
-   "roi": 3.2022924766147676,
-   "url": "https://polymarket.com/event/kraken-ipo-closing-market-cap-above",
-   "neg_risk": false,
-   "coverage": "7/7",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$16B",
-     "ask": 0.03,
-     "fee": 0.05,
-     "token": "11294919492177693956868625986737965084690211705849586128412492516830905392085"
-    },
-    {
-     "label": "$18B",
-     "ask": 0.03,
-     "fee": 0.05,
-     "token": "100793661437270662345296113710745924474488921164312784980795887585850375214905"
-    },
-    {
-     "label": "$20B",
-     "ask": 0.034,
-     "fee": 0.05,
-     "token": "115105975393855984469276010917321434871302297218759589191448418779462105411998"
-    },
-    {
-     "label": "$22B",
-     "ask": 0.022,
-     "fee": 0.05,
-     "token": "72668334839025478329648046428816370143229036867080324138588091934443253366906"
-    },
-    {
-     "label": "$24B",
-     "ask": 0.028,
-     "fee": 0.05,
-     "token": "91027683713979671045745336397477298188194077466070308948719723741690140262890"
-    },
-    {
-     "label": "$26B",
-     "ask": 0.038,
-     "fee": 0.05,
-     "token": "92764803406599233737212525171851383164450836198775775873527523839222802477471"
-    },
-    {
-     "label": "$28B",
-     "ask": 0.045,
-     "fee": 0.05,
-     "token": "24493642852616005833747685040083820575708398364099011183039829026956567793445"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "kraken-ipo-closing-market-cap-above"
   },
   {
    "venue": "polymarket",
@@ -1454,11 +1454,11 @@
    "venue": "polymarket",
    "event": "Next GPT Sol Model (6.3+): Text Arena Rank Debut?",
    "n_legs": 4,
-   "gross": 0.5529999999999999,
-   "fees": 0.01831655,
-   "net": 0.53468345,
-   "capital": 0.46531655,
-   "roi": 1.14907464606621,
+   "gross": 0.563,
+   "fees": 0.018071550000000002,
+   "net": 0.5449284499999999,
+   "capital": 0.45507155,
+   "roi": 1.1974566417083201,
    "url": "https://polymarket.com/event/next-gpt-sol-model-6pt3-text-arena-rank-debut-20261208",
    "neg_risk": false,
    "coverage": "4/4",
@@ -1484,7 +1484,7 @@
     },
     {
      "label": "Top 20",
-     "ask": 0.26,
+     "ask": 0.25,
      "fee": 0.05,
      "token": "546245427256326650554231695616713786040362647436280971055438990551478697984"
     }
@@ -1652,11 +1652,11 @@
    "venue": "polymarket",
    "event": "Merriam-Webster Word of the Year 2026 contains...?",
    "n_legs": 9,
-   "gross": 0.392,
-   "fees": 0.00551712,
-   "net": 0.38648288000000003,
-   "capital": 0.61351712,
-   "roi": 0.6299463656368709,
+   "gross": 0.388,
+   "fees": 0.00555488,
+   "net": 0.38244512,
+   "capital": 0.61755488,
+   "roi": 0.6192892848648528,
    "url": "https://polymarket.com/event/merriam-webster-word-of-the-year-2026-contains",
    "neg_risk": false,
    "coverage": "9/9",
@@ -1664,7 +1664,7 @@
    "legs": [
     {
      "label": "vibe",
-     "ask": 0.026,
+     "ask": 0.03,
      "fee": 0.01,
      "token": "21120032220954271924876562601944906168223981769211451003792257807212335297179"
     },
@@ -2090,11 +2090,11 @@
    "venue": "polymarket",
    "event": "Which countries will send warships through the Strait of Hormuz by December 31?",
    "n_legs": 8,
-   "gross": 0.20799999999999996,
+   "gross": 0.249,
    "fees": 0.0,
-   "net": 0.20799999999999996,
-   "capital": 0.792,
-   "roi": 0.26262626262626254,
+   "net": 0.249,
+   "capital": 0.751,
+   "roi": 0.33155792276964047,
    "url": "https://polymarket.com/event/which-countries-will-send-warships-through-the-strait-of-hormuz-by-december-31",
    "neg_risk": false,
    "coverage": "8/8",
@@ -2102,13 +2102,13 @@
    "legs": [
     {
      "label": "UK",
-     "ask": 0.056,
+     "ask": 0.055,
      "fee": 0.0,
      "token": "53274042942847003736347746362506259872291521804413825646380858756494494822691"
     },
     {
      "label": "France",
-     "ask": 0.105,
+     "ask": 0.106,
      "fee": 0.0,
      "token": "79202842406180965058095458413691495170759288617074812098430482039205430628995"
     },
@@ -2132,7 +2132,7 @@
     },
     {
      "label": "Italy",
-     "ask": 0.089,
+     "ask": 0.048,
      "fee": 0.0,
      "token": "96170398619212284077371078243673141600728900134321266819875617961195399130587"
     },
@@ -2156,11 +2156,11 @@
    "venue": "polymarket",
    "event": "Which math problems will AI labs announce solving in 2026?",
    "n_legs": 14,
-   "gross": 0.17899999999999994,
-   "fees": 0.03677735,
-   "net": 0.14222264999999995,
-   "capital": 0.8577773500000001,
-   "roi": 0.16580369020002678,
+   "gross": 0.18299999999999994,
+   "fees": 0.03661115,
+   "net": 0.14638884999999993,
+   "capital": 0.8536111500000001,
+   "roi": 0.17149360103836497,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
    "neg_risk": false,
    "coverage": "14/14",
@@ -2198,7 +2198,7 @@
     },
     {
      "label": "Collatz Conjecture",
-     "ask": 0.111,
+     "ask": 0.109,
      "fee": 0.05,
      "token": "99519234641592044951165231476159145288595780842756027109645005336321721811855"
     },
@@ -2246,7 +2246,7 @@
     },
     {
      "label": "Ramsey Number R(5,5)",
-     "ask": 0.06,
+     "ask": 0.058,
      "fee": 0.05,
      "token": "44072826364724963529753649201968640693951981749686961739575487010142285837031"
     }
@@ -2649,54 +2649,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "bank-of-korea-decision-in-february-2027"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Where will 2026 rank among the highest U.S. domestic box office years on record?",
-   "n_legs": 5,
-   "gross": 0.007000000000000006,
-   "fees": 0.0045173900000000005,
-   "net": 0.0024826100000000057,
-   "capital": 0.99751739,
-   "roi": 0.002488788691693892,
-   "url": "https://polymarket.com/event/where-will-2026-rank-among-the-highest-uptspt-domestic-box-office-years-on-record-20260807033449401",
-   "neg_risk": true,
-   "coverage": "5/5",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "6th or higher",
-     "ask": 0.218,
-     "fee": 0.01,
-     "token": "33055139480720928337544044671212347348212483177343462671670587359248982530067"
-    },
-    {
-     "label": "7th-9th",
-     "ask": 0.7,
-     "fee": 0.01,
-     "token": "100448413203442875274401674534714559927670821663383572180619458461064801056800"
-    },
-    {
-     "label": "10th-12th",
-     "ask": 0.06,
-     "fee": 0.01,
-     "token": "53111214950769819238639992036893106939679664663312031962518317404644731756301"
-    },
-    {
-     "label": "13th-15th",
-     "ask": 0.011,
-     "fee": 0.01,
-     "token": "21272734602335873642604277783094090829203789108870266071519222628921767636694"
-    },
-    {
-     "label": "Below 15th",
-     "ask": 0.004,
-     "fee": 0.01,
-     "token": "100399321692273620363412178960421989544525427382276114833916754400525015568180"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "where-will-2026-rank-among-the-highest-uptspt-domestic-box-office-years-on-record-20260807033449401"
   },
   {
    "venue": "polymarket",
