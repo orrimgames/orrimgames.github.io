@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T19:20:42Z",
-  "ts": 1796930442.8807778,
-  "scan_seconds": 14.6,
+  "generated_at": "2026-12-10T19:25:36Z",
+  "ts": 1796930736.4805374,
+  "scan_seconds": 10.6,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 338 binary + 1649 multi | kalshi: 5000 events -> 79 binary + 4729 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 339 binary + 1646 multi | kalshi: 5000 events -> 79 binary + 4729 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -258,13 +258,67 @@
   },
   {
    "venue": "polymarket",
+   "event": "Ink FDV above ___ one day after launch?",
+   "n_legs": 6,
+   "gross": 0.8,
+   "fees": 0.00192532,
+   "net": 0.79807468,
+   "capital": 0.20192532000000002,
+   "roi": 3.95232593911452,
+   "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$100M",
+     "ask": 0.047,
+     "fee": 0.01,
+     "token": "76031544377055892909634427325494065810670102278524674929544175839523888572965"
+    },
+    {
+     "label": "$500M ",
+     "ask": 0.04,
+     "fee": 0.01,
+     "token": "111038777903810500955184501816954346973829614534020117303301259782775956752807"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.037,
+     "fee": 0.01,
+     "token": "1669403929476904842828383184875082532297077185996813535692439685266884704967"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.012,
+     "fee": 0.01,
+     "token": "28866225543465128139768756566484608339364822624537993610950548450652388284923"
+    },
+    {
+     "label": "$3B",
+     "ask": 0.025,
+     "fee": 0.01,
+     "token": "62836153256928133814009769001621857001861776619852327874384799258416226066078"
+    },
+    {
+     "label": "$250M",
+     "ask": 0.039,
+     "fee": 0.01,
+     "token": "49751776725733588244395184486412039518296526355814856771895286561834282437757"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "ink-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
    "event": "StandX FDV above ___ one day after launch?",
    "n_legs": 11,
-   "gross": 0.8009999999999999,
-   "fees": 0.0019474100000000001,
-   "net": 0.79905259,
-   "capital": 0.20094741000000002,
-   "roi": 3.976426419230782,
+   "gross": 0.796,
+   "fees": 0.00199636,
+   "net": 0.79400364,
+   "capital": 0.20599636,
+   "roi": 3.854454709782251,
    "url": "https://polymarket.com/event/standx-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "11/11",
@@ -320,7 +374,7 @@
     },
     {
      "label": "$10B",
-     "ask": 0.008,
+     "ask": 0.013,
      "fee": 0.01,
      "token": "95534434999296497184506608723915109703063669617513491421335057715681127323952"
     },
@@ -339,60 +393,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "standx-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Ink FDV above ___ one day after launch?",
-   "n_legs": 6,
-   "gross": 0.8,
-   "fees": 0.00192532,
-   "net": 0.79807468,
-   "capital": 0.20192532000000002,
-   "roi": 3.95232593911452,
-   "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$100M",
-     "ask": 0.047,
-     "fee": 0.01,
-     "token": "76031544377055892909634427325494065810670102278524674929544175839523888572965"
-    },
-    {
-     "label": "$500M ",
-     "ask": 0.04,
-     "fee": 0.01,
-     "token": "111038777903810500955184501816954346973829614534020117303301259782775956752807"
-    },
-    {
-     "label": "$1B",
-     "ask": 0.037,
-     "fee": 0.01,
-     "token": "1669403929476904842828383184875082532297077185996813535692439685266884704967"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.012,
-     "fee": 0.01,
-     "token": "28866225543465128139768756566484608339364822624537993610950548450652388284923"
-    },
-    {
-     "label": "$3B",
-     "ask": 0.025,
-     "fee": 0.01,
-     "token": "62836153256928133814009769001621857001861776619852327874384799258416226066078"
-    },
-    {
-     "label": "$250M",
-     "ask": 0.039,
-     "fee": 0.01,
-     "token": "49751776725733588244395184486412039518296526355814856771895286561834282437757"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "ink-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -1613,54 +1613,6 @@
    "event_slug": "which-math-problems-will-ai-solve-in-2026"
   },
   {
-   "venue": "polymarket",
-   "event": "Amazon (AMZN) closes above ___ on December 10?",
-   "n_legs": 5,
-   "gross": 0.34099999999999997,
-   "fees": 0.02341595,
-   "net": 0.31758404999999995,
-   "capital": 0.68241595,
-   "roi": 0.4653819272541915,
-   "url": "https://polymarket.com/event/amzn-close-above-on-december-10-2026",
-   "neg_risk": false,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$250",
-     "ask": 0.42,
-     "fee": 0.05,
-     "token": "633675841208845175131528141584052660741390067552867887181559428685945110528"
-    },
-    {
-     "label": "$255",
-     "ask": 0.059,
-     "fee": 0.05,
-     "token": "466279778996664544392929356779811345734477533574530605955317272801861173248"
-    },
-    {
-     "label": "$260",
-     "ask": 0.06,
-     "fee": 0.05,
-     "token": "594870862464650792918250100023894323843850104553986410080721656313137856512"
-    },
-    {
-     "label": "$265",
-     "ask": 0.06,
-     "fee": 0.05,
-     "token": "840773834253046878984292062172891817854852592306126136358577908839570472960"
-    },
-    {
-     "label": "$270",
-     "ask": 0.06,
-     "fee": 0.05,
-     "token": "791849070559405169010730285402826615031413216675477829185388630997985132544"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "amzn-close-above-on-december-10-2026"
-  },
-  {
    "venue": "kalshi",
    "event": "Who will be the next COO of Goldman Sachs?",
    "n_legs": 5,
@@ -2019,6 +1971,54 @@
    ],
    "kind": "intra-event",
    "event_slug": "davante-adams-receiving-touchdowns-2026-27"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Amazon (AMZN) closes above ___ on December 10?",
+   "n_legs": 5,
+   "gross": 0.21199999999999997,
+   "fees": 0.0240949,
+   "net": 0.18790509999999996,
+   "capital": 0.8120949000000001,
+   "roi": 0.23138317947816192,
+   "url": "https://polymarket.com/event/amzn-close-above-on-december-10-2026",
+   "neg_risk": false,
+   "coverage": "5/5",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$250",
+     "ask": 0.539,
+     "fee": 0.05,
+     "token": "633675841208845175131528141584052660741390067552867887181559428685945110528"
+    },
+    {
+     "label": "$255",
+     "ask": 0.059,
+     "fee": 0.05,
+     "token": "466279778996664544392929356779811345734477533574530605955317272801861173248"
+    },
+    {
+     "label": "$260",
+     "ask": 0.06,
+     "fee": 0.05,
+     "token": "594870862464650792918250100023894323843850104553986410080721656313137856512"
+    },
+    {
+     "label": "$265",
+     "ask": 0.06,
+     "fee": 0.05,
+     "token": "840773834253046878984292062172891817854852592306126136358577908839570472960"
+    },
+    {
+     "label": "$270",
+     "ask": 0.07,
+     "fee": 0.05,
+     "token": "791849070559405169010730285402826615031413216675477829185388630997985132544"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "amzn-close-above-on-december-10-2026"
   },
   {
    "venue": "polymarket",
@@ -2415,54 +2415,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "south-african-reserve-bank-decision-in-january-2027"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Bank of England Decision in February?",
-   "n_legs": 5,
-   "gross": 0.006000000000000005,
-   "fees": 0.00618374,
-   "net": -0.00018373999999999474,
-   "capital": 1.00018374,
-   "roi": -0.00018370624581438882,
-   "url": "https://polymarket.com/event/bank-of-england-decision-in-february-2027",
-   "neg_risk": true,
-   "coverage": "5/5",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "50+ bps decrease",
-     "ask": 0.099,
-     "fee": 0.01,
-     "token": "37845861187557870389699986922946897159800810181572064495776965243435727893014"
-    },
-    {
-     "label": "25 bps decrease",
-     "ask": 0.05,
-     "fee": 0.01,
-     "token": "106544318354138851140530224310981770553547070340740020265111043813977590516781"
-    },
-    {
-     "label": "No Change",
-     "ask": 0.56,
-     "fee": 0.01,
-     "token": "30594246012662275402061690422048346375687962950190976637863103347385647899349"
-    },
-    {
-     "label": "25 bps increase",
-     "ask": 0.21,
-     "fee": 0.01,
-     "token": "70355136727949459559447715913672262250624607813771213943299346492599247903970"
-    },
-    {
-     "label": "50+ bps increase",
-     "ask": 0.075,
-     "fee": 0.01,
-     "token": "6403151036263930069644404328021959566897827127357362311621963638210136622909"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "bank-of-england-decision-in-february-2027"
   },
   {
    "venue": "polymarket",
