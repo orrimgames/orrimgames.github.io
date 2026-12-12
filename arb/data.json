@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T12:05:31Z",
-  "ts": 1797077131.953417,
-  "scan_seconds": 10.1,
+  "generated_at": "2026-12-12T12:11:11Z",
+  "ts": 1797077471.2170234,
+  "scan_seconds": 12.4,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 269 binary + 1751 multi | kalshi: 5000 events -> 77 binary + 4730 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 264 binary + 1761 multi | kalshi: 5000 events -> 77 binary + 4730 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -162,6 +162,72 @@
   },
   {
    "venue": "polymarket",
+   "event": "Opensea FDV above ___ one day after launch?",
+   "n_legs": 8,
+   "gross": 0.89,
+   "fees": 0.00108248,
+   "net": 0.88891752,
+   "capital": 0.11108248,
+   "roi": 8.00231971774487,
+   "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "8/8",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$500M ",
+     "ask": 0.021,
+     "fee": 0.01,
+     "token": "42645635688384173938505005153732536262139883933750646945028210271328873690888"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.014,
+     "fee": 0.01,
+     "token": "55736535775539231856682158017890031261644294952589300517957218393676136917293"
+    },
+    {
+     "label": "$3B",
+     "ask": 0.008,
+     "fee": 0.01,
+     "token": "10354824396290237452261900772542438328647475212250295212595180489652143431127"
+    },
+    {
+     "label": "$5B",
+     "ask": 0.007,
+     "fee": 0.01,
+     "token": "48038385638420877977396364502718350116889021443391903481044114768441218972760"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "3783874556587832518151104525711027133710881159533628607061884012946071097261"
+    },
+    {
+     "label": "$100M",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "38175379283808228327034811002747441529537312086974479792536732908990840238523"
+    },
+    {
+     "label": "$100M",
+     "ask": 0.019,
+     "fee": 0.01,
+     "token": "15390584632108771016450588704807221443840679092964759511537241445184106992060"
+    },
+    {
+     "label": "$300M",
+     "ask": 0.021,
+     "fee": 0.01,
+     "token": "46636592743319383924405256772168587714503779223013840936712367884124732324660"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "opensea-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
    "event": "Kraken IPO closing market cap above ___ ?",
    "n_legs": 7,
    "gross": 0.894,
@@ -219,72 +285,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "kraken-ipo-closing-market-cap-above"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Opensea FDV above ___ one day after launch?",
-   "n_legs": 8,
-   "gross": 0.889,
-   "fees": 0.00109231,
-   "net": 0.88790769,
-   "capital": 0.11209231,
-   "roi": 7.92121859206934,
-   "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "8/8",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$500M ",
-     "ask": 0.021,
-     "fee": 0.01,
-     "token": "42645635688384173938505005153732536262139883933750646945028210271328873690888"
-    },
-    {
-     "label": "$1B",
-     "ask": 0.014,
-     "fee": 0.01,
-     "token": "55736535775539231856682158017890031261644294952589300517957218393676136917293"
-    },
-    {
-     "label": "$3B",
-     "ask": 0.009,
-     "fee": 0.01,
-     "token": "10354824396290237452261900772542438328647475212250295212595180489652143431127"
-    },
-    {
-     "label": "$5B",
-     "ask": 0.007,
-     "fee": 0.01,
-     "token": "48038385638420877977396364502718350116889021443391903481044114768441218972760"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.01,
-     "fee": 0.01,
-     "token": "3783874556587832518151104525711027133710881159533628607061884012946071097261"
-    },
-    {
-     "label": "$100M",
-     "ask": 0.01,
-     "fee": 0.01,
-     "token": "38175379283808228327034811002747441529537312086974479792536732908990840238523"
-    },
-    {
-     "label": "$100M",
-     "ask": 0.019,
-     "fee": 0.01,
-     "token": "15390584632108771016450588704807221443840679092964759511537241445184106992060"
-    },
-    {
-     "label": "$300M",
-     "ask": 0.021,
-     "fee": 0.01,
-     "token": "46636592743319383924405256772168587714503779223013840936712367884124732324660"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "opensea-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -482,11 +482,11 @@
    "venue": "polymarket",
    "event": "StandX FDV above ___ one day after launch?",
    "n_legs": 11,
-   "gross": 0.8069999999999999,
-   "fees": 0.0018919100000000001,
-   "net": 0.8051080899999999,
-   "capital": 0.19489191,
-   "roi": 4.131049308306332,
+   "gross": 0.8049999999999999,
+   "fees": 0.00191143,
+   "net": 0.8030885699999999,
+   "capital": 0.19691143,
+   "roi": 4.0784253610874694,
    "url": "https://polymarket.com/event/standx-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "11/11",
@@ -542,7 +542,7 @@
     },
     {
      "label": "$10B",
-     "ask": 0.011,
+     "ask": 0.013,
      "fee": 0.01,
      "token": "95534434999296497184506608723915109703063669617513491421335057715681127323952"
     },
@@ -566,11 +566,11 @@
    "venue": "polymarket",
    "event": "Ink FDV above ___ one day after launch?",
    "n_legs": 6,
-   "gross": 0.778,
-   "fees": 0.0021360199999999998,
-   "net": 0.77586398,
-   "capital": 0.22413602,
-   "roi": 3.461576501626111,
+   "gross": 0.777,
+   "fees": 0.00214521,
+   "net": 0.77485479,
+   "capital": 0.22514521,
+   "roi": 3.441577948738061,
    "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "6/6",
@@ -590,7 +590,7 @@
     },
     {
      "label": "$1B",
-     "ask": 0.04,
+     "ask": 0.044,
      "fee": 0.01,
      "token": "1669403929476904842828383184875082532297077185996813535692439685266884704967"
     },
@@ -608,7 +608,7 @@
     },
     {
      "label": "$250M",
-     "ask": 0.044,
+     "ask": 0.041,
      "fee": 0.01,
      "token": "49751776725733588244395184486412039518296526355814856771895286561834282437757"
     }
@@ -620,11 +620,11 @@
    "venue": "polymarket",
    "event": "Democratic 2028 presidential odds hit __ by December 31?",
    "n_legs": 4,
-   "gross": 0.756,
-   "fees": 0.00220642,
-   "net": 0.75379358,
-   "capital": 0.24620641999999998,
-   "roi": 3.0616325114511636,
+   "gross": 0.76,
+   "fees": 0.00216906,
+   "net": 0.7578309400000001,
+   "capital": 0.24216906,
+   "roi": 3.129346663855408,
    "url": "https://polymarket.com/event/democratic-2028-presidential-odds-hit-by-december-31",
    "neg_risk": false,
    "coverage": "4/4",
@@ -632,7 +632,7 @@
    "legs": [
     {
      "label": "\u2191 75%",
-     "ask": 0.035,
+     "ask": 0.031,
      "fee": 0.01,
      "token": "105489969050032233439143399445907130754224210317733613352298571274866380120323"
     },
@@ -662,11 +662,11 @@
    "venue": "polymarket",
    "event": "Which country will join Abraham Accords before 2027?",
    "n_legs": 12,
-   "gross": 0.725,
+   "gross": 0.728,
    "fees": 0.0,
-   "net": 0.725,
-   "capital": 0.275,
-   "roi": 2.6363636363636362,
+   "net": 0.728,
+   "capital": 0.272,
+   "roi": 2.676470588235294,
    "url": "https://polymarket.com/event/which-country-will-join-abraham-accords-before-2027",
    "neg_risk": false,
    "coverage": "12/12",
@@ -740,7 +740,7 @@
     },
     {
      "label": "Somaliland",
-     "ask": 0.048,
+     "ask": 0.045,
      "fee": 0.0,
      "token": "70026524713009669538763377800911903794570186848119999786864842995489783143838"
     }
@@ -752,11 +752,11 @@
    "venue": "polymarket",
    "event": "Abstract FDV above ___ one day after launch?",
    "n_legs": 9,
-   "gross": 0.6799999999999999,
-   "fees": 0.00308382,
-   "net": 0.67691618,
-   "capital": 0.32308382,
-   "roi": 2.0951720206849105,
+   "gross": 0.683,
+   "fees": 0.00305569,
+   "net": 0.67994431,
+   "capital": 0.32005569,
+   "roi": 2.124456246973769,
    "url": "https://polymarket.com/event/abstract-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "9/9",
@@ -764,7 +764,7 @@
    "legs": [
     {
      "label": "$200M",
-     "ask": 0.034,
+     "ask": 0.032,
      "fee": 0.01,
      "token": "84358917457786118111350061347880730021105314335676049736086740763081010842066"
     },
@@ -794,7 +794,7 @@
     },
     {
      "label": "$1.5B",
-     "ask": 0.028,
+     "ask": 0.027,
      "fee": 0.01,
      "token": "34006275526941913730889063441517864419431100389141199685409808212815618919830"
     },
@@ -884,11 +884,11 @@
    "venue": "polymarket",
    "event": "What price will Solana hit on December 12?",
    "n_legs": 10,
-   "gross": 0.577,
-   "fees": 0.0034644700000000003,
-   "net": 0.5735355299999999,
-   "capital": 0.42646447,
-   "roi": 1.3448612260711892,
+   "gross": 0.5740000000000001,
+   "fees": 0.00349364,
+   "net": 0.5705063600000001,
+   "capital": 0.42949364,
+   "roi": 1.3283231854143407,
    "url": "https://polymarket.com/event/what-price-will-solana-hit-on-december-12-2026",
    "neg_risk": false,
    "coverage": "10/10",
@@ -932,13 +932,13 @@
     },
     {
      "label": "\u2193 50",
-     "ask": 0.015,
+     "ask": 0.017,
      "fee": 0.01,
      "token": "897777539983090536444676867484124058664163830799843883957828417095687208960"
     },
     {
      "label": "\u2193 45",
-     "ask": 0.009,
+     "ask": 0.01,
      "fee": 0.01,
      "token": "845309832932410285576680677979527919986812814127233789532830621261189087232"
     },
@@ -957,6 +957,90 @@
    ],
    "kind": "intra-event",
    "event_slug": "what-price-will-solana-hit-on-december-12-2026"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Which countries will recognize Palestine before 2027?",
+   "n_legs": 11,
+   "gross": 0.572,
+   "fees": 0.0040058,
+   "net": 0.5679942,
+   "capital": 0.43200580000000005,
+   "roi": 1.3147837366998312,
+   "url": "https://polymarket.com/event/which-countries-will-recognize-palestine-before-2027",
+   "neg_risk": false,
+   "coverage": "11/11",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Israel",
+     "ask": 0.02,
+     "fee": 0.01,
+     "token": "93339675882769647676664658465552291734945388790827578930345109911983720637964"
+    },
+    {
+     "label": "United States",
+     "ask": 0.016,
+     "fee": 0.01,
+     "token": "31196252735049957083374976220677288571569171003172878478181514853311587772855"
+    },
+    {
+     "label": "Italy",
+     "ask": 0.021,
+     "fee": 0.01,
+     "token": "16019571385933864398824687714763417628645678500362427226163740503698239790149"
+    },
+    {
+     "label": "The Netherlands",
+     "ask": 0.03,
+     "fee": 0.01,
+     "token": "67289858866759555330449286775362832378193973230368657902755847806096722848893"
+    },
+    {
+     "label": "Japan",
+     "ask": 0.031,
+     "fee": 0.01,
+     "token": "93747925421850041253162608689384881978335585009417855471648896512595953733092"
+    },
+    {
+     "label": "Germany",
+     "ask": 0.05,
+     "fee": 0.01,
+     "token": "21932159496158844457790243656976073986638859993142115623608466574306792348767"
+    },
+    {
+     "label": "Belgium",
+     "ask": 0.134,
+     "fee": 0.01,
+     "token": "29969619609448147028189365047999793627029193823062887741288558156685222971915"
+    },
+    {
+     "label": "Finland",
+     "ask": 0.034,
+     "fee": 0.01,
+     "token": "91293556511988900538926806981948713907225537435439161744582315555436298554300"
+    },
+    {
+     "label": "Austria",
+     "ask": 0.028,
+     "fee": 0.01,
+     "token": "48231183216571643313157297374589383018034610842876126346275028070200172098914"
+    },
+    {
+     "label": "Greece",
+     "ask": 0.035,
+     "fee": 0.01,
+     "token": "9568640529628232620171982414821256284849638329588081306176647962997142501307"
+    },
+    {
+     "label": "New Zealand",
+     "ask": 0.029,
+     "fee": 0.01,
+     "token": "65570926759968481664272006070778261573308784359007307417544721102990194386816"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-countries-will-recognize-palestine-before-2027"
   },
   {
    "venue": "polymarket",
@@ -1002,97 +1086,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "Which countries will recognize Palestine before 2027?",
-   "n_legs": 11,
-   "gross": 0.563,
-   "fees": 0.00407087,
-   "net": 0.55892913,
-   "capital": 0.44107087,
-   "roi": 1.2672093489193699,
-   "url": "https://polymarket.com/event/which-countries-will-recognize-palestine-before-2027",
-   "neg_risk": false,
-   "coverage": "11/11",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Israel",
-     "ask": 0.02,
-     "fee": 0.01,
-     "token": "93339675882769647676664658465552291734945388790827578930345109911983720637964"
-    },
-    {
-     "label": "United States",
-     "ask": 0.016,
-     "fee": 0.01,
-     "token": "31196252735049957083374976220677288571569171003172878478181514853311587772855"
-    },
-    {
-     "label": "Italy",
-     "ask": 0.021,
-     "fee": 0.01,
-     "token": "16019571385933864398824687714763417628645678500362427226163740503698239790149"
-    },
-    {
-     "label": "The Netherlands",
-     "ask": 0.03,
-     "fee": 0.01,
-     "token": "67289858866759555330449286775362832378193973230368657902755847806096722848893"
-    },
-    {
-     "label": "Japan",
-     "ask": 0.031,
-     "fee": 0.01,
-     "token": "93747925421850041253162608689384881978335585009417855471648896512595953733092"
-    },
-    {
-     "label": "Germany",
-     "ask": 0.05,
-     "fee": 0.01,
-     "token": "21932159496158844457790243656976073986638859993142115623608466574306792348767"
-    },
-    {
-     "label": "Belgium",
-     "ask": 0.143,
-     "fee": 0.01,
-     "token": "29969619609448147028189365047999793627029193823062887741288558156685222971915"
-    },
-    {
-     "label": "Finland",
-     "ask": 0.034,
-     "fee": 0.01,
-     "token": "91293556511988900538926806981948713907225537435439161744582315555436298554300"
-    },
-    {
-     "label": "Austria",
-     "ask": 0.028,
-     "fee": 0.01,
-     "token": "48231183216571643313157297374589383018034610842876126346275028070200172098914"
-    },
-    {
-     "label": "Greece",
-     "ask": 0.035,
-     "fee": 0.01,
-     "token": "9568640529628232620171982414821256284849638329588081306176647962997142501307"
-    },
-    {
-     "label": "New Zealand",
-     "ask": 0.029,
-     "fee": 0.01,
-     "token": "65570926759968481664272006070778261573308784359007307417544721102990194386816"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-countries-will-recognize-palestine-before-2027"
-  },
-  {
-   "venue": "polymarket",
    "event": "Which countries will recognize Israel by December 31?",
    "n_legs": 16,
-   "gross": 0.552,
+   "gross": 0.55,
    "fees": 0.0,
-   "net": 0.552,
-   "capital": 0.448,
-   "roi": 1.2321428571428572,
+   "net": 0.55,
+   "capital": 0.45,
+   "roi": 1.2222222222222223,
    "url": "https://polymarket.com/event/which-countries-will-recognize-israel-by-december-31",
    "neg_risk": false,
    "coverage": "16/16",
@@ -1136,7 +1136,7 @@
     },
     {
      "label": "Pakistan",
-     "ask": 0.031,
+     "ask": 0.038,
      "fee": 0.0,
      "token": "61782437453393455873421902608347180052608940662115680015572295454535780744936"
     },
@@ -1166,13 +1166,13 @@
     },
     {
      "label": "Qatar",
-     "ask": 0.023,
+     "ask": 0.022,
      "fee": 0.0,
      "token": "25127138385919514206272578282716394996449590382299508752461143644236965716313"
     },
     {
      "label": "Indonesia",
-     "ask": 0.045,
+     "ask": 0.041,
      "fee": 0.0,
      "token": "46467850666586016891017914548299567275100357929816009318356054834604477300488"
     },
@@ -1263,6 +1263,48 @@
    ],
    "kind": "intra-event",
    "event_slug": "which-countries-will-send-warships-through-the-strait-of-hormuz-by-december-31"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Which countries will make Eric Adams a citizen?",
+   "n_legs": 4,
+   "gross": 0.537,
+   "fees": 0.01985055,
+   "net": 0.51714945,
+   "capital": 0.48285055,
+   "roi": 1.0710341947420376,
+   "url": "https://polymarket.com/event/which-countries-will-make-eric-adams-a-citizen",
+   "neg_risk": false,
+   "coverage": "4/4",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Israel",
+     "ask": 0.18,
+     "fee": 0.05,
+     "token": "95355901031387175880567501631369943978240600568110387279774765367280096374459"
+    },
+    {
+     "label": "China",
+     "ask": 0.15,
+     "fee": 0.05,
+     "token": "75372670002076640870983428012710020138658148241362092488368703945224209464319"
+    },
+    {
+     "label": "Russia",
+     "ask": 0.1,
+     "fee": 0.05,
+     "token": "29186893076569673810625567424728944676403568927292074144859447558962009310128"
+    },
+    {
+     "label": "Sudan",
+     "ask": 0.033,
+     "fee": 0.05,
+     "token": "60711600044911013129812153877583835643866900868893575940828812997167139077987"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-countries-will-make-eric-adams-a-citizen"
   },
   {
    "venue": "polymarket",
@@ -1428,55 +1470,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "Which countries will make Eric Adams a citizen?",
-   "n_legs": 4,
-   "gross": 0.504,
-   "fees": 0.020905200000000002,
-   "net": 0.4830948,
-   "capital": 0.5169052,
-   "roi": 0.9345907141193396,
-   "url": "https://polymarket.com/event/which-countries-will-make-eric-adams-a-citizen",
-   "neg_risk": false,
-   "coverage": "4/4",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Israel",
-     "ask": 0.21,
-     "fee": 0.05,
-     "token": "95355901031387175880567501631369943978240600568110387279774765367280096374459"
-    },
-    {
-     "label": "China",
-     "ask": 0.15,
-     "fee": 0.05,
-     "token": "75372670002076640870983428012710020138658148241362092488368703945224209464319"
-    },
-    {
-     "label": "Russia",
-     "ask": 0.1,
-     "fee": 0.05,
-     "token": "29186893076569673810625567424728944676403568927292074144859447558962009310128"
-    },
-    {
-     "label": "Sudan",
-     "ask": 0.036,
-     "fee": 0.05,
-     "token": "60711600044911013129812153877583835643866900868893575940828812997167139077987"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-countries-will-make-eric-adams-a-citizen"
-  },
-  {
-   "venue": "polymarket",
    "event": "Which countries will join the Mecca Agreement by December 31?",
    "n_legs": 16,
-   "gross": 0.41800000000000004,
+   "gross": 0.41900000000000004,
    "fees": 0.0,
-   "net": 0.41800000000000004,
-   "capital": 0.582,
-   "roi": 0.7182130584192441,
+   "net": 0.41900000000000004,
+   "capital": 0.581,
+   "roi": 0.7211703958691912,
    "url": "https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31",
    "neg_risk": false,
    "coverage": "16/16",
@@ -1544,7 +1544,7 @@
     },
     {
      "label": "Qatar",
-     "ask": 0.045,
+     "ask": 0.044,
      "fee": 0.0,
      "token": "74672712251238887391117977761107663473493368332822228550115427179991638350360"
     },
@@ -1584,61 +1584,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "\"Zero A.D.: The Birth of Christ\" Rotten Tomatoes Score?",
-   "n_legs": 5,
-   "gross": 0.405,
-   "fees": 0.00331827,
-   "net": 0.40168173,
-   "capital": 0.5983182699999999,
-   "roi": 0.671351269283487,
-   "url": "https://polymarket.com/event/zero-ad-the-birth-of-christ-rotten-tomatoes-score-20261214",
-   "neg_risk": false,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "45+",
-     "ask": 0.51,
-     "fee": 0.01,
-     "token": "877941221743745461698532706578571203180426093753438006113947812948135116800"
-    },
-    {
-     "label": "50+",
-     "ask": 0.052,
-     "fee": 0.01,
-     "token": "592392694671895497241029259329432815576991294333202555977846168129388937216"
-    },
-    {
-     "label": "55+",
-     "ask": 0.013,
-     "fee": 0.01,
-     "token": "572976062500343227283248767984124264795307908211510318249882100059770716160"
-    },
-    {
-     "label": "60+",
-     "ask": 0.01,
-     "fee": 0.01,
-     "token": "541063750702445520037211093737868108151207744123681837342361964007059881984"
-    },
-    {
-     "label": "65+",
-     "ask": 0.01,
-     "fee": 0.01,
-     "token": "666131968527942035414439912467735120619363265467782228872480469522917097472"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "zero-ad-the-birth-of-christ-rotten-tomatoes-score-20261214"
-  },
-  {
-   "venue": "polymarket",
    "event": "Which countries will Trump make new trade deals with before 2027?",
    "n_legs": 17,
-   "gross": 0.406,
-   "fees": 0.00561256,
-   "net": 0.40038744000000004,
-   "capital": 0.59961256,
-   "roi": 0.667743584290496,
+   "gross": 0.41300000000000003,
+   "fees": 0.00555229,
+   "net": 0.40744771,
+   "capital": 0.59255229,
+   "roi": 0.6876147757356571,
    "url": "https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
    "neg_risk": false,
    "coverage": "17/17",
@@ -1658,7 +1610,7 @@
     },
     {
      "label": "Canada",
-     "ask": 0.043,
+     "ask": 0.042,
      "fee": 0.01,
      "token": "102464696003391217714853409558435064773297058359680732644027894289877676255047"
     },
@@ -1688,7 +1640,7 @@
     },
     {
      "label": "Vietnam",
-     "ask": 0.077,
+     "ask": 0.071,
      "fee": 0.01,
      "token": "43780339245744211675952238298717926577444986245746832289687385880328426779007"
     },
@@ -1749,6 +1701,54 @@
    ],
    "kind": "intra-event",
    "event_slug": "which-countries-will-trump-make-new-trade-deals-with-before-2027-921"
+  },
+  {
+   "venue": "polymarket",
+   "event": "\"Zero A.D.: The Birth of Christ\" Rotten Tomatoes Score?",
+   "n_legs": 5,
+   "gross": 0.405,
+   "fees": 0.00331827,
+   "net": 0.40168173,
+   "capital": 0.5983182699999999,
+   "roi": 0.671351269283487,
+   "url": "https://polymarket.com/event/zero-ad-the-birth-of-christ-rotten-tomatoes-score-20261214",
+   "neg_risk": false,
+   "coverage": "5/5",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "45+",
+     "ask": 0.51,
+     "fee": 0.01,
+     "token": "877941221743745461698532706578571203180426093753438006113947812948135116800"
+    },
+    {
+     "label": "50+",
+     "ask": 0.052,
+     "fee": 0.01,
+     "token": "592392694671895497241029259329432815576991294333202555977846168129388937216"
+    },
+    {
+     "label": "55+",
+     "ask": 0.013,
+     "fee": 0.01,
+     "token": "572976062500343227283248767984124264795307908211510318249882100059770716160"
+    },
+    {
+     "label": "60+",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "541063750702445520037211093737868108151207744123681837342361964007059881984"
+    },
+    {
+     "label": "65+",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "666131968527942035414439912467735120619363265467782228872480469522917097472"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "zero-ad-the-birth-of-christ-rotten-tomatoes-score-20261214"
   },
   {
    "venue": "polymarket",
@@ -1856,11 +1856,11 @@
    "venue": "polymarket",
    "event": "Pro Football: Justin Herbert 2026-27 Regular Season Passing Yards",
    "n_legs": 5,
-   "gross": 0.383,
-   "fees": 0.025290550000000002,
-   "net": 0.35770945,
-   "capital": 0.64229055,
-   "roi": 0.5569277798030813,
+   "gross": 0.37,
+   "fees": 0.025675000000000003,
+   "net": 0.344325,
+   "capital": 0.655675,
+   "roi": 0.525145842071148,
    "url": "https://polymarket.com/event/justin-herbert-passing-yards-2026-27",
    "neg_risk": false,
    "coverage": "5/5",
@@ -1868,7 +1868,7 @@
    "legs": [
     {
      "label": "3,099.5+ passing yards",
-     "ask": 0.24,
+     "ask": 0.25,
      "fee": 0.05,
      "token": "74806810001847288017519339384079888504762055622078205628189656579715799812029"
     },
@@ -1886,7 +1886,7 @@
     },
     {
      "label": "3,849.5+ passing yards",
-     "ask": 0.067,
+     "ask": 0.07,
      "fee": 0.05,
      "token": "115138146524812965771719931390128055515869176936371447783465308780930531327491"
     },
@@ -1904,11 +1904,11 @@
    "venue": "polymarket",
    "event": "Reya FDV above ___ one day after launch?",
    "n_legs": 8,
-   "gross": 0.30900000000000005,
-   "fees": 0.0059868099999999995,
-   "net": 0.30301319000000004,
-   "capital": 0.69698681,
-   "roi": 0.43474738065703145,
+   "gross": 0.30999999999999994,
+   "fees": 0.0059802399999999995,
+   "net": 0.3040197599999999,
+   "capital": 0.69598024,
+   "roi": 0.4368224017394515,
    "url": "https://polymarket.com/event/reya-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "8/8",
@@ -1922,7 +1922,7 @@
     },
     {
      "label": "$40M",
-     "ask": 0.172,
+     "ask": 0.171,
      "fee": 0.01,
      "token": "3358846643845831375173377665034162404051246974253302795071076795882921063810"
     },
@@ -2037,10 +2037,10 @@
    "event": "What price will XRP hit on December 12?",
    "n_legs": 10,
    "gross": 0.28500000000000003,
-   "fees": 0.00564151,
-   "net": 0.27935849,
-   "capital": 0.72064151,
-   "roi": 0.38765250977563037,
+   "fees": 0.00559951,
+   "net": 0.27940049000000006,
+   "capital": 0.72059951,
+   "roi": 0.38773338882786645,
    "url": "https://polymarket.com/event/what-price-will-xrp-hit-on-december-12-2026",
    "neg_risk": false,
    "coverage": "10/10",
@@ -2072,13 +2072,13 @@
     },
     {
      "label": "\u2191 0.80",
-     "ask": 0.35,
+     "ask": 0.36,
      "fee": 0.01,
      "token": "508802689531425247039247339832652474694973884301727025687747981091843080192"
     },
     {
      "label": "\u2193 0.75",
-     "ask": 0.15,
+     "ask": 0.14,
      "fee": 0.01,
      "token": "677502043917967860627722126861960011148926749223717493370635410411404394496"
     },
@@ -2405,62 +2405,14 @@
    "event_slug": "cloudflare-ceos-encryption-warning-what-was-found"
   },
   {
-   "venue": "kalshi",
-   "event": "Who will be the next President of the Federal Reserve Bank of Atlanta?",
-   "n_legs": 5,
-   "gross": 0.14,
-   "fees": 0.07,
-   "net": 0.07,
-   "capital": 0.9299999999999999,
-   "roi": 0.07526881720430109,
-   "url": "https://kalshi.com/events/KXNEXTATLFED-30JAN01",
-   "neg_risk": null,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Rebecca Patterson",
-     "ask": 0.11,
-     "fee": 0.07,
-     "ticker": "KXNEXTATLFED-30JAN01-RPAT"
-    },
-    {
-     "label": "Michael Faulkender",
-     "ask": 0.43,
-     "fee": 0.07,
-     "ticker": "KXNEXTATLFED-30JAN01-MFAU"
-    },
-    {
-     "label": "Marc Sumerlin",
-     "ask": 0.19,
-     "fee": 0.07,
-     "ticker": "KXNEXTATLFED-30JAN01-MSUM"
-    },
-    {
-     "label": "Paula Tkac",
-     "ask": 0.02,
-     "fee": 0.07,
-     "ticker": "KXNEXTATLFED-30JAN01-PTKA"
-    },
-    {
-     "label": "David Altig",
-     "ask": 0.11,
-     "fee": 0.07,
-     "ticker": "KXNEXTATLFED-30JAN01-DALT"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "KXNEXTATLFED-30JAN01"
-  },
-  {
    "venue": "polymarket",
    "event": "What price will Ethereum hit on December 12?",
    "n_legs": 14,
-   "gross": 0.06700000000000006,
-   "fees": 0.005310130000000001,
-   "net": 0.061689870000000056,
-   "capital": 0.93831013,
-   "roi": 0.06574571458585879,
+   "gross": 0.08800000000000008,
+   "fees": 0.0053374600000000005,
+   "net": 0.08266254000000008,
+   "capital": 0.9173374599999999,
+   "roi": 0.09011137515304354,
    "url": "https://polymarket.com/event/what-price-will-ethereum-hit-on-december-12-2026",
    "neg_risk": false,
    "coverage": "14/14",
@@ -2510,13 +2462,13 @@
     },
     {
      "label": "\u2193 1,450",
-     "ask": 0.6,
+     "ask": 0.58,
      "fee": 0.01,
      "token": "742781477592808464999229092146213632580572722133402955000978979652659838976"
     },
     {
      "label": "\u2193 1,400",
-     "ask": 0.067,
+     "ask": 0.066,
      "fee": 0.01,
      "token": "724917883181462498903648845280230290890555781326513987496528345402091503616"
     },
@@ -2555,14 +2507,62 @@
    "event_slug": "what-price-will-ethereum-hit-on-december-12-2026"
   },
   {
+   "venue": "kalshi",
+   "event": "Who will be the next President of the Federal Reserve Bank of Atlanta?",
+   "n_legs": 5,
+   "gross": 0.14,
+   "fees": 0.07,
+   "net": 0.07,
+   "capital": 0.9299999999999999,
+   "roi": 0.07526881720430109,
+   "url": "https://kalshi.com/events/KXNEXTATLFED-30JAN01",
+   "neg_risk": null,
+   "coverage": "5/5",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Rebecca Patterson",
+     "ask": 0.11,
+     "fee": 0.07,
+     "ticker": "KXNEXTATLFED-30JAN01-RPAT"
+    },
+    {
+     "label": "Michael Faulkender",
+     "ask": 0.43,
+     "fee": 0.07,
+     "ticker": "KXNEXTATLFED-30JAN01-MFAU"
+    },
+    {
+     "label": "Marc Sumerlin",
+     "ask": 0.19,
+     "fee": 0.07,
+     "ticker": "KXNEXTATLFED-30JAN01-MSUM"
+    },
+    {
+     "label": "Paula Tkac",
+     "ask": 0.02,
+     "fee": 0.07,
+     "ticker": "KXNEXTATLFED-30JAN01-PTKA"
+    },
+    {
+     "label": "David Altig",
+     "ask": 0.11,
+     "fee": 0.07,
+     "ticker": "KXNEXTATLFED-30JAN01-DALT"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "KXNEXTATLFED-30JAN01"
+  },
+  {
    "venue": "polymarket",
    "event": "Who will Trump pardon before 2027?",
    "n_legs": 31,
    "gross": 0.06000000000000005,
-   "fees": 0.00892538,
-   "net": 0.05107462000000006,
-   "capital": 0.9489253799999999,
-   "roi": 0.05382364206551211,
+   "fees": 0.00892682,
+   "net": 0.05107318000000005,
+   "capital": 0.94892682,
+   "roi": 0.053822042884192116,
    "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
    "neg_risk": false,
    "coverage": "31/31",
@@ -2642,7 +2642,7 @@
     },
     {
      "label": "Matt Gaetz",
-     "ask": 0.095,
+     "ask": 0.094,
      "fee": 0.01,
      "token": "25063292473386277227011473168881997171764652686060498192315889983577636346378"
     },
@@ -2660,7 +2660,7 @@
     },
     {
      "label": "Bob Menendez",
-     "ask": 0.022,
+     "ask": 0.023,
      "fee": 0.01,
      "token": "8757046951827304258708801350813200063261958279019102266969717508622332794954"
     },
@@ -2976,69 +2976,51 @@
   },
   {
    "venue": "polymarket",
-   "event": "What will OpenAI's IPO valuation be?",
-   "n_legs": 8,
-   "gross": 0.019000000000000017,
-   "fees": 0.038660850000000004,
-   "net": -0.019660849999999987,
-   "capital": 1.01966085,
-   "roi": -0.019281754320566478,
-   "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be",
+   "event": "South African Reserve Bank Decision in March?",
+   "n_legs": 5,
+   "gross": 0.008000000000000007,
+   "fees": 0.0065631000000000005,
+   "net": 0.0014369000000000066,
+   "capital": 0.9985631,
+   "roi": 0.0014389676526200563,
+   "url": "https://polymarket.com/event/south-african-reserve-bank-decision-in-march-2027",
    "neg_risk": true,
-   "coverage": "8/8",
+   "coverage": "5/5",
    "tier": 1,
    "legs": [
     {
-     "label": "<$1T",
-     "ask": 0.299,
-     "fee": 0.05,
-     "token": "34364770132628089445663861616190474086377373921155601806483803672069358703472"
+     "label": "50+ bps decrease",
+     "ask": 0.079,
+     "fee": 0.01,
+     "token": "42104565182824370667767191974570854358554826097790616321541003162040853187954"
     },
     {
-     "label": "$1.0T\u2013$1.25T",
-     "ask": 0.243,
-     "fee": 0.05,
-     "token": "114487067577642371601428611604681794638789803278847876315680192458265598009713"
+     "label": "25 bps decrease",
+     "ask": 0.085,
+     "fee": 0.01,
+     "token": "77546288596773329709336612549798628007838111565722475727736914402006000612219"
     },
     {
-     "label": "$1.25T\u2013$1.5T",
-     "ask": 0.206,
-     "fee": 0.05,
-     "token": "52540429872218211610913704779925694751511190737693260642338453325177504847893"
+     "label": "No Change",
+     "ask": 0.5,
+     "fee": 0.01,
+     "token": "66177855937218292633942897136307785223088771604922519025717350461434323320487"
     },
     {
-     "label": "$1.5T\u2013$1.75T",
-     "ask": 0.11,
-     "fee": 0.05,
-     "token": "108608046186389916588310792096178633814905721316446771031388214199119594568887"
+     "label": "25 bps increase",
+     "ask": 0.26,
+     "fee": 0.01,
+     "token": "36534518892106781642544231473472889903666799503777484880476311676731596586260"
     },
     {
-     "label": "$1.75T\u2013$2.0T",
-     "ask": 0.057,
-     "fee": 0.05,
-     "token": "20528705226080175194613421874381364675165566442600364131554921862701273855456"
-    },
-    {
-     "label": "$2.0T\u2013$2.25T",
-     "ask": 0.018,
-     "fee": 0.05,
-     "token": "18988064035400045381851606224734135492442938573764421352194183729249368763649"
-    },
-    {
-     "label": "$2.25T\u2013$2.5T",
-     "ask": 0.018,
-     "fee": 0.05,
-     "token": "1864093973955192781274337662717324783471056371971076761805445913596227268574"
-    },
-    {
-     "label": "$2.5T+",
-     "ask": 0.03,
-     "fee": 0.05,
-     "token": "103237098062510886690443421829712169490186159801502289336394100213621790984195"
+     "label": "50+ bps increase",
+     "ask": 0.068,
+     "fee": 0.01,
+     "token": "3068344122837014088356399062089895989875579381527524900741791945034561389730"
     }
    ],
    "kind": "intra-event",
-   "event_slug": "what-will-openais-ipo-valuation-be"
+   "event_slug": "south-african-reserve-bank-decision-in-march-2027"
   },
   {
    "venue": "kalshi",
