@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T03:30:53Z",
-  "ts": 1797132653.1807578,
-  "scan_seconds": 19.4,
+  "generated_at": "2026-12-13T03:35:38Z",
+  "ts": 1797132938.7937958,
+  "scan_seconds": 9.5,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 301 binary + 1678 multi | kalshi: 5000 events -> 79 binary + 4730 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 304 binary + 1680 multi | kalshi: 5000 events -> 79 binary + 4730 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -240,6 +240,72 @@
   },
   {
    "venue": "polymarket",
+   "event": "Opensea FDV above ___ one day after launch?",
+   "n_legs": 8,
+   "gross": 0.891,
+   "fees": 0.00107261,
+   "net": 0.88992739,
+   "capital": 0.11007261,
+   "roi": 8.084912222940838,
+   "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "8/8",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$500M ",
+     "ask": 0.021,
+     "fee": 0.01,
+     "token": "42645635688384173938505005153732536262139883933750646945028210271328873690888"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.014,
+     "fee": 0.01,
+     "token": "55736535775539231856682158017890031261644294952589300517957218393676136917293"
+    },
+    {
+     "label": "$3B",
+     "ask": 0.008,
+     "fee": 0.01,
+     "token": "10354824396290237452261900772542438328647475212250295212595180489652143431127"
+    },
+    {
+     "label": "$5B",
+     "ask": 0.006,
+     "fee": 0.01,
+     "token": "48038385638420877977396364502718350116889021443391903481044114768441218972760"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "3783874556587832518151104525711027133710881159533628607061884012946071097261"
+    },
+    {
+     "label": "$100M",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "38175379283808228327034811002747441529537312086974479792536732908990840238523"
+    },
+    {
+     "label": "$100M",
+     "ask": 0.019,
+     "fee": 0.01,
+     "token": "15390584632108771016450588704807221443840679092964759511537241445184106992060"
+    },
+    {
+     "label": "$300M",
+     "ask": 0.021,
+     "fee": 0.01,
+     "token": "46636592743319383924405256772168587714503779223013840936712367884124732324660"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "opensea-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
    "event": "How long will the December government shutdown last?",
    "n_legs": 7,
    "gross": 0.89,
@@ -297,72 +363,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "how-long-will-the-december-2026-government-shutdown-last"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Opensea FDV above ___ one day after launch?",
-   "n_legs": 8,
-   "gross": 0.89,
-   "fees": 0.00108244,
-   "net": 0.88891756,
-   "capital": 0.11108244,
-   "roi": 8.002322959416448,
-   "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "8/8",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$500M ",
-     "ask": 0.021,
-     "fee": 0.01,
-     "token": "42645635688384173938505005153732536262139883933750646945028210271328873690888"
-    },
-    {
-     "label": "$1B",
-     "ask": 0.014,
-     "fee": 0.01,
-     "token": "55736535775539231856682158017890031261644294952589300517957218393676136917293"
-    },
-    {
-     "label": "$3B",
-     "ask": 0.009,
-     "fee": 0.01,
-     "token": "10354824396290237452261900772542438328647475212250295212595180489652143431127"
-    },
-    {
-     "label": "$5B",
-     "ask": 0.006,
-     "fee": 0.01,
-     "token": "48038385638420877977396364502718350116889021443391903481044114768441218972760"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.01,
-     "fee": 0.01,
-     "token": "3783874556587832518151104525711027133710881159533628607061884012946071097261"
-    },
-    {
-     "label": "$100M",
-     "ask": 0.01,
-     "fee": 0.01,
-     "token": "38175379283808228327034811002747441529537312086974479792536732908990840238523"
-    },
-    {
-     "label": "$100M",
-     "ask": 0.019,
-     "fee": 0.01,
-     "token": "15390584632108771016450588704807221443840679092964759511537241445184106992060"
-    },
-    {
-     "label": "$300M",
-     "ask": 0.021,
-     "fee": 0.01,
-     "token": "46636592743319383924405256772168587714503779223013840936712367884124732324660"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "opensea-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -488,11 +488,11 @@
    "venue": "polymarket",
    "event": "Ink FDV above ___ one day after launch?",
    "n_legs": 6,
-   "gross": 0.84,
-   "fees": 0.00155456,
-   "net": 0.83844544,
-   "capital": 0.16155456,
-   "roi": 5.189859326780995,
+   "gross": 0.847,
+   "fees": 0.00148917,
+   "net": 0.8455108299999999,
+   "capital": 0.15448917,
+   "roi": 5.472945644021519,
    "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "6/6",
@@ -500,7 +500,7 @@
    "legs": [
     {
      "label": "$100M",
-     "ask": 0.041,
+     "ask": 0.037,
      "fee": 0.01,
      "token": "76031544377055892909634427325494065810670102278524674929544175839523888572965"
     },
@@ -518,19 +518,19 @@
     },
     {
      "label": "$2B",
-     "ask": 0.025,
+     "ask": 0.024,
      "fee": 0.01,
      "token": "28866225543465128139768756566484608339364822624537993610950548450652388284923"
     },
     {
      "label": "$3B",
-     "ask": 0.026,
+     "ask": 0.025,
      "fee": 0.01,
      "token": "62836153256928133814009769001621857001861776619852327874384799258416226066078"
     },
     {
      "label": "$250M",
-     "ask": 0.025,
+     "ask": 0.024,
      "fee": 0.01,
      "token": "49751776725733588244395184486412039518296526355814856771895286561834282437757"
     }
@@ -1632,126 +1632,6 @@
   },
   {
    "venue": "polymarket",
-   "event": "Which countries will Trump make new trade deals with before 2027?",
-   "n_legs": 17,
-   "gross": 0.42400000000000004,
-   "fees": 0.00544806,
-   "net": 0.41855194000000007,
-   "capital": 0.5814480599999999,
-   "roi": 0.7198440734328018,
-   "url": "https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
-   "neg_risk": false,
-   "coverage": "17/17",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "European Union",
-     "ask": 0.054,
-     "fee": 0.01,
-     "token": "85643922016628571811423193599335422336417285757760469578880701276782581332320"
-    },
-    {
-     "label": "India",
-     "ask": 0.028,
-     "fee": 0.01,
-     "token": "15956716365476211612502136275144529677999675468726683505087289708083638299709"
-    },
-    {
-     "label": "Canada",
-     "ask": 0.042,
-     "fee": 0.01,
-     "token": "102464696003391217714853409558435064773297058359680732644027894289877676255047"
-    },
-    {
-     "label": "Brazil",
-     "ask": 0.038,
-     "fee": 0.01,
-     "token": "100767631299018610013903748441654217420171064667111012162979277479732488744960"
-    },
-    {
-     "label": "Japan",
-     "ask": 0.051,
-     "fee": 0.01,
-     "token": "59260269781652719625396146966548306488715650947368232490924019898045342867240"
-    },
-    {
-     "label": "Indonesia",
-     "ask": 0.029,
-     "fee": 0.01,
-     "token": "74702028414446550950643815635688290417128878367948069707036331867832891493701"
-    },
-    {
-     "label": "Argentina",
-     "ask": 0.01,
-     "fee": 0.01,
-     "token": "81999424059026868707894360178920326060250823925527488554303510307070213590953"
-    },
-    {
-     "label": "Vietnam",
-     "ask": 0.054,
-     "fee": 0.01,
-     "token": "43780339245744211675952238298717926577444986245746832289687385880328426779007"
-    },
-    {
-     "label": "Australia",
-     "ask": 0.006,
-     "fee": 0.01,
-     "token": "101636852133547375094110947884860993334914506959866836162073644476485777960558"
-    },
-    {
-     "label": "Mexico",
-     "ask": 0.076,
-     "fee": 0.01,
-     "token": "94614870970153502242010952450748174096731597825502476169505505717377568378474"
-    },
-    {
-     "label": "South Korea",
-     "ask": 0.007,
-     "fee": 0.01,
-     "token": "37480061466688501596287441287412956096859286916194283564307593928320601178597"
-    },
-    {
-     "label": "Israel",
-     "ask": 0.007,
-     "fee": 0.01,
-     "token": "13259153085399028359800260604087065927199218317292556631670408353753173925540"
-    },
-    {
-     "label": "Pakistan",
-     "ask": 0.006,
-     "fee": 0.01,
-     "token": "106678482949686807514521807869023997292562870600205298892083913016183200129814"
-    },
-    {
-     "label": "United Kingdom",
-     "ask": 0.082,
-     "fee": 0.01,
-     "token": "51235700649509130475781683749311117578552839338169713703604054531637268113436"
-    },
-    {
-     "label": "Russia",
-     "ask": 0.071,
-     "fee": 0.01,
-     "token": "21297929392777559334313058781068640304832418465176233510833746593282077281830"
-    },
-    {
-     "label": "South Africa",
-     "ask": 0.009,
-     "fee": 0.01,
-     "token": "61439706422605855754403908881326183132142648566869500372067417896737638514033"
-    },
-    {
-     "label": "Taiwan",
-     "ask": 0.006,
-     "fee": 0.01,
-     "token": "103294174795653683118239356510534457955953974065821669749578173376102346574561"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-countries-will-trump-make-new-trade-deals-with-before-2027-921"
-  },
-  {
-   "venue": "polymarket",
    "event": "Reya FDV above ___ one day after launch?",
    "n_legs": 8,
    "gross": 0.41000000000000003,
@@ -1815,6 +1695,126 @@
    ],
    "kind": "intra-event",
    "event_slug": "reya-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Which countries will Trump make new trade deals with before 2027?",
+   "n_legs": 17,
+   "gross": 0.406,
+   "fees": 0.00561084,
+   "net": 0.40038916,
+   "capital": 0.59961084,
+   "roi": 0.6677483682583191,
+   "url": "https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
+   "neg_risk": false,
+   "coverage": "17/17",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "European Union",
+     "ask": 0.054,
+     "fee": 0.01,
+     "token": "85643922016628571811423193599335422336417285757760469578880701276782581332320"
+    },
+    {
+     "label": "India",
+     "ask": 0.028,
+     "fee": 0.01,
+     "token": "15956716365476211612502136275144529677999675468726683505087289708083638299709"
+    },
+    {
+     "label": "Canada",
+     "ask": 0.042,
+     "fee": 0.01,
+     "token": "102464696003391217714853409558435064773297058359680732644027894289877676255047"
+    },
+    {
+     "label": "Brazil",
+     "ask": 0.038,
+     "fee": 0.01,
+     "token": "100767631299018610013903748441654217420171064667111012162979277479732488744960"
+    },
+    {
+     "label": "Japan",
+     "ask": 0.051,
+     "fee": 0.01,
+     "token": "59260269781652719625396146966548306488715650947368232490924019898045342867240"
+    },
+    {
+     "label": "Indonesia",
+     "ask": 0.029,
+     "fee": 0.01,
+     "token": "74702028414446550950643815635688290417128878367948069707036331867832891493701"
+    },
+    {
+     "label": "Argentina",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "81999424059026868707894360178920326060250823925527488554303510307070213590953"
+    },
+    {
+     "label": "Vietnam",
+     "ask": 0.054,
+     "fee": 0.01,
+     "token": "43780339245744211675952238298717926577444986245746832289687385880328426779007"
+    },
+    {
+     "label": "Australia",
+     "ask": 0.013,
+     "fee": 0.01,
+     "token": "101636852133547375094110947884860993334914506959866836162073644476485777960558"
+    },
+    {
+     "label": "Mexico",
+     "ask": 0.076,
+     "fee": 0.01,
+     "token": "94614870970153502242010952450748174096731597825502476169505505717377568378474"
+    },
+    {
+     "label": "South Korea",
+     "ask": 0.007,
+     "fee": 0.01,
+     "token": "37480061466688501596287441287412956096859286916194283564307593928320601178597"
+    },
+    {
+     "label": "Israel",
+     "ask": 0.007,
+     "fee": 0.01,
+     "token": "13259153085399028359800260604087065927199218317292556631670408353753173925540"
+    },
+    {
+     "label": "Pakistan",
+     "ask": 0.007,
+     "fee": 0.01,
+     "token": "106678482949686807514521807869023997292562870600205298892083913016183200129814"
+    },
+    {
+     "label": "United Kingdom",
+     "ask": 0.091,
+     "fee": 0.01,
+     "token": "51235700649509130475781683749311117578552839338169713703604054531637268113436"
+    },
+    {
+     "label": "Russia",
+     "ask": 0.071,
+     "fee": 0.01,
+     "token": "21297929392777559334313058781068640304832418465176233510833746593282077281830"
+    },
+    {
+     "label": "South Africa",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "61439706422605855754403908881326183132142648566869500372067417896737638514033"
+    },
+    {
+     "label": "Taiwan",
+     "ask": 0.006,
+     "fee": 0.01,
+     "token": "103294174795653683118239356510534457955953974065821669749578173376102346574561"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-countries-will-trump-make-new-trade-deals-with-before-2027-921"
   },
   {
    "venue": "polymarket",
@@ -2424,175 +2424,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "P vs BQP proven equal or unequal by end of 2027?",
-   "n_legs": 3,
-   "gross": 0.050000000000000044,
-   "fees": 0.018994999999999998,
-   "net": 0.031005000000000046,
-   "capital": 0.9689949999999999,
-   "roi": 0.03199706912832372,
-   "url": "https://polymarket.com/event/p-vs-bqp-proven-equal-or-unequal-by-end-of-2027",
-   "neg_risk": true,
-   "coverage": "3/3",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "P \u2260 BQP",
-     "ask": 0.12,
-     "fee": 0.05,
-     "token": "1222210968585347536274755874169364497593000696791930520549707482870411427840"
-    },
-    {
-     "label": "P = BQP",
-     "ask": 0.09,
-     "fee": 0.05,
-     "token": "1222210968585347536274755874169364497593000696791930520549707482870411428096"
-    },
-    {
-     "label": "Not solved by Dec 31, 2027",
-     "ask": 0.74,
-     "fee": 0.05,
-     "token": "1222210968585347536274755874169364497593000696791930520549707482870411428352"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "p-vs-bqp-proven-equal-or-unequal-by-end-of-2027"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Pete Buttigieg 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.03599999999999992,
-   "fees": 0.017206000000000003,
-   "net": 0.01879399999999992,
-   "capital": 0.9812060000000001,
-   "roi": 0.019153979898206816,
-   "url": "https://polymarket.com/event/pete-buttigieg-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce Dem run before 2028",
-     "ask": 0.068,
-     "fee": 0.05,
-     "token": "95120827810957872908292062705903746984892622433760324705320275047315985186551"
-    },
-    {
-     "label": "Runs and loses Dem nomination",
-     "ask": 0.78,
-     "fee": 0.05,
-     "token": "64106334598408066692577496197298738466462942434142214934432257189233876745978"
-    },
-    {
-     "label": "Wins Dem nomination and loses general",
-     "ask": 0.05,
-     "fee": 0.05,
-     "token": "99957681716621635848201586504044681032601612389127668905478200983630782952151"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.066,
-     "fee": 0.05,
-     "token": "61337961657282771739242801632681099345879877087868053308752228852703989674060"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "pete-buttigieg-2028-election-exact-outcome"
-  },
-  {
-   "venue": "polymarket",
-   "event": "November Unemployment Rate - Mexico",
-   "n_legs": 4,
-   "gross": 0.020000000000000018,
-   "fees": 0.006274,
-   "net": 0.013726000000000018,
-   "capital": 0.986274,
-   "roi": 0.013917025086335053,
-   "url": "https://polymarket.com/event/november-unemployment-rate-mexico",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "\u22642.8%",
-     "ask": 0.47,
-     "fee": 0.01,
-     "token": "1334477173389583333852766824649717858891745309370510841529983518388502134784"
-    },
-    {
-     "label": "2.9-3.0%",
-     "ask": 0.32,
-     "fee": 0.01,
-     "token": "1334477173389583333852766824649717858891745309370510841529983518388502135040"
-    },
-    {
-     "label": "3.1-3.2%",
-     "ask": 0.17,
-     "fee": 0.01,
-     "token": "1334477173389583333852766824649717858891745309370510841529983518388502135296"
-    },
-    {
-     "label": "\u22653.3%",
-     "ask": 0.02,
-     "fee": 0.01,
-     "token": "1334477173389583333852766824649717858891745309370510841529983518388502135552"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "november-unemployment-rate-mexico"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Alexandria Ocasio-Cortez 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.018999999999999906,
-   "fees": 0.005710549999999998,
-   "net": 0.013289449999999908,
-   "capital": 0.9867105500000001,
-   "roi": 0.013468438135175414,
-   "url": "https://polymarket.com/event/alexandria-ocasio-cortez-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce Dem run before 2028",
-     "ask": 0.93,
-     "fee": 0.05,
-     "token": "79294802136761341362193962797439703875645475647989523221062013991802418867755"
-    },
-    {
-     "label": "Runs and loses Dem nomination",
-     "ask": 0.043,
-     "fee": 0.05,
-     "token": "90327658103950502082587389512136546708826367979748731768953723010096831132897"
-    },
-    {
-     "label": "Wins Dem nomination and loses general",
-     "ask": 0.002,
-     "fee": 0.05,
-     "token": "30547890880126556392552632179691955111870636527411852423678563941503583776635"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.006,
-     "fee": 0.05,
-     "token": "50630714393566241096327036034463198233443557870920824040764613957902524150057"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "alexandria-ocasio-cortez-2028-election-exact-outcome"
-  },
-  {
-   "venue": "polymarket",
    "event": "Who will Trump pardon before 2027?",
    "n_legs": 31,
-   "gross": 0.019000000000000017,
-   "fees": 0.00924993,
-   "net": 0.009750070000000017,
-   "capital": 0.99024993,
-   "roi": 0.009846069870461912,
+   "gross": 0.04200000000000004,
+   "fees": 0.00906294,
+   "net": 0.03293706000000004,
+   "capital": 0.9670629399999999,
+   "roi": 0.03405885867159798,
    "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
    "neg_risk": false,
    "coverage": "31/31",
@@ -2660,7 +2498,7 @@
     },
     {
      "label": "Young Thug",
-     "ask": 0.105,
+     "ask": 0.082,
      "fee": 0.01,
      "token": "104581597576139011386177902310104223406213651438550125086583470878579323994723"
     },
@@ -2790,6 +2628,126 @@
   },
   {
    "venue": "polymarket",
+   "event": "P vs BQP proven equal or unequal by end of 2027?",
+   "n_legs": 3,
+   "gross": 0.050000000000000044,
+   "fees": 0.018994999999999998,
+   "net": 0.031005000000000046,
+   "capital": 0.9689949999999999,
+   "roi": 0.03199706912832372,
+   "url": "https://polymarket.com/event/p-vs-bqp-proven-equal-or-unequal-by-end-of-2027",
+   "neg_risk": true,
+   "coverage": "3/3",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "P \u2260 BQP",
+     "ask": 0.12,
+     "fee": 0.05,
+     "token": "1222210968585347536274755874169364497593000696791930520549707482870411427840"
+    },
+    {
+     "label": "P = BQP",
+     "ask": 0.09,
+     "fee": 0.05,
+     "token": "1222210968585347536274755874169364497593000696791930520549707482870411428096"
+    },
+    {
+     "label": "Not solved by Dec 31, 2027",
+     "ask": 0.74,
+     "fee": 0.05,
+     "token": "1222210968585347536274755874169364497593000696791930520549707482870411428352"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "p-vs-bqp-proven-equal-or-unequal-by-end-of-2027"
+  },
+  {
+   "venue": "polymarket",
+   "event": "November Unemployment Rate - Mexico",
+   "n_legs": 4,
+   "gross": 0.020000000000000018,
+   "fees": 0.006274,
+   "net": 0.013726000000000018,
+   "capital": 0.986274,
+   "roi": 0.013917025086335053,
+   "url": "https://polymarket.com/event/november-unemployment-rate-mexico",
+   "neg_risk": true,
+   "coverage": "4/4",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "\u22642.8%",
+     "ask": 0.47,
+     "fee": 0.01,
+     "token": "1334477173389583333852766824649717858891745309370510841529983518388502134784"
+    },
+    {
+     "label": "2.9-3.0%",
+     "ask": 0.32,
+     "fee": 0.01,
+     "token": "1334477173389583333852766824649717858891745309370510841529983518388502135040"
+    },
+    {
+     "label": "3.1-3.2%",
+     "ask": 0.17,
+     "fee": 0.01,
+     "token": "1334477173389583333852766824649717858891745309370510841529983518388502135296"
+    },
+    {
+     "label": "\u22653.3%",
+     "ask": 0.02,
+     "fee": 0.01,
+     "token": "1334477173389583333852766824649717858891745309370510841529983518388502135552"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "november-unemployment-rate-mexico"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Alexandria Ocasio-Cortez 2028 election exact outcome?",
+   "n_legs": 4,
+   "gross": 0.018999999999999906,
+   "fees": 0.005710549999999998,
+   "net": 0.013289449999999908,
+   "capital": 0.9867105500000001,
+   "roi": 0.013468438135175414,
+   "url": "https://polymarket.com/event/alexandria-ocasio-cortez-2028-election-exact-outcome",
+   "neg_risk": true,
+   "coverage": "4/4",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "Doesn't announce Dem run before 2028",
+     "ask": 0.93,
+     "fee": 0.05,
+     "token": "79294802136761341362193962797439703875645475647989523221062013991802418867755"
+    },
+    {
+     "label": "Runs and loses Dem nomination",
+     "ask": 0.043,
+     "fee": 0.05,
+     "token": "90327658103950502082587389512136546708826367979748731768953723010096831132897"
+    },
+    {
+     "label": "Wins Dem nomination and loses general",
+     "ask": 0.002,
+     "fee": 0.05,
+     "token": "30547890880126556392552632179691955111870636527411852423678563941503583776635"
+    },
+    {
+     "label": "Wins presidency",
+     "ask": 0.006,
+     "fee": 0.05,
+     "token": "50630714393566241096327036034463198233443557870920824040764613957902524150057"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "alexandria-ocasio-cortez-2028-election-exact-outcome"
+  },
+  {
+   "venue": "polymarket",
    "event": "Bank of Brazil Decision in April?",
    "n_legs": 5,
    "gross": 0.009000000000000008,
@@ -2835,6 +2793,48 @@
    ],
    "kind": "intra-event",
    "event_slug": "bank-of-brazil-decision-in-april-2027"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Pete Buttigieg 2028 election exact outcome?",
+   "n_legs": 4,
+   "gross": 0.015999999999999903,
+   "fees": 0.016626000000000002,
+   "net": -0.0006260000000000987,
+   "capital": 1.000626,
+   "roi": -0.0006256083691610039,
+   "url": "https://polymarket.com/event/pete-buttigieg-2028-election-exact-outcome",
+   "neg_risk": true,
+   "coverage": "4/4",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "Doesn't announce Dem run before 2028",
+     "ask": 0.068,
+     "fee": 0.05,
+     "token": "95120827810957872908292062705903746984892622433760324705320275047315985186551"
+    },
+    {
+     "label": "Runs and loses Dem nomination",
+     "ask": 0.8,
+     "fee": 0.05,
+     "token": "64106334598408066692577496197298738466462942434142214934432257189233876745978"
+    },
+    {
+     "label": "Wins Dem nomination and loses general",
+     "ask": 0.05,
+     "fee": 0.05,
+     "token": "99957681716621635848201586504044681032601612389127668905478200983630782952151"
+    },
+    {
+     "label": "Wins presidency",
+     "ask": 0.066,
+     "fee": 0.05,
+     "token": "61337961657282771739242801632681099345879877087868053308752228852703989674060"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "pete-buttigieg-2028-election-exact-outcome"
   },
   {
    "venue": "polymarket",
@@ -3003,48 +3003,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "josh-shapiro-2028-election-exact-outcome"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Marco Rubio 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.010000000000000009,
-   "fees": 0.034874999999999996,
-   "net": -0.024874999999999987,
-   "capital": 1.024875,
-   "roi": -0.024271252591779473,
-   "url": "https://polymarket.com/event/marco-rubio-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce GOP run before 2028",
-     "ask": 0.37,
-     "fee": 0.05,
-     "token": "99682862819970757509093376438795781928028065891388465685461960405387436688952"
-    },
-    {
-     "label": "Runs and loses GOP nomination",
-     "ask": 0.34,
-     "fee": 0.05,
-     "token": "38383836843640344308336861738148755714474564670565603133549664458554040274015"
-    },
-    {
-     "label": "Wins GOP nomination and loses general",
-     "ask": 0.16,
-     "fee": 0.05,
-     "token": "99942110276993859598972081919366277776687206772855825956541078973785707721837"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.12,
-     "fee": 0.05,
-     "token": "15613652435294043643345484491379824311426993250206585955618329630552175811020"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "marco-rubio-2028-election-exact-outcome"
   },
   {
    "venue": "kalshi",
