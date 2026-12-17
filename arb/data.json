@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T21:20:54Z",
-  "ts": 1797542454.5602672,
-  "scan_seconds": 16.6,
+  "generated_at": "2026-12-17T21:25:37Z",
+  "ts": 1797542737.1258276,
+  "scan_seconds": 10.5,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 309 binary + 1661 multi | kalshi: 5000 events -> 78 binary + 4728 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 310 binary + 1667 multi | kalshi: 5000 events -> 78 binary + 4728 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -2159,6 +2159,42 @@
    "event_slug": "KXNEWROLEGS-30DEC"
   },
   {
+   "venue": "polymarket",
+   "event": "FK Crvena zvezda vs. Trabzonspor",
+   "n_legs": 3,
+   "gross": 0.25,
+   "fees": 0.025115000000000005,
+   "net": 0.224885,
+   "capital": 0.775115,
+   "roi": 0.2901311418305671,
+   "url": "https://polymarket.com/event/col-crv-tra-2026-12-17",
+   "neg_risk": true,
+   "coverage": "3/3",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "FK Crvena zvezda",
+     "ask": 0.14,
+     "fee": 0.05,
+     "token": "1122434547911038662350302808127676730026858559422136636682203902804687323136"
+    },
+    {
+     "label": "Draw (FK Crvena zvezda vs. Trabzonspor)",
+     "ask": 0.45,
+     "fee": 0.05,
+     "token": "1122434547911038662350302808127676730026858559422136636682203902804687323392"
+    },
+    {
+     "label": "Trabzonspor",
+     "ask": 0.16,
+     "fee": 0.05,
+     "token": "1122434547911038662350302808127676730026858559422136636682203902804687323648"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "col-crv-tra-2026-12-17"
+  },
+  {
    "venue": "kalshi",
    "event": "Who will be the next President of the Federal Reserve Bank of Atlanta?",
    "n_legs": 5,
@@ -2258,11 +2294,11 @@
    "venue": "kalshi",
    "event": "Who will be named as Xi Jinping's successor?",
    "n_legs": 16,
-   "gross": 0.364,
+   "gross": 0.36,
    "fees": 0.17,
-   "net": 0.19399999999999998,
-   "capital": 0.806,
-   "roi": 0.24069478908188582,
+   "net": 0.18999999999999997,
+   "capital": 0.81,
+   "roi": 0.23456790123456786,
    "url": "https://kalshi.com/events/KXXISUCCESSOR-45JAN01",
    "neg_risk": null,
    "coverage": "16/16",
@@ -2288,7 +2324,7 @@
     },
     {
      "label": "Cai Qi",
-     "ask": 0.018,
+     "ask": 0.019,
      "fee": 0.07,
      "ticker": "KXXISUCCESSOR-45JAN01-CQI"
     },
@@ -2306,7 +2342,7 @@
     },
     {
      "label": "Li Ganjie",
-     "ask": 0.018,
+     "ask": 0.019,
      "fee": 0.07,
      "ticker": "KXXISUCCESSOR-45JAN01-LGAN"
     },
@@ -2318,7 +2354,7 @@
     },
     {
      "label": "Wang Huning",
-     "ask": 0.018,
+     "ask": 0.019,
      "fee": 0.07,
      "ticker": "KXXISUCCESSOR-45JAN01-WHUN"
     },
@@ -2330,7 +2366,7 @@
     },
     {
      "label": "Ma Xingrui",
-     "ask": 0.018,
+     "ask": 0.019,
      "fee": 0.07,
      "ticker": "KXXISUCCESSOR-45JAN01-MXIN"
     },
@@ -2412,102 +2448,6 @@
   },
   {
    "venue": "polymarket",
-   "event": "What price will Solana hit December 14-20?",
-   "n_legs": 13,
-   "gross": 0.15200000000000002,
-   "fees": 0.00480634,
-   "net": 0.14719366000000003,
-   "capital": 0.85280634,
-   "roi": 0.1725991624311799,
-   "url": "https://polymarket.com/event/what-price-will-solana-hit-december-14-20-2026",
-   "neg_risk": false,
-   "coverage": "13/13",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "\u2191 130",
-     "ask": 0.012,
-     "fee": 0.01,
-     "token": "884116493656804717825628353929211866937795019028058451600172394454802497536"
-    },
-    {
-     "label": "\u2191 120",
-     "ask": 0.011,
-     "fee": 0.01,
-     "token": "465836983415299441196608901370409852158439184317878879120306630242267561984"
-    },
-    {
-     "label": "\u2191 110",
-     "ask": 0.014,
-     "fee": 0.01,
-     "token": "659720177813915225623776670084105005849155788925941160941635152410203652096"
-    },
-    {
-     "label": "\u2191 100",
-     "ask": 0.013,
-     "fee": 0.01,
-     "token": "772186501661473819345153430376685047579645255897704968930399480116682948608"
-    },
-    {
-     "label": "\u2191 90",
-     "ask": 0.013,
-     "fee": 0.01,
-     "token": "568215350546262459438965796490394476648229088772485935104994253722865369088"
-    },
-    {
-     "label": "\u2191 80",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "701576993216531365701003616247069041755923999326689152692398189131721605120"
-    },
-    {
-     "label": "\u2191 70",
-     "ask": 0.03,
-     "fee": 0.01,
-     "token": "768248926613402272363325333967361102356329734296457252189010767758370013184"
-    },
-    {
-     "label": "\u2193 50",
-     "ask": 0.06,
-     "fee": 0.01,
-     "token": "560096613221546411873619375207423001878382722718722137084417878403594584064"
-    },
-    {
-     "label": "\u2193 40",
-     "ask": 0.033,
-     "fee": 0.01,
-     "token": "901381757864572540135685567541945137489898671972967865946716318134999973888"
-    },
-    {
-     "label": "\u2193 30",
-     "ask": 0.019,
-     "fee": 0.01,
-     "token": "649312027114894080833558779624426271778885568560451452523484814593327366144"
-    },
-    {
-     "label": "\u2193 20",
-     "ask": 0.014,
-     "fee": 0.01,
-     "token": "730605959660893481467804024045590672737163430146155139973743896833747320832"
-    },
-    {
-     "label": "\u2193 10",
-     "ask": 0.014,
-     "fee": 0.01,
-     "token": "785920854294238327187937392971632116321998229190540207108817638813922754560"
-    },
-    {
-     "label": "\u2191 60",
-     "ask": 0.6,
-     "fee": 0.01,
-     "token": "623039229297205803120710673624931734655074424179579759409995075044794957824"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "what-price-will-solana-hit-december-14-20-2026"
-  },
-  {
-   "venue": "polymarket",
    "event": "ECB Interest Rates: April 2027",
    "n_legs": 5,
    "gross": 0.07699999999999996,
@@ -2558,11 +2498,11 @@
    "venue": "polymarket",
    "event": "Who will Trump pardon before 2027?",
    "n_legs": 31,
-   "gross": 0.05899999999999994,
-   "fees": 0.00885383,
-   "net": 0.05014616999999994,
-   "capital": 0.94985383,
-   "roi": 0.05279356508990435,
+   "gross": 0.06000000000000005,
+   "fees": 0.00884494,
+   "net": 0.05115506000000005,
+   "capital": 0.94884494,
+   "roi": 0.05391298181976926,
    "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
    "neg_risk": false,
    "coverage": "31/31",
@@ -2666,7 +2606,7 @@
     },
     {
      "label": "Joe Exotic",
-     "ask": 0.056,
+     "ask": 0.055,
      "fee": 0.01,
      "token": "101707490114982593982881245488008429973552694976778662078463880560251711765520"
     },
