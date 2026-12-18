@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T13:06:10Z",
-  "ts": 1797599170.7300162,
-  "scan_seconds": 20.2,
+  "generated_at": "2026-12-18T13:10:43Z",
+  "ts": 1797599443.1754713,
+  "scan_seconds": 11.9,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 302 binary + 1735 multi | kalshi: 5000 events -> 77 binary + 4728 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 305 binary + 1731 multi | kalshi: 5000 events -> 77 binary + 4728 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -1562,11 +1562,11 @@
    "venue": "polymarket",
    "event": "What price will XRP hit December 14-20?",
    "n_legs": 15,
-   "gross": 0.40800000000000003,
-   "fees": 0.00496016,
-   "net": 0.40303984000000004,
-   "capital": 0.59696016,
-   "roi": 0.6751536651960158,
+   "gross": 0.41200000000000003,
+   "fees": 0.00497064,
+   "net": 0.40702936,
+   "capital": 0.59297064,
+   "roi": 0.6864241372894955,
    "url": "https://polymarket.com/event/what-price-will-xrp-hit-december-14-20-2026",
    "neg_risk": false,
    "coverage": "15/15",
@@ -1634,7 +1634,7 @@
     },
     {
      "label": "\u2193 0.40",
-     "ask": 0.018,
+     "ask": 0.024,
      "fee": 0.01,
      "token": "822611385146201817545551068278298105413979244144331133715172312276103331840"
     },
@@ -1658,7 +1658,7 @@
     },
     {
      "label": "\u2191 0.80",
-     "ask": 0.27,
+     "ask": 0.26,
      "fee": 0.01,
      "token": "817825658080568108374232481889132505230463957430264173567172376338490195968"
     }
@@ -2736,6 +2736,54 @@
   },
   {
    "venue": "polymarket",
+   "event": "Bank of Russia Decision in April?",
+   "n_legs": 5,
+   "gross": 0.015000000000000013,
+   "fees": 0.00583567,
+   "net": 0.009164330000000012,
+   "capital": 0.99083567,
+   "roi": 0.009249091728803034,
+   "url": "https://polymarket.com/event/bank-of-russia-decision-in-april-2027",
+   "neg_risk": true,
+   "coverage": "5/5",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "50+ bps decrease",
+     "ask": 0.022,
+     "fee": 0.01,
+     "token": "12364897670688901466024212118493029439612775864922036328023071230461938248341"
+    },
+    {
+     "label": "25 bps decrease",
+     "ask": 0.19,
+     "fee": 0.01,
+     "token": "70221591014278040758175752912631611355811766893109312805826775921594262614052"
+    },
+    {
+     "label": "No Change",
+     "ask": 0.59,
+     "fee": 0.01,
+     "token": "34307819675629750033945509309744969810648283611416362473940519793108314511592"
+    },
+    {
+     "label": "25 bps increase",
+     "ask": 0.09,
+     "fee": 0.01,
+     "token": "44252082248706849852300852890708977928686730121616729145976776098746772892908"
+    },
+    {
+     "label": "50+ bps increase",
+     "ask": 0.093,
+     "fee": 0.01,
+     "token": "83932031785923437047848742365146766241897173192926941461901557299328142736403"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "bank-of-russia-decision-in-april-2027"
+  },
+  {
+   "venue": "polymarket",
    "event": "Bank of Brazil Decision in April?",
    "n_legs": 5,
    "gross": 0.013000000000000012,
@@ -2781,66 +2829,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "bank-of-brazil-decision-in-april-2027"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Japan 10Y Bond Yield: End of 2026",
-   "n_legs": 7,
-   "gross": 0.009000000000000008,
-   "fees": 0.00607139,
-   "net": 0.0029286100000000077,
-   "capital": 0.99707139,
-   "roi": 0.0029372119482838715,
-   "url": "https://polymarket.com/event/japan-10y-bond-yield-end-of-2026",
-   "neg_risk": true,
-   "coverage": "7/7",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "<2.0%",
-     "ask": 0.003,
-     "fee": 0.01,
-     "token": "42253603244953655819842206387797450843078215069871193649985314358221194976670"
-    },
-    {
-     "label": "2.0-2.2%",
-     "ask": 0.021,
-     "fee": 0.01,
-     "token": "8844190469540695507185358083407635795117042104622846045427320340502829669881"
-    },
-    {
-     "label": "2.2-2.4%",
-     "ask": 0.023,
-     "fee": 0.01,
-     "token": "95894092486719679138705082778951772117714259239471769116242838420117173817603"
-    },
-    {
-     "label": "2.4-2.6%",
-     "ask": 0.133,
-     "fee": 0.01,
-     "token": "107607303303784286452143894923950067175697830974124308529940747840077641692420"
-    },
-    {
-     "label": "2.6-2.8%",
-     "ask": 0.58,
-     "fee": 0.01,
-     "token": "39853422442981671933382212391593676476366305886323263872601981545443428193005"
-    },
-    {
-     "label": "2.8-3.0%",
-     "ask": 0.148,
-     "fee": 0.01,
-     "token": "29400120669099455838229476458569608457736461503310104394686192822484398935492"
-    },
-    {
-     "label": "3.0%+",
-     "ask": 0.083,
-     "fee": 0.01,
-     "token": "87248097993899637431796645283471597567823139363911646085934986230494936953521"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "japan-10y-bond-yield-end-of-2026"
   },
   {
    "venue": "polymarket",
