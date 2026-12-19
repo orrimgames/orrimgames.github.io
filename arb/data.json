@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T12:55:58Z",
-  "ts": 1797684958.5450623,
-  "scan_seconds": 14.3,
+  "generated_at": "2026-12-19T12:57:32Z",
+  "ts": 1797685052.5412552,
+  "scan_seconds": 19.6,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 228 binary + 1803 multi | kalshi: 5000 events -> 77 binary + 4728 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 232 binary + 1802 multi | kalshi: 5000 events -> 77 binary + 4728 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -426,6 +426,66 @@
   },
   {
    "venue": "polymarket",
+   "event": "Ventuals FDV above ___ one day after launch?",
+   "n_legs": 7,
+   "gross": 0.859,
+   "fees": 0.0013793499999999999,
+   "net": 0.85762065,
+   "capital": 0.14237935,
+   "roi": 6.023490414867044,
+   "url": "https://polymarket.com/event/ventuals-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "7/7",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$300M",
+     "ask": 0.023,
+     "fee": 0.01,
+     "token": "31056968244860464075639445027843816475539882545827551513924433167272089912845"
+    },
+    {
+     "label": "$500M",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "85915956322947217444720636553214655802818084173739580844985382950094027425874"
+    },
+    {
+     "label": "$800M",
+     "ask": 0.026,
+     "fee": 0.01,
+     "token": "19953911387384228238793178456033611945318501284621683018033874874636507482765"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.029,
+     "fee": 0.01,
+     "token": "49692164196548777833795453873569927913768353208974246113396524368351112503976"
+    },
+    {
+     "label": "$1.5B",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "79280394335339936222716719912763603671501781533175552180009960519666291766435"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.013,
+     "fee": 0.01,
+     "token": "610942236017040935222007822771797451001639492666306524853299036853260268547"
+    },
+    {
+     "label": "$100M",
+     "ask": 0.02,
+     "fee": 0.01,
+     "token": "39205608908244924548518560473016670390371373444267844135299168432895228066110"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "ventuals-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
    "event": "How many Senators will vote for the Clarity Act?",
    "n_legs": 8,
    "gross": 0.854,
@@ -489,66 +549,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "how-many-senators-will-vote-for-the-clarity-act-20260729193533306"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Ventuals FDV above ___ one day after launch?",
-   "n_legs": 7,
-   "gross": 0.85,
-   "fees": 0.00146508,
-   "net": 0.84853492,
-   "capital": 0.15146508,
-   "roi": 5.6021818362357845,
-   "url": "https://polymarket.com/event/ventuals-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "7/7",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$300M",
-     "ask": 0.03,
-     "fee": 0.01,
-     "token": "31056968244860464075639445027843816475539882545827551513924433167272089912845"
-    },
-    {
-     "label": "$500M",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "85915956322947217444720636553214655802818084173739580844985382950094027425874"
-    },
-    {
-     "label": "$800M",
-     "ask": 0.026,
-     "fee": 0.01,
-     "token": "19953911387384228238793178456033611945318501284621683018033874874636507482765"
-    },
-    {
-     "label": "$1B",
-     "ask": 0.029,
-     "fee": 0.01,
-     "token": "49692164196548777833795453873569927913768353208974246113396524368351112503976"
-    },
-    {
-     "label": "$1.5B",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "79280394335339936222716719912763603671501781533175552180009960519666291766435"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "610942236017040935222007822771797451001639492666306524853299036853260268547"
-    },
-    {
-     "label": "$100M",
-     "ask": 0.02,
-     "fee": 0.01,
-     "token": "39205608908244924548518560473016670390371373444267844135299168432895228066110"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "ventuals-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -866,11 +866,11 @@
    "venue": "polymarket",
    "event": "Who will the OpenAI spy be accused of working for in 2026?",
    "n_legs": 10,
-   "gross": 0.751,
-   "fees": 0.00241313,
-   "net": 0.74858687,
-   "capital": 0.25141313,
-   "roi": 2.9775170055756437,
+   "gross": 0.747,
+   "fees": 0.0024503299999999997,
+   "net": 0.74454967,
+   "capital": 0.25545033,
+   "roi": 2.914655346109751,
    "url": "https://polymarket.com/event/who-will-the-openai-spy-be-accused-of-working-for-in-2026",
    "neg_risk": false,
    "coverage": "10/10",
@@ -908,7 +908,7 @@
     },
     {
      "label": "North Korea",
-     "ask": 0.033,
+     "ask": 0.037,
      "fee": 0.01,
      "token": "60788168319200834803581869000464133345831463966583505175730480375287726393324"
     },
@@ -944,11 +944,11 @@
    "venue": "polymarket",
    "event": "Tabi FDV above ___ one day after launch?",
    "n_legs": 6,
-   "gross": 0.737,
-   "fees": 0.00245033,
-   "net": 0.73454967,
-   "capital": 0.26545033,
-   "roi": 2.767183111055089,
+   "gross": 0.741,
+   "fees": 0.00241333,
+   "net": 0.73858667,
+   "capital": 0.26141333,
+   "roi": 2.8253596325787975,
    "url": "https://polymarket.com/event/tabi-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "6/6",
@@ -962,7 +962,7 @@
     },
     {
      "label": "$250M",
-     "ask": 0.057,
+     "ask": 0.058,
      "fee": 0.01,
      "token": "113708239608967319058793595491076838088607618507595278273465012220472398673305"
     },
@@ -974,7 +974,7 @@
     },
     {
      "label": "$1B",
-     "ask": 0.044,
+     "ask": 0.039,
      "fee": 0.01,
      "token": "26952079309575125305751678759690910378194288607072339605659657320328657205793"
     },
@@ -1382,11 +1382,11 @@
    "venue": "polymarket",
    "event": "Abstract FDV above ___ one day after launch?",
    "n_legs": 9,
-   "gross": 0.6759999999999999,
-   "fees": 0.0031219200000000003,
-   "net": 0.6728780799999999,
-   "capital": 0.32712192,
-   "roi": 2.056964204661063,
+   "gross": 0.6779999999999999,
+   "fees": 0.00310338,
+   "net": 0.67489662,
+   "capital": 0.32510338,
+   "roi": 2.0759446425933805,
    "url": "https://polymarket.com/event/abstract-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "9/9",
@@ -1418,7 +1418,7 @@
     },
     {
      "label": "$1B",
-     "ask": 0.033,
+     "ask": 0.032,
      "fee": 0.01,
      "token": "29464984159527182226786284598084151852915087509927059755874912820881004290711"
     },
@@ -1442,7 +1442,7 @@
     },
     {
      "label": "$3B",
-     "ask": 0.041,
+     "ask": 0.04,
      "fee": 0.01,
      "token": "84988825932254561689139868984747462316935591007949837666629200635220289630271"
     }
@@ -1550,11 +1550,11 @@
    "venue": "polymarket",
    "event": "Which countries will Trump make new trade deals with before 2027?",
    "n_legs": 17,
-   "gross": 0.651,
-   "fees": 0.00340003,
-   "net": 0.64759997,
-   "capital": 0.35240003000000003,
-   "roi": 1.8376842079156461,
+   "gross": 0.638,
+   "fees": 0.00352652,
+   "net": 0.63447348,
+   "capital": 0.36552651999999997,
+   "roi": 1.7357796090964894,
    "url": "https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
    "neg_risk": false,
    "coverage": "17/17",
@@ -1586,7 +1586,7 @@
     },
     {
      "label": "Japan",
-     "ask": 0.021,
+     "ask": 0.02,
      "fee": 0.01,
      "token": "59260269781652719625396146966548306488715650947368232490924019898045342867240"
     },
@@ -1634,7 +1634,7 @@
     },
     {
      "label": "Pakistan",
-     "ask": 0.007,
+     "ask": 0.021,
      "fee": 0.01,
      "token": "106678482949686807514521807869023997292562870600205298892083913016183200129814"
     },
@@ -2360,11 +2360,11 @@
    "venue": "polymarket",
    "event": "OpenAI IPO Closing Market Cap",
    "n_legs": 7,
-   "gross": 0.06800000000000006,
-   "fees": 0.038062,
-   "net": 0.029938000000000062,
-   "capital": 0.970062,
-   "roi": 0.030861944906614282,
+   "gross": 0.07000000000000006,
+   "fees": 0.037966400000000004,
+   "net": 0.03203360000000006,
+   "capital": 0.9679663999999999,
+   "roi": 0.03309371069078437,
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
    "neg_risk": true,
    "coverage": "7/7",
@@ -2372,7 +2372,7 @@
    "legs": [
     {
      "label": "<500B",
-     "ask": 0.023,
+     "ask": 0.021,
      "fee": 0.05,
      "token": "114601374514602363994953134090498854694942144165145373434165375925420011593489"
     },
@@ -2708,11 +2708,11 @@
    "venue": "polymarket",
    "event": "What will the median home value in the SF Metro area be on December 31?",
    "n_legs": 7,
-   "gross": 0.01100000000000001,
-   "fees": 0.004308450000000002,
-   "net": 0.006691550000000008,
-   "capital": 0.99330845,
-   "roi": 0.006736628486347829,
+   "gross": 0.01200000000000001,
+   "fees": 0.004259100000000003,
+   "net": 0.007740900000000008,
+   "capital": 0.9922591,
+   "roi": 0.007801288998004662,
    "url": "https://polymarket.com/event/what-will-the-median-home-value-in-the-san-francisco-metro-area-be-on-december-31",
    "neg_risk": true,
    "coverage": "7/7",
@@ -2738,7 +2738,7 @@
     },
     {
      "label": "$1.104M - $1.125M",
-     "ask": 0.007,
+     "ask": 0.006,
      "fee": 0.05,
      "token": "89568390629948744301323470184145148501055183213583123128855589152436149390703"
     },
