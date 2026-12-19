@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T02:05:45Z",
-  "ts": 1797645945.6110463,
-  "scan_seconds": 13.0,
+  "generated_at": "2026-12-19T02:10:39Z",
+  "ts": 1797646239.7985244,
+  "scan_seconds": 9.5,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 276 binary + 1761 multi | kalshi: 5000 events -> 77 binary + 4728 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 281 binary + 1754 multi | kalshi: 5000 events -> 77 binary + 4728 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -390,6 +390,66 @@
   },
   {
    "venue": "polymarket",
+   "event": "Ventuals FDV above ___ one day after launch?",
+   "n_legs": 7,
+   "gross": 0.861,
+   "fees": 0.00135983,
+   "net": 0.85964017,
+   "capital": 0.14035983000000002,
+   "roi": 6.124545534146058,
+   "url": "https://polymarket.com/event/ventuals-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "7/7",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$300M",
+     "ask": 0.023,
+     "fee": 0.01,
+     "token": "31056968244860464075639445027843816475539882545827551513924433167272089912845"
+    },
+    {
+     "label": "$500M",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "85915956322947217444720636553214655802818084173739580844985382950094027425874"
+    },
+    {
+     "label": "$800M",
+     "ask": 0.026,
+     "fee": 0.01,
+     "token": "19953911387384228238793178456033611945318501284621683018033874874636507482765"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.029,
+     "fee": 0.01,
+     "token": "49692164196548777833795453873569927913768353208974246113396524368351112503976"
+    },
+    {
+     "label": "$1.5B",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "79280394335339936222716719912763603671501781533175552180009960519666291766435"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.011,
+     "fee": 0.01,
+     "token": "610942236017040935222007822771797451001639492666306524853299036853260268547"
+    },
+    {
+     "label": "$100M",
+     "ask": 0.02,
+     "fee": 0.01,
+     "token": "39205608908244924548518560473016670390371373444267844135299168432895228066110"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "ventuals-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
    "event": "Hyperbeat FDV above ___ one day after launch?",
    "n_legs": 7,
    "gross": 0.859,
@@ -447,66 +507,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "hyperbeat-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Ventuals FDV above ___ one day after launch?",
-   "n_legs": 7,
-   "gross": 0.859,
-   "fees": 0.0013793499999999999,
-   "net": 0.85762065,
-   "capital": 0.14237935,
-   "roi": 6.023490414867044,
-   "url": "https://polymarket.com/event/ventuals-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "7/7",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$300M",
-     "ask": 0.023,
-     "fee": 0.01,
-     "token": "31056968244860464075639445027843816475539882545827551513924433167272089912845"
-    },
-    {
-     "label": "$500M",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "85915956322947217444720636553214655802818084173739580844985382950094027425874"
-    },
-    {
-     "label": "$800M",
-     "ask": 0.026,
-     "fee": 0.01,
-     "token": "19953911387384228238793178456033611945318501284621683018033874874636507482765"
-    },
-    {
-     "label": "$1B",
-     "ask": 0.029,
-     "fee": 0.01,
-     "token": "49692164196548777833795453873569927913768353208974246113396524368351112503976"
-    },
-    {
-     "label": "$1.5B",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "79280394335339936222716719912763603671501781533175552180009960519666291766435"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.013,
-     "fee": 0.01,
-     "token": "610942236017040935222007822771797451001639492666306524853299036853260268547"
-    },
-    {
-     "label": "$100M",
-     "ask": 0.02,
-     "fee": 0.01,
-     "token": "39205608908244924548518560473016670390371373444267844135299168432895228066110"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "ventuals-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -680,11 +680,11 @@
    "venue": "polymarket",
    "event": "How many Senators will vote for the Clarity Act?",
    "n_legs": 8,
-   "gross": 0.8029999999999999,
-   "fees": 0.00191919,
-   "net": 0.80108081,
-   "capital": 0.19891919,
-   "roi": 4.027167062162278,
+   "gross": 0.794,
+   "fees": 0.00200234,
+   "net": 0.79199766,
+   "capital": 0.20800234,
+   "roi": 3.807638221762313,
    "url": "https://polymarket.com/event/how-many-senators-will-vote-for-the-clarity-act-20260729193533306",
    "neg_risk": false,
    "coverage": "8/8",
@@ -704,13 +704,13 @@
     },
     {
      "label": "Above 58",
-     "ask": 0.032,
+     "ask": 0.042,
      "fee": 0.01,
      "token": "90478389068106043826833580661092508858615079475879584220859211951733291944919"
     },
     {
      "label": "Above 60",
-     "ask": 0.028,
+     "ask": 0.027,
      "fee": 0.01,
      "token": "92638823726512396268263227470050846074101294621867565566169997539895913847068"
     },
@@ -786,6 +786,60 @@
   },
   {
    "venue": "polymarket",
+   "event": "Tabi FDV above ___ one day after launch?",
+   "n_legs": 6,
+   "gross": 0.75,
+   "fees": 0.0023411,
+   "net": 0.7476589,
+   "capital": 0.2523411,
+   "roi": 2.9628899136922207,
+   "url": "https://polymarket.com/event/tabi-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$100M",
+     "ask": 0.1,
+     "fee": 0.01,
+     "token": "48546398760083103087100134907209996444374520453648900107367576675556428983915"
+    },
+    {
+     "label": "$250M",
+     "ask": 0.058,
+     "fee": 0.01,
+     "token": "113708239608967319058793595491076838088607618507595278273465012220472398673305"
+    },
+    {
+     "label": "$500M",
+     "ask": 0.026,
+     "fee": 0.01,
+     "token": "42434181023083377816803846445353330704585795976845978619805231158492700640981"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.037,
+     "fee": 0.01,
+     "token": "26952079309575125305751678759690910378194288607072339605659657320328657205793"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.009,
+     "fee": 0.01,
+     "token": "79024161537729832406623013196815038499483180962005413493740463441710708481335"
+    },
+    {
+     "label": "$3B",
+     "ask": 0.02,
+     "fee": 0.01,
+     "token": "9143791479844905281588225759293243950527114828242136457588833338454545518726"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "tabi-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
    "event": "Pro Football: David Montgomery 2026-27 Regular Season Rushing Yards",
    "n_legs": 5,
    "gross": 0.758,
@@ -831,60 +885,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "david-montgomery-rushing-yards-2026-27"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Tabi FDV above ___ one day after launch?",
-   "n_legs": 6,
-   "gross": 0.744,
-   "fees": 0.00239304,
-   "net": 0.74160696,
-   "capital": 0.25839304,
-   "roi": 2.870073280611583,
-   "url": "https://polymarket.com/event/tabi-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$100M",
-     "ask": 0.101,
-     "fee": 0.01,
-     "token": "48546398760083103087100134907209996444374520453648900107367576675556428983915"
-    },
-    {
-     "label": "$250M",
-     "ask": 0.063,
-     "fee": 0.01,
-     "token": "113708239608967319058793595491076838088607618507595278273465012220472398673305"
-    },
-    {
-     "label": "$500M",
-     "ask": 0.026,
-     "fee": 0.01,
-     "token": "42434181023083377816803846445353330704585795976845978619805231158492700640981"
-    },
-    {
-     "label": "$1B",
-     "ask": 0.037,
-     "fee": 0.01,
-     "token": "26952079309575125305751678759690910378194288607072339605659657320328657205793"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.009,
-     "fee": 0.01,
-     "token": "79024161537729832406623013196815038499483180962005413493740463441710708481335"
-    },
-    {
-     "label": "$3B",
-     "ask": 0.02,
-     "fee": 0.01,
-     "token": "9143791479844905281588225759293243950527114828242136457588833338454545518726"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "tabi-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -980,11 +980,11 @@
    "venue": "polymarket",
    "event": "What kind of product will OpenAI announce in 2026?",
    "n_legs": 10,
-   "gross": 0.742,
-   "fees": 0.011326600000000001,
-   "net": 0.7306734,
-   "capital": 0.2693266,
-   "roi": 2.7129641112314933,
+   "gross": 0.736,
+   "fees": 0.011601400000000001,
+   "net": 0.7243986,
+   "capital": 0.27560139999999994,
+   "roi": 2.6284285928881355,
    "url": "https://polymarket.com/event/what-kind-of-product-will-openai-announce-in-2026",
    "neg_risk": false,
    "coverage": "10/10",
@@ -998,7 +998,7 @@
     },
     {
      "label": "Clip-on device for clothing",
-     "ask": 0.039,
+     "ask": 0.045,
      "fee": 0.05,
      "token": "14297574727087523604876851617000352443381479544462660285614372795163263811991"
     },
@@ -1056,6 +1056,114 @@
   },
   {
    "venue": "polymarket",
+   "event": "Which Senators will vote for the Clarity Act?",
+   "n_legs": 15,
+   "gross": 0.716,
+   "fees": 0.0027689999999999998,
+   "net": 0.713231,
+   "capital": 0.286769,
+   "roi": 2.4871272696839615,
+   "url": "https://polymarket.com/event/which-senators-will-vote-for-the-clarity-act-20260729190926658",
+   "neg_risk": false,
+   "coverage": "15/15",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Mike Lee",
+     "ask": 0.011,
+     "fee": 0.01,
+     "token": "8427677425042164738091616144906281888706937615355928745941831538590155311590"
+    },
+    {
+     "label": "Catherine Cortez Masto",
+     "ask": 0.026,
+     "fee": 0.01,
+     "token": "55293941790285922544082625897507282546827212801617981809224333737675075124611"
+    },
+    {
+     "label": "Mark Warner",
+     "ask": 0.008,
+     "fee": 0.01,
+     "token": "10202827714935282497859227158003474761289298950591881815816580710037498119308"
+    },
+    {
+     "label": "Jerry Moran",
+     "ask": 0.003,
+     "fee": 0.01,
+     "token": "101528035793629473103144631499053950162836236566277025198630346025079128779821"
+    },
+    {
+     "label": "Kirsten Gillibrand",
+     "ask": 0.041,
+     "fee": 0.01,
+     "token": "1297331976271599467920977419123411198075604661787023951471785552162240887068"
+    },
+    {
+     "label": "Lisa Blunt Rochester",
+     "ask": 0.016,
+     "fee": 0.01,
+     "token": "77865246822724189357152280986502654414436872808606293095673804906860445414367"
+    },
+    {
+     "label": "Ruben Gallego",
+     "ask": 0.026,
+     "fee": 0.01,
+     "token": "38106612242779662640715274984133967934058250549573815943483066165665534265662"
+    },
+    {
+     "label": "Raphael Warnock",
+     "ask": 0.008,
+     "fee": 0.01,
+     "token": "68609294941639592526207026372840885890876745100461242994220628820972963912246"
+    },
+    {
+     "label": "Josh Hawley",
+     "ask": 0.019,
+     "fee": 0.01,
+     "token": "85017577828683901722188508914586280587290263880223367183364271185500139382179"
+    },
+    {
+     "label": "Andy Kim",
+     "ask": 0.034,
+     "fee": 0.01,
+     "token": "36983458883566913951869826535588606362371014494317288276659197821077396893207"
+    },
+    {
+     "label": "Rand Paul",
+     "ask": 0.028,
+     "fee": 0.01,
+     "token": "70696056155973877879832683482348298947799407975563385265453744047933602968355"
+    },
+    {
+     "label": "John Fetterman",
+     "ask": 0.009,
+     "fee": 0.01,
+     "token": "50945278085871008861285518478257150078374794508442536265222263476689056207248"
+    },
+    {
+     "label": "Thom Tillis",
+     "ask": 0.019,
+     "fee": 0.01,
+     "token": "47381756084584906715622232685694492725441920068317174249551177011034316167026"
+    },
+    {
+     "label": "Jacky Rosen",
+     "ask": 0.009,
+     "fee": 0.01,
+     "token": "57540756019284857834153071382254466362231869030897509163557483578201984493181"
+    },
+    {
+     "label": "Alex Padilla",
+     "ask": 0.027,
+     "fee": 0.01,
+     "token": "26142955143046420864595001211601875724480497131381029986637017198988547634764"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-senators-will-vote-for-the-clarity-act-20260729190926658"
+  },
+  {
+   "venue": "polymarket",
    "event": "Pro Football: Sam Darnold 2026-27 Regular Season Passing Yards",
    "n_legs": 5,
    "gross": 0.714,
@@ -1104,121 +1212,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "Which Senators will vote for the Clarity Act?",
-   "n_legs": 15,
-   "gross": 0.698,
-   "fees": 0.00293978,
-   "net": 0.69506022,
-   "capital": 0.30493978,
-   "roi": 2.279336005292586,
-   "url": "https://polymarket.com/event/which-senators-will-vote-for-the-clarity-act-20260729190926658",
-   "neg_risk": false,
-   "coverage": "15/15",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Mike Lee",
-     "ask": 0.011,
-     "fee": 0.01,
-     "token": "8427677425042164738091616144906281888706937615355928745941831538590155311590"
-    },
-    {
-     "label": "Catherine Cortez Masto",
-     "ask": 0.026,
-     "fee": 0.01,
-     "token": "55293941790285922544082625897507282546827212801617981809224333737675075124611"
-    },
-    {
-     "label": "Mark Warner",
-     "ask": 0.008,
-     "fee": 0.01,
-     "token": "10202827714935282497859227158003474761289298950591881815816580710037498119308"
-    },
-    {
-     "label": "Jerry Moran",
-     "ask": 0.003,
-     "fee": 0.01,
-     "token": "101528035793629473103144631499053950162836236566277025198630346025079128779821"
-    },
-    {
-     "label": "Kirsten Gillibrand",
-     "ask": 0.038,
-     "fee": 0.01,
-     "token": "1297331976271599467920977419123411198075604661787023951471785552162240887068"
-    },
-    {
-     "label": "Lisa Blunt Rochester",
-     "ask": 0.016,
-     "fee": 0.01,
-     "token": "77865246822724189357152280986502654414436872808606293095673804906860445414367"
-    },
-    {
-     "label": "Ruben Gallego",
-     "ask": 0.028,
-     "fee": 0.01,
-     "token": "38106612242779662640715274984133967934058250549573815943483066165665534265662"
-    },
-    {
-     "label": "Raphael Warnock",
-     "ask": 0.008,
-     "fee": 0.01,
-     "token": "68609294941639592526207026372840885890876745100461242994220628820972963912246"
-    },
-    {
-     "label": "Josh Hawley",
-     "ask": 0.019,
-     "fee": 0.01,
-     "token": "85017577828683901722188508914586280587290263880223367183364271185500139382179"
-    },
-    {
-     "label": "Andy Kim",
-     "ask": 0.034,
-     "fee": 0.01,
-     "token": "36983458883566913951869826535588606362371014494317288276659197821077396893207"
-    },
-    {
-     "label": "Rand Paul",
-     "ask": 0.03,
-     "fee": 0.01,
-     "token": "70696056155973877879832683482348298947799407975563385265453744047933602968355"
-    },
-    {
-     "label": "John Fetterman",
-     "ask": 0.009,
-     "fee": 0.01,
-     "token": "50945278085871008861285518478257150078374794508442536265222263476689056207248"
-    },
-    {
-     "label": "Thom Tillis",
-     "ask": 0.036,
-     "fee": 0.01,
-     "token": "47381756084584906715622232685694492725441920068317174249551177011034316167026"
-    },
-    {
-     "label": "Jacky Rosen",
-     "ask": 0.009,
-     "fee": 0.01,
-     "token": "57540756019284857834153071382254466362231869030897509163557483578201984493181"
-    },
-    {
-     "label": "Alex Padilla",
-     "ask": 0.027,
-     "fee": 0.01,
-     "token": "26142955143046420864595001211601875724480497131381029986637017198988547634764"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "which-senators-will-vote-for-the-clarity-act-20260729190926658"
-  },
-  {
-   "venue": "polymarket",
    "event": "Abstract FDV above ___ one day after launch?",
    "n_legs": 9,
-   "gross": 0.6950000000000001,
-   "fees": 0.00294493,
-   "net": 0.6920550700000001,
-   "capital": 0.30794493,
-   "roi": 2.247333865831141,
+   "gross": 0.696,
+   "fees": 0.00293562,
+   "net": 0.6930643799999999,
+   "capital": 0.30693561999999996,
+   "roi": 2.2580122176761366,
    "url": "https://polymarket.com/event/abstract-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "9/9",
@@ -1244,7 +1244,7 @@
     },
     {
      "label": "$800M",
-     "ask": 0.035,
+     "ask": 0.034,
      "fee": 0.01,
      "token": "57014152902843873436298267975647352566614812264184262964627304589799772371869"
     },
@@ -1286,11 +1286,11 @@
    "venue": "polymarket",
    "event": "Who will be arrested before 2027?",
    "n_legs": 24,
-   "gross": 0.673,
-   "fees": 0.0032049500000000002,
-   "net": 0.6697950500000001,
-   "capital": 0.33020495,
-   "roi": 2.0284221965782163,
+   "gross": 0.675,
+   "fees": 0.00318547,
+   "net": 0.67181453,
+   "capital": 0.32818547000000003,
+   "roi": 2.047057506842091,
    "url": "https://polymarket.com/event/who-will-be-arrested-before-2027",
    "neg_risk": false,
    "coverage": "24/24",
@@ -1358,7 +1358,7 @@
     },
     {
      "label": "Loretta Lynch",
-     "ask": 0.014,
+     "ask": 0.012,
      "fee": 0.01,
      "token": "25801742510091304276847608056994310409417936155086302405488362105112854984675"
     },
@@ -1604,11 +1604,11 @@
    "venue": "polymarket",
    "event": "Which countries will recognize Palestine before 2027?",
    "n_legs": 11,
-   "gross": 0.603,
-   "fees": 0.00370257,
-   "net": 0.59929743,
-   "capital": 0.40070257000000004,
-   "roi": 1.495616636549149,
+   "gross": 0.6,
+   "fees": 0.0037299,
+   "net": 0.5962701,
+   "capital": 0.40372990000000003,
+   "roi": 1.4769034941429902,
    "url": "https://polymarket.com/event/which-countries-will-recognize-palestine-before-2027",
    "neg_risk": false,
    "coverage": "11/11",
@@ -1640,7 +1640,7 @@
     },
     {
      "label": "Japan",
-     "ask": 0.043,
+     "ask": 0.046,
      "fee": 0.01,
      "token": "93747925421850041253162608689384881978335585009417855471648896512595953733092"
     },
@@ -1724,11 +1724,11 @@
    "venue": "polymarket",
    "event": "Which countries will Trump make new trade deals with before 2027?",
    "n_legs": 17,
-   "gross": 0.523,
-   "fees": 0.00458081,
-   "net": 0.51841919,
-   "capital": 0.48158080999999997,
-   "roi": 1.0764947008582009,
+   "gross": 0.527,
+   "fees": 0.00454273,
+   "net": 0.52245727,
+   "capital": 0.47754272999999997,
+   "roi": 1.0940534473218764,
    "url": "https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
    "neg_risk": false,
    "coverage": "17/17",
@@ -1778,7 +1778,7 @@
     },
     {
      "label": "Vietnam",
-     "ask": 0.013,
+     "ask": 0.012,
      "fee": 0.01,
      "token": "43780339245744211675952238298717926577444986245746832289687385880328426779007"
     },
@@ -1802,7 +1802,7 @@
     },
     {
      "label": "Israel",
-     "ask": 0.038,
+     "ask": 0.036,
      "fee": 0.01,
      "token": "13259153085399028359800260604087065927199218317292556631670408353753173925540"
     },
@@ -1826,7 +1826,7 @@
     },
     {
      "label": "South Africa",
-     "ask": 0.01,
+     "ask": 0.009,
      "fee": 0.01,
      "token": "61439706422605855754403908881326183132142648566869500372067417896737638514033"
     },
@@ -1935,54 +1935,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "marvin-harrison-jr-receiving-yards-2026-27"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Pro Football: Justin Herbert 2026-27 Regular Season Passing Touchdowns",
-   "n_legs": 5,
-   "gross": 0.32899999999999996,
-   "fees": 0.02655195,
-   "net": 0.30244804999999997,
-   "capital": 0.69755195,
-   "roi": 0.43358498245184457,
-   "url": "https://polymarket.com/event/justin-herbert-passing-touchdowns-2026-27",
-   "neg_risk": false,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "18.5+ passing TDs",
-     "ask": 0.25,
-     "fee": 0.05,
-     "token": "36106944850117899629103012424388119488093642166412997298048781646388322112416"
-    },
-    {
-     "label": "21.5+ passing TDs",
-     "ask": 0.26,
-     "fee": 0.05,
-     "token": "51284047302770984513655886765870130280626433349494356033161394108117325189384"
-    },
-    {
-     "label": "24.5+ passing TDs",
-     "ask": 0.08,
-     "fee": 0.05,
-     "token": "36378015538113374216543910366255141130583115877921246282496551813453562787911"
-    },
-    {
-     "label": "27.5+ passing TDs",
-     "ask": 0.05,
-     "fee": 0.05,
-     "token": "25069760177888489941311435146291436117777162786580387658674516221518383857375"
-    },
-    {
-     "label": "30.5+ passing TDs",
-     "ask": 0.031,
-     "fee": 0.05,
-     "token": "99182980884180110664842723182515974407798310270566640030696032733222768562660"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "justin-herbert-passing-touchdowns-2026-27"
   },
   {
    "venue": "kalshi",
@@ -2097,6 +2049,54 @@
    ],
    "kind": "intra-event",
    "event_slug": "KXNEWROLEGS-30DEC"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Pro Football: Justin Herbert 2026-27 Regular Season Passing Touchdowns",
+   "n_legs": 5,
+   "gross": 0.269,
+   "fees": 0.028891950000000003,
+   "net": 0.24010805000000002,
+   "capital": 0.75989195,
+   "roi": 0.31597656745804453,
+   "url": "https://polymarket.com/event/justin-herbert-passing-touchdowns-2026-27",
+   "neg_risk": false,
+   "coverage": "5/5",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "18.5+ passing TDs",
+     "ask": 0.25,
+     "fee": 0.05,
+     "token": "36106944850117899629103012424388119488093642166412997298048781646388322112416"
+    },
+    {
+     "label": "21.5+ passing TDs",
+     "ask": 0.26,
+     "fee": 0.05,
+     "token": "51284047302770984513655886765870130280626433349494356033161394108117325189384"
+    },
+    {
+     "label": "24.5+ passing TDs",
+     "ask": 0.14,
+     "fee": 0.05,
+     "token": "36378015538113374216543910366255141130583115877921246282496551813453562787911"
+    },
+    {
+     "label": "27.5+ passing TDs",
+     "ask": 0.05,
+     "fee": 0.05,
+     "token": "25069760177888489941311435146291436117777162786580387658674516221518383857375"
+    },
+    {
+     "label": "30.5+ passing TDs",
+     "ask": 0.031,
+     "fee": 0.05,
+     "token": "99182980884180110664842723182515974407798310270566640030696032733222768562660"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "justin-herbert-passing-touchdowns-2026-27"
   },
   {
    "venue": "kalshi",
@@ -2262,13 +2262,43 @@
   },
   {
    "venue": "polymarket",
+   "event": "Krka vs. Cedevita Olimpija",
+   "n_legs": 2,
+   "gross": 0.16999999999999993,
+   "fees": 0.024075,
+   "net": 0.14592499999999992,
+   "capital": 0.854075,
+   "roi": 0.1708573603020811,
+   "url": "https://polymarket.com/event/bkaba-krk-ced-2026-12-19",
+   "neg_risk": false,
+   "coverage": "2/2",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Krka vs. Cedevita Olimpija",
+     "ask": 0.37,
+     "fee": 0.05,
+     "token": "879541115449527258024234599228993526411200055144916474990385925858927837184"
+    },
+    {
+     "label": "Cedevita Olimpija (-5.5)",
+     "ask": 0.46,
+     "fee": 0.05,
+     "token": "706848245698581920725861661989713864991125464793812562445773826972004122624"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "bkaba-krk-ced-2026-12-19"
+  },
+  {
+   "venue": "polymarket",
    "event": "Cloudflare CEO's encryption warning: what was found?",
    "n_legs": 5,
-   "gross": 0.119,
-   "fees": 0.020851949999999998,
-   "net": 0.09814805,
-   "capital": 0.90185195,
-   "roi": 0.10882944811507034,
+   "gross": 0.12,
+   "fees": 0.020808899999999998,
+   "net": 0.0991911,
+   "capital": 0.9008089,
+   "roi": 0.11011336588703775,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
    "neg_risk": false,
    "coverage": "5/5",
@@ -2300,7 +2330,7 @@
     },
     {
      "label": "Implementation flaw",
-     "ask": 0.07,
+     "ask": 0.069,
      "fee": 0.05,
      "token": "546001781822003500887789567340127273764658347935496364624594509696992280576"
     }
@@ -2312,11 +2342,11 @@
    "venue": "polymarket",
    "event": "Who will Trump pardon before 2027?",
    "n_legs": 31,
-   "gross": 0.05800000000000005,
-   "fees": 0.0087673,
-   "net": 0.04923270000000005,
-   "capital": 0.9507673,
-   "roi": 0.05178207117556531,
+   "gross": 0.051000000000000045,
+   "fees": 0.00881119,
+   "net": 0.04218881000000005,
+   "capital": 0.9578111899999999,
+   "roi": 0.044047104941423845,
    "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
    "neg_risk": false,
    "coverage": "31/31",
@@ -2462,7 +2492,7 @@
     },
     {
      "label": "Donald Brodie",
-     "ask": 0.183,
+     "ask": 0.19,
      "fee": 0.01,
      "token": "50447858928009009561418534945749121966643328538288158375192069123278565065877"
     },
@@ -2688,48 +2718,6 @@
   },
   {
    "venue": "polymarket",
-   "event": "Jon Ossoff 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.05600000000000005,
-   "fees": 0.032171200000000004,
-   "net": 0.023828800000000046,
-   "capital": 0.9761711999999999,
-   "roi": 0.024410472261423045,
-   "url": "https://polymarket.com/event/jon-ossoff-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce Dem run before 2028",
-     "ask": 0.32,
-     "fee": 0.05,
-     "token": "60306148030895482485580510981141068620773392389347363126120039578639053820402"
-    },
-    {
-     "label": "Runs and loses Dem nomination",
-     "ask": 0.42,
-     "fee": 0.05,
-     "token": "81962063037136311319825555851326114589769415227056262300097445037712371048971"
-    },
-    {
-     "label": "Wins Dem nomination and loses general",
-     "ask": 0.124,
-     "fee": 0.05,
-     "token": "102391990815054456326370859536798011923430400934265263334794557778763920248241"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.08,
-     "fee": 0.05,
-     "token": "110099586904016531012124815900126602104872285210704410043997800838183931201887"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "jon-ossoff-2028-election-exact-outcome"
-  },
-  {
-   "venue": "polymarket",
    "event": "Swiss National Bank Decision in September?",
    "n_legs": 5,
    "gross": 0.02199999999999991,
@@ -2828,11 +2816,11 @@
    "venue": "polymarket",
    "event": "OpenAI IPO Closing Market Cap",
    "n_legs": 7,
-   "gross": 0.03500000000000003,
-   "fees": 0.03894615,
-   "net": -0.003946149999999968,
-   "capital": 1.00394615,
-   "roi": -0.003930639108482031,
+   "gross": 0.03600000000000003,
+   "fees": 0.0389167,
+   "net": -0.0029166999999999665,
+   "capital": 1.0029166999999999,
+   "roi": -0.002908217601721027,
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
    "neg_risk": true,
    "coverage": "7/7",
@@ -2858,7 +2846,7 @@
     },
     {
      "label": "1T\u20131.25T",
-     "ask": 0.206,
+     "ask": 0.205,
      "fee": 0.05,
      "token": "52275706593137793319318925926177756496204385627147209958254016456013188034724"
     },
@@ -2883,48 +2871,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "openai-ipo-closing-market-cap-554"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Alexandria Ocasio-Cortez 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.001000000000000112,
-   "fees": 0.005689050000000003,
-   "net": -0.004689049999999891,
-   "capital": 1.0046890499999999,
-   "roi": -0.004667165427949963,
-   "url": "https://polymarket.com/event/alexandria-ocasio-cortez-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce Dem run before 2028",
-     "ask": 0.94,
-     "fee": 0.05,
-     "token": "79294802136761341362193962797439703875645475647989523221062013991802418867755"
-    },
-    {
-     "label": "Runs and loses Dem nomination",
-     "ask": 0.037,
-     "fee": 0.05,
-     "token": "90327658103950502082587389512136546708826367979748731768953723010096831132897"
-    },
-    {
-     "label": "Wins Dem nomination and loses general",
-     "ask": 0.013,
-     "fee": 0.05,
-     "token": "30547890880126556392552632179691955111870636527411852423678563941503583776635"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.009,
-     "fee": 0.05,
-     "token": "50630714393566241096327036034463198233443557870920824040764613957902524150057"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "alexandria-ocasio-cortez-2028-election-exact-outcome"
   },
   {
    "venue": "polymarket",
@@ -3060,13 +3006,97 @@
   },
   {
    "venue": "polymarket",
+   "event": "J.D. Vance 2028 election exact outcome?",
+   "n_legs": 4,
+   "gross": 0.020000000000000018,
+   "fees": 0.034550000000000004,
+   "net": -0.014549999999999987,
+   "capital": 1.01455,
+   "roi": -0.014341333596175631,
+   "url": "https://polymarket.com/event/jd-vance-2028-election-exact-outcome",
+   "neg_risk": true,
+   "coverage": "4/4",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "Doesn't announce GOP run before 2028",
+     "ask": 0.27,
+     "fee": 0.05,
+     "token": "26021285617123486419964773329333343093093043024277843480510780087994497539168"
+    },
+    {
+     "label": "Runs and loses GOP nomination",
+     "ask": 0.39,
+     "fee": 0.05,
+     "token": "44067988763368730329397975174040807201012776132549434204673082040356758271524"
+    },
+    {
+     "label": "Wins GOP nomination and loses general",
+     "ask": 0.24,
+     "fee": 0.05,
+     "token": "54109262186310739580799266385241526041125633088543244965392716385855686931432"
+    },
+    {
+     "label": "Wins presidency",
+     "ask": 0.08,
+     "fee": 0.05,
+     "token": "76236490523812495050672078606562495509453012492271540344504608303189939910835"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "jd-vance-2028-election-exact-outcome"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Jon Ossoff 2028 election exact outcome?",
+   "n_legs": 4,
+   "gross": 0.017000000000000015,
+   "fees": 0.033000550000000003,
+   "net": -0.01600054999999999,
+   "capital": 1.01600055,
+   "roi": -0.015748564309340175,
+   "url": "https://polymarket.com/event/jon-ossoff-2028-election-exact-outcome",
+   "neg_risk": true,
+   "coverage": "4/4",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "Doesn't announce Dem run before 2028",
+     "ask": 0.35,
+     "fee": 0.05,
+     "token": "60306148030895482485580510981141068620773392389347363126120039578639053820402"
+    },
+    {
+     "label": "Runs and loses Dem nomination",
+     "ask": 0.42,
+     "fee": 0.05,
+     "token": "81962063037136311319825555851326114589769415227056262300097445037712371048971"
+    },
+    {
+     "label": "Wins Dem nomination and loses general",
+     "ask": 0.133,
+     "fee": 0.05,
+     "token": "102391990815054456326370859536798011923430400934265263334794557778763920248241"
+    },
+    {
+     "label": "Wins presidency",
+     "ask": 0.08,
+     "fee": 0.05,
+     "token": "110099586904016531012124815900126602104872285210704410043997800838183931201887"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "jon-ossoff-2028-election-exact-outcome"
+  },
+  {
+   "venue": "polymarket",
    "event": "Discord IPO Closing Market Cap",
    "n_legs": 8,
-   "gross": 0.01100000000000001,
-   "fees": 0.03277945,
-   "net": -0.021779449999999992,
-   "capital": 1.02177945,
-   "roi": -0.02131521631209161,
+   "gross": 0.0129999999999999,
+   "fees": 0.03269715,
+   "net": -0.0196971500000001,
+   "capital": 1.01969715,
+   "roi": -0.019316666718152638,
    "url": "https://polymarket.com/event/discord-ipo-closing-market-cap-20260626185933220",
    "neg_risk": true,
    "coverage": "8/8",
@@ -3074,7 +3104,7 @@
    "legs": [
     {
      "label": "<5B",
-     "ask": 0.079,
+     "ask": 0.08,
      "fee": 0.05,
      "token": "63012403666377514330845687861268096732259791325175427536545416577267309315770"
     },
@@ -3098,7 +3128,7 @@
     },
     {
      "label": "14\u201317B",
-     "ask": 0.087,
+     "ask": 0.084,
      "fee": 0.05,
      "token": "99087286535795148982532640272369846720314848857812764066744602139530251317380"
     },
@@ -3123,48 +3153,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "discord-ipo-closing-market-cap-20260626185933220"
-  },
-  {
-   "venue": "polymarket",
-   "event": "J.D. Vance 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.010000000000000009,
-   "fees": 0.034805,
-   "net": -0.024804999999999994,
-   "capital": 1.024805,
-   "roi": -0.024204604778470046,
-   "url": "https://polymarket.com/event/jd-vance-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce GOP run before 2028",
-     "ask": 0.27,
-     "fee": 0.05,
-     "token": "26021285617123486419964773329333343093093043024277843480510780087994497539168"
-    },
-    {
-     "label": "Runs and loses GOP nomination",
-     "ask": 0.39,
-     "fee": 0.05,
-     "token": "44067988763368730329397975174040807201012776132549434204673082040356758271524"
-    },
-    {
-     "label": "Wins GOP nomination and loses general",
-     "ask": 0.25,
-     "fee": 0.05,
-     "token": "54109262186310739580799266385241526041125633088543244965392716385855686931432"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.08,
-     "fee": 0.05,
-     "token": "76236490523812495050672078606562495509453012492271540344504608303189939910835"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "jd-vance-2028-election-exact-outcome"
   },
   {
    "venue": "kalshi",
