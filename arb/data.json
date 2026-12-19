@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T00:05:41Z",
-  "ts": 1797638741.658325,
-  "scan_seconds": 14.6,
+  "generated_at": "2026-12-19T00:10:40Z",
+  "ts": 1797639040.7260318,
+  "scan_seconds": 10.5,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 301 binary + 1729 multi | kalshi: 5000 events -> 77 binary + 4728 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 303 binary + 1729 multi | kalshi: 5000 events -> 77 binary + 4728 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -1002,13 +1002,67 @@
   },
   {
    "venue": "polymarket",
+   "event": "Tabi FDV above ___ one day after launch?",
+   "n_legs": 6,
+   "gross": 0.753,
+   "fees": 0.00231357,
+   "net": 0.75068643,
+   "capital": 0.24931356999999998,
+   "roi": 3.0110131189409386,
+   "url": "https://polymarket.com/event/tabi-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$100M",
+     "ask": 0.101,
+     "fee": 0.01,
+     "token": "48546398760083103087100134907209996444374520453648900107367576675556428983915"
+    },
+    {
+     "label": "$250M",
+     "ask": 0.054,
+     "fee": 0.01,
+     "token": "113708239608967319058793595491076838088607618507595278273465012220472398673305"
+    },
+    {
+     "label": "$500M",
+     "ask": 0.026,
+     "fee": 0.01,
+     "token": "42434181023083377816803846445353330704585795976845978619805231158492700640981"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.037,
+     "fee": 0.01,
+     "token": "26952079309575125305751678759690910378194288607072339605659657320328657205793"
+    },
+    {
+     "label": "$2B",
+     "ask": 0.009,
+     "fee": 0.01,
+     "token": "79024161537729832406623013196815038499483180962005413493740463441710708481335"
+    },
+    {
+     "label": "$3B",
+     "ask": 0.02,
+     "fee": 0.01,
+     "token": "9143791479844905281588225759293243950527114828242136457588833338454545518726"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "tabi-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
    "event": "Pro Football: David Montgomery 2026-27 Regular Season Rushing Yards",
    "n_legs": 5,
-   "gross": 0.758,
-   "fees": 0.0114739,
-   "net": 0.7465261,
-   "capital": 0.2534739,
-   "roi": 2.945179365607268,
+   "gross": 0.756,
+   "fees": 0.0115643,
+   "net": 0.7444357,
+   "capital": 0.25556429999999997,
+   "roi": 2.912909588702335,
    "url": "https://polymarket.com/event/david-montgomery-rushing-yards-2026-27",
    "neg_risk": false,
    "coverage": "5/5",
@@ -1040,67 +1094,13 @@
     },
     {
      "label": "1,224.5+ rushing yards",
-     "ask": 0.047,
+     "ask": 0.049,
      "fee": 0.05,
      "token": "84646430873822815427329406450511021320265766001505559289692319893399708132324"
     }
    ],
    "kind": "intra-event",
    "event_slug": "david-montgomery-rushing-yards-2026-27"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Tabi FDV above ___ one day after launch?",
-   "n_legs": 6,
-   "gross": 0.748,
-   "fees": 0.00235616,
-   "net": 0.74564384,
-   "capital": 0.25435616,
-   "roi": 2.9314951129943148,
-   "url": "https://polymarket.com/event/tabi-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$100M",
-     "ask": 0.103,
-     "fee": 0.01,
-     "token": "48546398760083103087100134907209996444374520453648900107367576675556428983915"
-    },
-    {
-     "label": "$250M",
-     "ask": 0.057,
-     "fee": 0.01,
-     "token": "113708239608967319058793595491076838088607618507595278273465012220472398673305"
-    },
-    {
-     "label": "$500M",
-     "ask": 0.026,
-     "fee": 0.01,
-     "token": "42434181023083377816803846445353330704585795976845978619805231158492700640981"
-    },
-    {
-     "label": "$1B",
-     "ask": 0.037,
-     "fee": 0.01,
-     "token": "26952079309575125305751678759690910378194288607072339605659657320328657205793"
-    },
-    {
-     "label": "$2B",
-     "ask": 0.009,
-     "fee": 0.01,
-     "token": "79024161537729832406623013196815038499483180962005413493740463441710708481335"
-    },
-    {
-     "label": "$3B",
-     "ask": 0.02,
-     "fee": 0.01,
-     "token": "9143791479844905281588225759293243950527114828242136457588833338454545518726"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "tabi-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -1244,11 +1244,11 @@
    "venue": "polymarket",
    "event": "Which Senators will vote for the Clarity Act?",
    "n_legs": 15,
-   "gross": 0.6950000000000001,
-   "fees": 0.00296773,
-   "net": 0.6920322700000001,
-   "capital": 0.30796773,
-   "roi": 2.247093453590089,
+   "gross": 0.7010000000000001,
+   "fees": 0.00291173,
+   "net": 0.6980882700000001,
+   "capital": 0.30191173,
+   "roi": 2.3122263914687915,
    "url": "https://polymarket.com/event/which-senators-will-vote-for-the-clarity-act-20260729190926658",
    "neg_risk": false,
    "coverage": "15/15",
@@ -1292,7 +1292,7 @@
     },
     {
      "label": "Ruben Gallego",
-     "ask": 0.031,
+     "ask": 0.029,
      "fee": 0.01,
      "token": "38106612242779662640715274984133967934058250549573815943483066165665534265662"
     },
@@ -1328,7 +1328,7 @@
     },
     {
      "label": "Thom Tillis",
-     "ask": 0.037,
+     "ask": 0.033,
      "fee": 0.01,
      "token": "47381756084584906715622232685694492725441920068317174249551177011034316167026"
     },
@@ -1514,11 +1514,11 @@
    "venue": "polymarket",
    "event": "Pro Football: Ashton Jeanty 2026-27 Regular Season Rushing Touchdowns",
    "n_legs": 5,
-   "gross": 0.683,
-   "fees": 0.01412975,
-   "net": 0.66887025,
-   "capital": 0.33112975,
-   "roi": 2.019964228523713,
+   "gross": 0.673,
+   "fees": 0.01446475,
+   "net": 0.65853525,
+   "capital": 0.34146475000000004,
+   "roi": 1.9285599758100944,
    "url": "https://polymarket.com/event/ashton-jeanty-rushing-touchdowns-2026-27",
    "neg_risk": false,
    "coverage": "5/5",
@@ -1526,7 +1526,7 @@
    "legs": [
     {
      "label": "3.5+ rushing TDs",
-     "ask": 0.16,
+     "ask": 0.17,
      "fee": 0.05,
      "token": "45795892197990442667215970590413586538451342942763622142472078679864294372644"
     },
@@ -1742,11 +1742,11 @@
    "venue": "polymarket",
    "event": "Which countries will Trump make new trade deals with before 2027?",
    "n_legs": 17,
-   "gross": 0.52,
-   "fees": 0.00460828,
-   "net": 0.51539172,
-   "capital": 0.48460828,
-   "roi": 1.0635223153842934,
+   "gross": 0.518,
+   "fees": 0.00462676,
+   "net": 0.5133732400000001,
+   "capital": 0.48662676,
+   "roi": 1.0549630275162016,
    "url": "https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
    "neg_risk": false,
    "coverage": "17/17",
@@ -1796,7 +1796,7 @@
     },
     {
      "label": "Vietnam",
-     "ask": 0.011,
+     "ask": 0.012,
      "fee": 0.01,
      "token": "43780339245744211675952238298717926577444986245746832289687385880328426779007"
     },
@@ -1820,13 +1820,13 @@
     },
     {
      "label": "Israel",
-     "ask": 0.044,
+     "ask": 0.043,
      "fee": 0.01,
      "token": "13259153085399028359800260604087065927199218317292556631670408353753173925540"
     },
     {
      "label": "Pakistan",
-     "ask": 0.007,
+     "ask": 0.006,
      "fee": 0.01,
      "token": "106678482949686807514521807869023997292562870600205298892083913016183200129814"
     },
@@ -1838,13 +1838,13 @@
     },
     {
      "label": "Russia",
-     "ask": 0.029,
+     "ask": 0.033,
      "fee": 0.01,
      "token": "21297929392777559334313058781068640304832418465176233510833746593282077281830"
     },
     {
      "label": "South Africa",
-     "ask": 0.01,
+     "ask": 0.009,
      "fee": 0.01,
      "token": "61439706422605855754403908881326183132142648566869500372067417896737638514033"
     },
@@ -1910,11 +1910,11 @@
    "venue": "polymarket",
    "event": "What price will Solana hit December 14-20?",
    "n_legs": 13,
-   "gross": 0.377,
-   "fees": 0.0042540500000000005,
-   "net": 0.37274595,
-   "capital": 0.62725405,
-   "roi": 0.5942503679330567,
+   "gross": 0.34299999999999997,
+   "fees": 0.00423031,
+   "net": 0.33876968999999996,
+   "capital": 0.66123031,
+   "roi": 0.5123323672201293,
    "url": "https://polymarket.com/event/what-price-will-solana-hit-december-14-20-2026",
    "neg_risk": false,
    "coverage": "13/13",
@@ -1964,13 +1964,13 @@
     },
     {
      "label": "\u2193 50",
-     "ask": 0.04,
+     "ask": 0.037,
      "fee": 0.01,
      "token": "560096613221546411873619375207423001878382722718722137084417878403594584064"
     },
     {
      "label": "\u2193 40",
-     "ask": 0.034,
+     "ask": 0.031,
      "fee": 0.01,
      "token": "901381757864572540135685567541945137489898671972967865946716318134999973888"
     },
@@ -1994,7 +1994,7 @@
     },
     {
      "label": "\u2191 60",
-     "ask": 0.44,
+     "ask": 0.48,
      "fee": 0.01,
      "token": "623039229297205803120710673624931734655074424179579759409995075044794957824"
     }
@@ -2102,11 +2102,11 @@
    "venue": "polymarket",
    "event": "What price will XRP hit December 14-20?",
    "n_legs": 15,
-   "gross": 0.30600000000000005,
-   "fees": 0.00541466,
-   "net": 0.30058534000000003,
-   "capital": 0.69941466,
-   "roi": 0.42976699973660837,
+   "gross": 0.31100000000000005,
+   "fees": 0.0053674099999999995,
+   "net": 0.30563259000000004,
+   "capital": 0.6943674099999999,
+   "roi": 0.44015975634570764,
    "url": "https://polymarket.com/event/what-price-will-xrp-hit-december-14-20-2026",
    "neg_risk": false,
    "coverage": "15/15",
@@ -2150,7 +2150,7 @@
     },
     {
      "label": "\u2191 0.90",
-     "ask": 0.03,
+     "ask": 0.025,
      "fee": 0.01,
      "token": "773908820514310521648885987527865171638905697850517475706356208531169869824"
     },
@@ -2438,11 +2438,11 @@
    "venue": "polymarket",
    "event": "Pro Football: Courtland Sutton 2026-27 Regular Season Receiving Yards",
    "n_legs": 5,
-   "gross": 0.17999999999999994,
-   "fees": 0.0250089,
-   "net": 0.15499109999999994,
-   "capital": 0.8450089000000001,
-   "roi": 0.18341948824444326,
+   "gross": 0.18899999999999995,
+   "fees": 0.02509025,
+   "net": 0.16390974999999994,
+   "capital": 0.83609025,
+   "roi": 0.1960431305113293,
    "url": "https://polymarket.com/event/courtland-sutton-receiving-yards-2026-27",
    "neg_risk": false,
    "coverage": "5/5",
@@ -2450,7 +2450,7 @@
    "legs": [
     {
      "label": "374.5+ receiving yards",
-     "ask": 0.54,
+     "ask": 0.53,
      "fee": 0.05,
      "token": "63792279857699756809040017799294529960012412852114392541264119904275404584329"
     },
@@ -2468,7 +2468,7 @@
     },
     {
      "label": "974.5+ receiving yards",
-     "ask": 0.036,
+     "ask": 0.037,
      "fee": 0.05,
      "token": "56490586997832249698856298666305697091688584646429256176499630585721738415300"
     },
@@ -2486,11 +2486,11 @@
    "venue": "polymarket",
    "event": "Which countries will join the Mecca Agreement by December 31?",
    "n_legs": 16,
-   "gross": 0.14400000000000002,
+   "gross": 0.14500000000000002,
    "fees": 0.0,
-   "net": 0.14400000000000002,
-   "capital": 0.856,
-   "roi": 0.16822429906542058,
+   "net": 0.14500000000000002,
+   "capital": 0.855,
+   "roi": 0.16959064327485382,
    "url": "https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31",
    "neg_risk": false,
    "coverage": "16/16",
@@ -2564,7 +2564,7 @@
     },
     {
      "label": "Somalia",
-     "ask": 0.131,
+     "ask": 0.13,
      "fee": 0.0,
      "token": "88903081506798621276307159600058875772561360883686410545254104416655546187151"
     },
@@ -2601,10 +2601,10 @@
    "event": "Cloudflare CEO's encryption warning: what was found?",
    "n_legs": 5,
    "gross": 0.12,
-   "fees": 0.020808899999999998,
-   "net": 0.0991911,
-   "capital": 0.9008089,
-   "roi": 0.11011336588703775,
+   "fees": 0.0208123,
+   "net": 0.09918769999999999,
+   "capital": 0.9008123,
+   "roi": 0.11010917590712292,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
    "neg_risk": false,
    "coverage": "5/5",
@@ -2630,13 +2630,13 @@
     },
     {
      "label": "Quantum computing advance",
-     "ask": 0.034,
+     "ask": 0.035,
      "fee": 0.05,
      "token": "572168922108706839695759898273126520282462695576753434736167437388845416448"
     },
     {
      "label": "Implementation flaw",
-     "ask": 0.069,
+     "ask": 0.068,
      "fee": 0.05,
      "token": "546001781822003500887789567340127273764658347935496364624594509696992280576"
     }
@@ -2646,13 +2646,139 @@
   },
   {
    "venue": "polymarket",
+   "event": "Discord IPO Closing Market Cap",
+   "n_legs": 8,
+   "gross": 0.07400000000000007,
+   "fees": 0.0291986,
+   "net": 0.04480140000000006,
+   "capital": 0.9551985999999999,
+   "roi": 0.04690270693445328,
+   "url": "https://polymarket.com/event/discord-ipo-closing-market-cap-20260626185933220",
+   "neg_risk": true,
+   "coverage": "8/8",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "<5B",
+     "ask": 0.08,
+     "fee": 0.05,
+     "token": "63012403666377514330845687861268096732259791325175427536545416577267309315770"
+    },
+    {
+     "label": "5\u20138B",
+     "ask": 0.08,
+     "fee": 0.05,
+     "token": "87399084826515940976316797520925151981812528171084226243485332513876496173724"
+    },
+    {
+     "label": "8\u201311B",
+     "ask": 0.049,
+     "fee": 0.05,
+     "token": "20492291916839257818086286740392390835778398515401653276441829981335194050266"
+    },
+    {
+     "label": "11\u201314B",
+     "ask": 0.018,
+     "fee": 0.05,
+     "token": "65309378151194305203477716808082388977941462063115086878326109354493917877166"
+    },
+    {
+     "label": "14\u201317B",
+     "ask": 0.074,
+     "fee": 0.05,
+     "token": "99087286535795148982532640272369846720314848857812764066744602139530251317380"
+    },
+    {
+     "label": "17\u201320B",
+     "ask": 0.031,
+     "fee": 0.05,
+     "token": "107159462637532651916440303146462505169841533964972910994412105141543876625706"
+    },
+    {
+     "label": "20B+",
+     "ask": 0.029,
+     "fee": 0.05,
+     "token": "71251883228013886668164700770192927201965995698236361941673278307853105564637"
+    },
+    {
+     "label": "No IPO by December 31, 2027",
+     "ask": 0.565,
+     "fee": 0.05,
+     "token": "43210809283198620694558445300041237127825024218006711518954945179986650169933"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "discord-ipo-closing-market-cap-20260626185933220"
+  },
+  {
+   "venue": "kalshi",
+   "event": "Who will the Knesset elect as Israel's next president?",
+   "n_legs": 7,
+   "gross": 0.12,
+   "fees": 0.08,
+   "net": 0.039999999999999994,
+   "capital": 0.96,
+   "roi": 0.041666666666666664,
+   "url": "https://kalshi.com/events/KXISRAELPRES-28JUN24",
+   "neg_risk": null,
+   "coverage": "7/7",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Benjamin Netanyahu",
+     "ask": 0.1,
+     "fee": 0.07,
+     "ticker": "KXISRAELPRES-28JUN24-BNET"
+    },
+    {
+     "label": "Miriam Peretz",
+     "ask": 0.13,
+     "fee": 0.07,
+     "ticker": "KXISRAELPRES-28JUN24-MPER"
+    },
+    {
+     "label": "Matan Kahana",
+     "ask": 0.13,
+     "fee": 0.07,
+     "ticker": "KXISRAELPRES-28JUN24-MKAH"
+    },
+    {
+     "label": "Yuli Edelstein",
+     "ask": 0.19,
+     "fee": 0.07,
+     "ticker": "KXISRAELPRES-28JUN24-YEDE"
+    },
+    {
+     "label": "Amir Peretz",
+     "ask": 0.13,
+     "fee": 0.07,
+     "ticker": "KXISRAELPRES-28JUN24-APER"
+    },
+    {
+     "label": "Amir Ohana",
+     "ask": 0.11,
+     "fee": 0.07,
+     "ticker": "KXISRAELPRES-28JUN24-AOHA"
+    },
+    {
+     "label": "Gila Gamliel",
+     "ask": 0.09,
+     "fee": 0.07,
+     "ticker": "KXISRAELPRES-28JUN24-GGAM"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "KXISRAELPRES-28JUN24"
+  },
+  {
+   "venue": "polymarket",
    "event": "Who will Trump pardon before 2027?",
    "n_legs": 31,
-   "gross": 0.05300000000000005,
-   "fees": 0.00880717,
-   "net": 0.044192830000000044,
-   "capital": 0.9558071699999999,
-   "roi": 0.046236135684146466,
+   "gross": 0.04500000000000004,
+   "fees": 0.00885693,
+   "net": 0.03614307000000004,
+   "capital": 0.96385693,
+   "roi": 0.037498376444728206,
    "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
    "neg_risk": false,
    "coverage": "31/31",
@@ -2798,7 +2924,7 @@
     },
     {
      "label": "Donald Brodie",
-     "ask": 0.185,
+     "ask": 0.193,
      "fee": 0.01,
      "token": "50447858928009009561418534945749121966643328538288158375192069123278565065877"
     },
@@ -2847,132 +2973,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "who-will-trump-pardon-before-2027"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Discord IPO Closing Market Cap",
-   "n_legs": 8,
-   "gross": 0.07000000000000006,
-   "fees": 0.0291718,
-   "net": 0.040828200000000064,
-   "capital": 0.9591717999999999,
-   "roi": 0.04256609712670876,
-   "url": "https://polymarket.com/event/discord-ipo-closing-market-cap-20260626185933220",
-   "neg_risk": true,
-   "coverage": "8/8",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "<5B",
-     "ask": 0.08,
-     "fee": 0.05,
-     "token": "63012403666377514330845687861268096732259791325175427536545416577267309315770"
-    },
-    {
-     "label": "5\u20138B",
-     "ask": 0.08,
-     "fee": 0.05,
-     "token": "87399084826515940976316797520925151981812528171084226243485332513876496173724"
-    },
-    {
-     "label": "8\u201311B",
-     "ask": 0.049,
-     "fee": 0.05,
-     "token": "20492291916839257818086286740392390835778398515401653276441829981335194050266"
-    },
-    {
-     "label": "11\u201314B",
-     "ask": 0.018,
-     "fee": 0.05,
-     "token": "65309378151194305203477716808082388977941462063115086878326109354493917877166"
-    },
-    {
-     "label": "14\u201317B",
-     "ask": 0.074,
-     "fee": 0.05,
-     "token": "99087286535795148982532640272369846720314848857812764066744602139530251317380"
-    },
-    {
-     "label": "17\u201320B",
-     "ask": 0.031,
-     "fee": 0.05,
-     "token": "107159462637532651916440303146462505169841533964972910994412105141543876625706"
-    },
-    {
-     "label": "20B+",
-     "ask": 0.029,
-     "fee": 0.05,
-     "token": "71251883228013886668164700770192927201965995698236361941673278307853105564637"
-    },
-    {
-     "label": "No IPO by December 31, 2027",
-     "ask": 0.569,
-     "fee": 0.05,
-     "token": "43210809283198620694558445300041237127825024218006711518954945179986650169933"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "discord-ipo-closing-market-cap-20260626185933220"
-  },
-  {
-   "venue": "kalshi",
-   "event": "Who will the Knesset elect as Israel's next president?",
-   "n_legs": 7,
-   "gross": 0.12,
-   "fees": 0.08,
-   "net": 0.039999999999999994,
-   "capital": 0.96,
-   "roi": 0.041666666666666664,
-   "url": "https://kalshi.com/events/KXISRAELPRES-28JUN24",
-   "neg_risk": null,
-   "coverage": "7/7",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Benjamin Netanyahu",
-     "ask": 0.1,
-     "fee": 0.07,
-     "ticker": "KXISRAELPRES-28JUN24-BNET"
-    },
-    {
-     "label": "Miriam Peretz",
-     "ask": 0.13,
-     "fee": 0.07,
-     "ticker": "KXISRAELPRES-28JUN24-MPER"
-    },
-    {
-     "label": "Matan Kahana",
-     "ask": 0.13,
-     "fee": 0.07,
-     "ticker": "KXISRAELPRES-28JUN24-MKAH"
-    },
-    {
-     "label": "Yuli Edelstein",
-     "ask": 0.19,
-     "fee": 0.07,
-     "ticker": "KXISRAELPRES-28JUN24-YEDE"
-    },
-    {
-     "label": "Amir Peretz",
-     "ask": 0.13,
-     "fee": 0.07,
-     "ticker": "KXISRAELPRES-28JUN24-APER"
-    },
-    {
-     "label": "Amir Ohana",
-     "ask": 0.11,
-     "fee": 0.07,
-     "ticker": "KXISRAELPRES-28JUN24-AOHA"
-    },
-    {
-     "label": "Gila Gamliel",
-     "ask": 0.09,
-     "fee": 0.07,
-     "ticker": "KXISRAELPRES-28JUN24-GGAM"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "KXISRAELPRES-28JUN24"
   },
   {
    "venue": "polymarket",
@@ -3026,11 +3026,11 @@
    "venue": "polymarket",
    "event": "What will OpenAI's IPO valuation be?",
    "n_legs": 8,
-   "gross": 0.06500000000000006,
-   "fees": 0.03788785,
-   "net": 0.027112150000000057,
-   "capital": 0.97288785,
-   "roi": 0.027867703353474972,
+   "gross": 0.05600000000000005,
+   "fees": 0.0381465,
+   "net": 0.01785350000000005,
+   "capital": 0.9821464999999999,
+   "roi": 0.01817804166690005,
    "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be",
    "neg_risk": true,
    "coverage": "8/8",
@@ -3038,7 +3038,7 @@
    "legs": [
     {
      "label": "<$1T",
-     "ask": 0.225,
+     "ask": 0.233,
      "fee": 0.05,
      "token": "34364770132628089445663861616190474086377373921155601806483803672069358703472"
     },
@@ -3056,7 +3056,7 @@
     },
     {
      "label": "$1.5T\u2013$1.75T",
-     "ask": 0.081,
+     "ask": 0.082,
      "fee": 0.05,
      "token": "108608046186389916588310792096178633814905721316446771031388214199119594568887"
     },
@@ -3140,11 +3140,11 @@
    "venue": "polymarket",
    "event": "Bank of Korea Decision in April?",
    "n_legs": 5,
-   "gross": 0.015000000000000013,
-   "fees": 0.00569091,
-   "net": 0.009309090000000013,
-   "capital": 0.99069091,
-   "roi": 0.009396563454892317,
+   "gross": 0.016000000000000014,
+   "fees": 0.00568558,
+   "net": 0.010314420000000015,
+   "capital": 0.98968558,
+   "roi": 0.010421916019024967,
    "url": "https://polymarket.com/event/bank-of-korea-decision-in-april-2027",
    "neg_risk": true,
    "coverage": "5/5",
@@ -3170,7 +3170,7 @@
     },
     {
      "label": "25 bps increase",
-     "ask": 0.234,
+     "ask": 0.233,
      "fee": 0.01,
      "token": "46817179488719475810837724528273221591687127361693541850726042154327679581807"
     },
@@ -3188,11 +3188,11 @@
    "venue": "polymarket",
    "event": "Alexandria Ocasio-Cortez 2028 election exact outcome?",
    "n_legs": 4,
-   "gross": 0.013000000000000012,
-   "fees": 0.006916249999999999,
-   "net": 0.006083750000000013,
-   "capital": 0.99391625,
-   "roi": 0.006120988564177327,
+   "gross": 0.01200000000000001,
+   "fees": 0.006964899999999999,
+   "net": 0.005035100000000012,
+   "capital": 0.9949649,
+   "roi": 0.005060580529021689,
    "url": "https://polymarket.com/event/alexandria-ocasio-cortez-2028-election-exact-outcome",
    "neg_risk": true,
    "coverage": "4/4",
@@ -3212,7 +3212,7 @@
     },
     {
      "label": "Wins Dem nomination and loses general",
-     "ask": 0.013,
+     "ask": 0.014,
      "fee": 0.05,
      "token": "30547890880126556392552632179691955111870636527411852423678563941503583776635"
     },
@@ -3272,11 +3272,11 @@
    "venue": "polymarket",
    "event": "OpenAI IPO Closing Market Cap",
    "n_legs": 7,
-   "gross": 0.041000000000000036,
-   "fees": 0.03878835,
-   "net": 0.002211650000000037,
-   "capital": 0.99778835,
-   "roi": 0.0022165522377566717,
+   "gross": 0.039000000000000035,
+   "fees": 0.03886625,
+   "net": 0.00013375000000003662,
+   "capital": 0.99986625,
+   "roi": 0.0001337678914555188,
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
    "neg_risk": true,
    "coverage": "7/7",
@@ -3290,7 +3290,7 @@
     },
     {
      "label": "500\u2013750B",
-     "ask": 0.04,
+     "ask": 0.041,
      "fee": 0.05,
      "token": "16431849415858885456221049616384331828049053247914187859344012689995986679551"
     },
@@ -3302,7 +3302,7 @@
     },
     {
      "label": "1T\u20131.25T",
-     "ask": 0.206,
+     "ask": 0.208,
      "fee": 0.05,
      "token": "52275706593137793319318925926177756496204385627147209958254016456013188034724"
     },
@@ -3320,55 +3320,13 @@
     },
     {
      "label": "No IPO by December 31, 2027",
-     "ask": 0.234,
+     "ask": 0.233,
      "fee": 0.05,
      "token": "65635846672230517938250725434521085140827228441803710554357924247471745513898"
     }
    ],
    "kind": "intra-event",
    "event_slug": "openai-ipo-closing-market-cap-554"
-  },
-  {
-   "venue": "polymarket",
-   "event": "J.D. Vance 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.030000000000000027,
-   "fees": 0.034435,
-   "net": -0.004434999999999974,
-   "capital": 1.004435,
-   "roi": -0.004415417622842667,
-   "url": "https://polymarket.com/event/jd-vance-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce GOP run before 2028",
-     "ask": 0.27,
-     "fee": 0.05,
-     "token": "26021285617123486419964773329333343093093043024277843480510780087994497539168"
-    },
-    {
-     "label": "Runs and loses GOP nomination",
-     "ask": 0.38,
-     "fee": 0.05,
-     "token": "44067988763368730329397975174040807201012776132549434204673082040356758271524"
-    },
-    {
-     "label": "Wins GOP nomination and loses general",
-     "ask": 0.24,
-     "fee": 0.05,
-     "token": "54109262186310739580799266385241526041125633088543244965392716385855686931432"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.08,
-     "fee": 0.05,
-     "token": "76236490523812495050672078606562495509453012492271540344504608303189939910835"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "jd-vance-2028-election-exact-outcome"
   },
   {
    "venue": "polymarket",
@@ -3405,6 +3363,48 @@
    ],
    "kind": "intra-event",
    "event_slug": "p-vs-np-proven-equal-or-unequal-by-end-of-2027"
+  },
+  {
+   "venue": "polymarket",
+   "event": "J.D. Vance 2028 election exact outcome?",
+   "n_legs": 4,
+   "gross": 0.010000000000000009,
+   "fees": 0.034655000000000005,
+   "net": -0.024654999999999996,
+   "capital": 1.024655,
+   "roi": -0.024061757371993495,
+   "url": "https://polymarket.com/event/jd-vance-2028-election-exact-outcome",
+   "neg_risk": true,
+   "coverage": "4/4",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "Doesn't announce GOP run before 2028",
+     "ask": 0.27,
+     "fee": 0.05,
+     "token": "26021285617123486419964773329333343093093043024277843480510780087994497539168"
+    },
+    {
+     "label": "Runs and loses GOP nomination",
+     "ask": 0.4,
+     "fee": 0.05,
+     "token": "44067988763368730329397975174040807201012776132549434204673082040356758271524"
+    },
+    {
+     "label": "Wins GOP nomination and loses general",
+     "ask": 0.24,
+     "fee": 0.05,
+     "token": "54109262186310739580799266385241526041125633088543244965392716385855686931432"
+    },
+    {
+     "label": "Wins presidency",
+     "ask": 0.08,
+     "fee": 0.05,
+     "token": "76236490523812495050672078606562495509453012492271540344504608303189939910835"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "jd-vance-2028-election-exact-outcome"
   },
   {
    "venue": "kalshi",
