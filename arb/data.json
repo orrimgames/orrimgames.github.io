@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T09:30:48Z",
-  "ts": 1798363848.4510574,
-  "scan_seconds": 13.2,
+  "generated_at": "2026-12-27T10:00:50Z",
+  "ts": 1798365650.4460697,
+  "scan_seconds": 12.7,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 321 binary + 1737 multi | kalshi: 5000 events -> 77 binary + 4716 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 333 binary + 1732 multi | kalshi: 5000 events -> 77 binary + 4716 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -170,11 +170,11 @@
    "venue": "polymarket",
    "event": "What will be in a US-Iran deal in 2026?",
    "n_legs": 6,
-   "gross": 0.964,
+   "gross": 0.965,
    "fees": 0.0,
-   "net": 0.964,
-   "capital": 0.036000000000000004,
-   "roi": 26.777777777777775,
+   "net": 0.965,
+   "capital": 0.035,
+   "roi": 27.57142857142857,
    "url": "https://polymarket.com/event/what-will-be-in-a-us-iran-deal-in-2026-20260624150226501",
    "neg_risk": false,
    "coverage": "6/6",
@@ -200,7 +200,7 @@
     },
     {
      "label": "Iran Reconstruction Funding",
-     "ask": 0.007,
+     "ask": 0.006,
      "fee": 0.0,
      "token": "17306927942046812963523554047158683729350184908440966752162806116949623483484"
     },
@@ -261,6 +261,48 @@
    ],
    "kind": "intra-event",
    "event_slug": "will-pumpswap-monthly-volume-hit-in-2026"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Theo FDV above ___ one day after launch?",
+   "n_legs": 4,
+   "gross": 0.938,
+   "fees": 0.0006073399999999999,
+   "net": 0.93739266,
+   "capital": 0.06260734,
+   "roi": 14.97256807268924,
+   "url": "https://polymarket.com/event/theo-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "4/4",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$100M",
+     "ask": 0.004,
+     "fee": 0.01,
+     "token": "58800978055388023338291687246896501978356988550132031132721880889104766453130"
+    },
+    {
+     "label": "$300M",
+     "ask": 0.02,
+     "fee": 0.01,
+     "token": "91158762527671757275775133030342712930173330694511875688235548824297494679121"
+    },
+    {
+     "label": "$700M",
+     "ask": 0.011,
+     "fee": 0.01,
+     "token": "11839168084840622249119854938968216569778924691672033683793489339701753383298"
+    },
+    {
+     "label": "$1B",
+     "ask": 0.027,
+     "fee": 0.01,
+     "token": "20578819632497094948919832231791927806037505104259258693847706947740485172298"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "theo-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -396,13 +438,73 @@
   },
   {
    "venue": "polymarket",
+   "event": "Hyperbeat FDV above ___ one day after launch?",
+   "n_legs": 7,
+   "gross": 0.907,
+   "fees": 0.00091619,
+   "net": 0.90608381,
+   "capital": 0.09391619,
+   "roi": 9.64779139784099,
+   "url": "https://polymarket.com/event/hyperbeat-fdv-above-one-day-after-launch",
+   "neg_risk": false,
+   "coverage": "7/7",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "$10M",
+     "ask": 0.018,
+     "fee": 0.01,
+     "token": "65772851380363633379843416003553027491065910788009103002723487076614331531636"
+    },
+    {
+     "label": "$25M",
+     "ask": 0.019,
+     "fee": 0.01,
+     "token": "44037677528734997694595756236271521523823950190281601825184634217232352709386"
+    },
+    {
+     "label": "$50M",
+     "ask": 0.01,
+     "fee": 0.01,
+     "token": "69626151402846862779475550621233927524301107136544704332168040527442555586381"
+    },
+    {
+     "label": "$100M",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "44218778953311166567287576054706650870870860822782747210216967205350297025914"
+    },
+    {
+     "label": "$200M",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "12147714868577836886827219552791323325997760841002341170284163045474593490040"
+    },
+    {
+     "label": "$300M",
+     "ask": 0.005,
+     "fee": 0.01,
+     "token": "105229225195694729109884261853015401461641813901578857476254639437552892601636"
+    },
+    {
+     "label": "$400M",
+     "ask": 0.011,
+     "fee": 0.01,
+     "token": "103684453972705941469792804949063651735729099530727127928334326095782955282758"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "hyperbeat-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
    "event": "MagicBlock FDV above ___ one day after launch?",
    "n_legs": 7,
-   "gross": 0.906,
-   "fees": 0.00091852,
-   "net": 0.90508148,
-   "capital": 0.09491852,
-   "roi": 9.535351794360047,
+   "gross": 0.901,
+   "fees": 0.00096765,
+   "net": 0.90003235,
+   "capital": 0.09996765,
+   "roi": 9.00323604686116,
    "url": "https://polymarket.com/event/magicblock-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "7/7",
@@ -434,7 +536,7 @@
     },
     {
      "label": "$100M",
-     "ask": 0.011,
+     "ask": 0.014,
      "fee": 0.01,
      "token": "60915913035424321897663118922353014170328429747843206649235609482900950714682"
     },
@@ -446,73 +548,13 @@
     },
     {
      "label": "$300M",
-     "ask": 0.002,
+     "ask": 0.004,
      "fee": 0.01,
      "token": "95215234015126027505775419187118909237804730382848008622482062479216340715755"
     }
    ],
    "kind": "intra-event",
    "event_slug": "magicblock-fdv-above-one-day-after-launch"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Hyperbeat FDV above ___ one day after launch?",
-   "n_legs": 7,
-   "gross": 0.905,
-   "fees": 0.00093567,
-   "net": 0.90406433,
-   "capital": 0.09593567,
-   "roi": 9.423651599035061,
-   "url": "https://polymarket.com/event/hyperbeat-fdv-above-one-day-after-launch",
-   "neg_risk": false,
-   "coverage": "7/7",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$10M",
-     "ask": 0.018,
-     "fee": 0.01,
-     "token": "65772851380363633379843416003553027491065910788009103002723487076614331531636"
-    },
-    {
-     "label": "$25M",
-     "ask": 0.019,
-     "fee": 0.01,
-     "token": "44037677528734997694595756236271521523823950190281601825184634217232352709386"
-    },
-    {
-     "label": "$50M",
-     "ask": 0.011,
-     "fee": 0.01,
-     "token": "69626151402846862779475550621233927524301107136544704332168040527442555586381"
-    },
-    {
-     "label": "$100M",
-     "ask": 0.016,
-     "fee": 0.01,
-     "token": "44218778953311166567287576054706650870870860822782747210216967205350297025914"
-    },
-    {
-     "label": "$200M",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "12147714868577836886827219552791323325997760841002341170284163045474593490040"
-    },
-    {
-     "label": "$300M",
-     "ask": 0.005,
-     "fee": 0.01,
-     "token": "105229225195694729109884261853015401461641813901578857476254639437552892601636"
-    },
-    {
-     "label": "$400M",
-     "ask": 0.011,
-     "fee": 0.01,
-     "token": "103684453972705941469792804949063651735729099530727127928334326095782955282758"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "hyperbeat-fdv-above-one-day-after-launch"
   },
   {
    "venue": "polymarket",
@@ -650,11 +692,11 @@
    "venue": "polymarket",
    "event": "Felix FDV above ___ one day after launch?",
    "n_legs": 10,
-   "gross": 0.855,
-   "fees": 0.00141999,
-   "net": 0.85358001,
-   "capital": 0.14641999,
-   "roi": 5.829668544575095,
+   "gross": 0.857,
+   "fees": 0.00140127,
+   "net": 0.85559873,
+   "capital": 0.14440127,
+   "roi": 5.92514684947023,
    "url": "https://polymarket.com/event/felix-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "10/10",
@@ -662,13 +704,13 @@
    "legs": [
     {
      "label": "$5M",
-     "ask": 0.029,
+     "ask": 0.028,
      "fee": 0.01,
      "token": "77851040216661035473760752194168486946310069583277841832591814982236380754599"
     },
     {
      "label": "$10M",
-     "ask": 0.03,
+     "ask": 0.026,
      "fee": 0.01,
      "token": "5287896130205052946726335356094936716609860444421844497713968886345720931504"
     },
@@ -716,13 +758,49 @@
     },
     {
      "label": "$25M",
-     "ask": 0.024,
+     "ask": 0.027,
      "fee": 0.01,
      "token": "36780688419748310429823834153895565417163369985387937312847203605971229642989"
     }
    ],
    "kind": "intra-event",
    "event_slug": "felix-fdv-above-one-day-after-launch"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Shapiro's Democratic nomination odds hit __ by December 31?",
+   "n_legs": 3,
+   "gross": 0.848,
+   "fees": 0.00142728,
+   "net": 0.84657272,
+   "capital": 0.15342728,
+   "roi": 5.517745735960384,
+   "url": "https://polymarket.com/event/shapiros-democratic-nomination-odds-hit-by-december-31",
+   "neg_risk": false,
+   "coverage": "3/3",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "\u2191 10%",
+     "ask": 0.052,
+     "fee": 0.01,
+     "token": "48377571788673959738159709190969809585459068150295922818803044639480095428089"
+    },
+    {
+     "label": "\u2191 8%",
+     "ask": 0.022,
+     "fee": 0.01,
+     "token": "73742136587988885314705549915139046700362558196778322252335422913659662223606"
+    },
+    {
+     "label": "\u2193 4%",
+     "ask": 0.078,
+     "fee": 0.01,
+     "token": "96854363939910901956581166918391596941789476564000058535269468639324575145238"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "shapiros-democratic-nomination-odds-hit-by-december-31"
   },
   {
    "venue": "polymarket",
@@ -924,49 +1002,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "Shapiro's Democratic nomination odds hit __ by December 31?",
-   "n_legs": 3,
-   "gross": 0.842,
-   "fees": 0.00147756,
-   "net": 0.84052244,
-   "capital": 0.15947756,
-   "roi": 5.270474667407753,
-   "url": "https://polymarket.com/event/shapiros-democratic-nomination-odds-hit-by-december-31",
-   "neg_risk": false,
-   "coverage": "3/3",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "\u2191 10%",
-     "ask": 0.052,
-     "fee": 0.01,
-     "token": "48377571788673959738159709190969809585459068150295922818803044639480095428089"
-    },
-    {
-     "label": "\u2191 8%",
-     "ask": 0.022,
-     "fee": 0.01,
-     "token": "73742136587988885314705549915139046700362558196778322252335422913659662223606"
-    },
-    {
-     "label": "\u2193 4%",
-     "ask": 0.084,
-     "fee": 0.01,
-     "token": "96854363939910901956581166918391596941789476564000058535269468639324575145238"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "shapiros-democratic-nomination-odds-hit-by-december-31"
-  },
-  {
-   "venue": "polymarket",
    "event": "HUDL FDV above ___ one day after launch?",
    "n_legs": 6,
-   "gross": 0.83,
-   "fees": 0.00162678,
-   "net": 0.8283732199999999,
-   "capital": 0.17162678,
-   "roi": 4.826596525320815,
+   "gross": 0.84,
+   "fees": 0.00152938,
+   "net": 0.8384706199999999,
+   "capital": 0.16152938,
+   "roi": 5.190824232718531,
    "url": "https://polymarket.com/event/huddle-fdv-above-one-day-after-launch-864",
    "neg_risk": false,
    "coverage": "6/6",
@@ -992,7 +1034,7 @@
     },
     {
      "label": "$200M",
-     "ask": 0.018,
+     "ask": 0.008,
      "fee": 0.01,
      "token": "43454557364359451116537206502702215226295052065877309390013298258362112399153"
     },
@@ -1016,11 +1058,11 @@
    "venue": "polymarket",
    "event": "Which countries will recognize Palestine before 2027?",
    "n_legs": 11,
-   "gross": 0.7969999999999999,
-   "fees": 0.00197581,
-   "net": 0.7950241899999999,
-   "capital": 0.20497581,
-   "roi": 3.878624458173869,
+   "gross": 0.798,
+   "fees": 0.00196716,
+   "net": 0.7960328400000001,
+   "capital": 0.20396716,
+   "roi": 3.9027500309363528,
    "url": "https://polymarket.com/event/which-countries-will-recognize-palestine-before-2027",
    "neg_risk": false,
    "coverage": "11/11",
@@ -1052,13 +1094,13 @@
     },
     {
      "label": "Japan",
-     "ask": 0.006,
+     "ask": 0.007,
      "fee": 0.01,
      "token": "93747925421850041253162608689384881978335585009417855471648896512595953733092"
     },
     {
      "label": "Germany",
-     "ask": 0.038,
+     "ask": 0.036,
      "fee": 0.01,
      "token": "21932159496158844457790243656976073986638859993142115623608466574306792348767"
     },
@@ -1100,11 +1142,11 @@
    "venue": "polymarket",
    "event": "Who will be arrested before 2027?",
    "n_legs": 24,
-   "gross": 0.784,
-   "fees": 0.00213016,
-   "net": 0.78186984,
-   "capital": 0.21813016,
-   "roi": 3.5844187708843203,
+   "gross": 0.783,
+   "fees": 0.00213975,
+   "net": 0.78086025,
+   "capital": 0.21913975,
+   "roi": 3.563298078052932,
    "url": "https://polymarket.com/event/who-will-be-arrested-before-2027",
    "neg_risk": false,
    "coverage": "24/24",
@@ -1196,7 +1238,7 @@
     },
     {
      "label": "Benjamin Netanyahu",
-     "ask": 0.02,
+     "ask": 0.021,
      "fee": 0.01,
      "token": "18611732449678098700931668464338449245178399189890817886367682429276057083402"
     },
@@ -1262,11 +1304,11 @@
    "venue": "polymarket",
    "event": "Highest 7-day average ship traffic through the Strait of Hormuz by December 31?",
    "n_legs": 6,
-   "gross": 0.771,
-   "fees": 0.0021818700000000003,
-   "net": 0.76881813,
-   "capital": 0.23118187,
-   "roi": 3.325598715850858,
+   "gross": 0.777,
+   "fees": 0.00212789,
+   "net": 0.77487211,
+   "capital": 0.22512789,
+   "roi": 3.441919657311229,
    "url": "https://polymarket.com/event/highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-december-31",
    "neg_risk": false,
    "coverage": "6/6",
@@ -1286,13 +1328,13 @@
     },
     {
      "label": "30+",
-     "ask": 0.029,
+     "ask": 0.028,
      "fee": 0.01,
      "token": "74569662169987731845863825428696125908095711713683873154626978942792523005958"
     },
     {
      "label": "40+",
-     "ask": 0.057,
+     "ask": 0.052,
      "fee": 0.01,
      "token": "6889640507384164539108127346386784390995977787762138959028855245870098940530"
     },
@@ -1316,11 +1358,11 @@
    "venue": "polymarket",
    "event": "Pro Football: TreVeyon Henderson 2026-27 Regular Season Rushing Touchdowns",
    "n_legs": 5,
-   "gross": 0.777,
-   "fees": 0.01028585,
-   "net": 0.76671415,
-   "capital": 0.23328585000000002,
-   "roi": 3.2865866060886244,
+   "gross": 0.781,
+   "fees": 0.01016135,
+   "net": 0.7708386500000001,
+   "capital": 0.22916134999999999,
+   "roi": 3.3637376023487384,
    "url": "https://polymarket.com/event/treveyon-henderson-rushing-touchdowns-2026-27",
    "neg_risk": false,
    "coverage": "5/5",
@@ -1328,13 +1370,13 @@
    "legs": [
     {
      "label": "2.5+ rushing TDs",
-     "ask": 0.118,
+     "ask": 0.111,
      "fee": 0.05,
      "token": "2845222342971426796822024999405003463554781798317190851252950354149757080052"
     },
     {
      "label": "4.5+ rushing TDs",
-     "ask": 0.046,
+     "ask": 0.045,
      "fee": 0.05,
      "token": "4332950010623423926598028974496972490200841128495717437899927309707411207462"
     },
@@ -1346,13 +1388,13 @@
     },
     {
      "label": "8.5+ rushing TDs",
-     "ask": 0.017,
+     "ask": 0.019,
      "fee": 0.05,
      "token": "98268304979597960150807668385707661970593356885736826962477752834569259320130"
     },
     {
      "label": "10.5+ rushing TDs",
-     "ask": 0.027,
+     "ask": 0.029,
      "fee": 0.05,
      "token": "52383486591487789884492077579905766546607459309234308343382264579155261812907"
     }
@@ -1364,11 +1406,11 @@
    "venue": "polymarket",
    "event": "Who will the OpenAI spy be accused of working for in 2026?",
    "n_legs": 10,
-   "gross": 0.756,
-   "fees": 0.0023728399999999998,
-   "net": 0.75362716,
-   "capital": 0.24637283999999998,
-   "roi": 3.058888958701779,
+   "gross": 0.757,
+   "fees": 0.00236315,
+   "net": 0.75463685,
+   "capital": 0.24536315,
+   "roi": 3.075591628164213,
    "url": "https://polymarket.com/event/who-will-the-openai-spy-be-accused-of-working-for-in-2026",
    "neg_risk": false,
    "coverage": "10/10",
@@ -1382,7 +1424,7 @@
     },
     {
      "label": "China",
-     "ask": 0.016,
+     "ask": 0.015,
      "fee": 0.01,
      "token": "42802056449071358258663262282487068999114125444259398061544529321548335502298"
     },
@@ -1488,13 +1530,67 @@
   },
   {
    "venue": "polymarket",
+   "event": "SpaceX Q4 2026 rocket launches?",
+   "n_legs": 6,
+   "gross": 0.763,
+   "fees": 0.01132585,
+   "net": 0.75167415,
+   "capital": 0.24832585000000001,
+   "roi": 3.026966987125988,
+   "url": "https://polymarket.com/event/spacex-q4-2026-rocket-launches-above",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "38+",
+     "ask": 0.041,
+     "fee": 0.05,
+     "token": "111167877342521185011149458360002076434905965309774727142184317442761385561034"
+    },
+    {
+     "label": "40+",
+     "ask": 0.012,
+     "fee": 0.05,
+     "token": "68248390936664618163970523909660327797825065375891782353123450649509726177515"
+    },
+    {
+     "label": "42+",
+     "ask": 0.04,
+     "fee": 0.05,
+     "token": "102660075284101402062320078888872909950832630676911595333208462985417905896640"
+    },
+    {
+     "label": "44+",
+     "ask": 0.056,
+     "fee": 0.05,
+     "token": "9693685237525413962072539007447046973189496053719331296860562081203541660733"
+    },
+    {
+     "label": "46+",
+     "ask": 0.049,
+     "fee": 0.05,
+     "token": "45003789887431319601685309885466560604735258756873388400749290694297942218107"
+    },
+    {
+     "label": "48+",
+     "ask": 0.039,
+     "fee": 0.05,
+     "token": "33909672667555985119916044222155544543055681170885983378827651223802329677508"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "spacex-q4-2026-rocket-launches-above"
+  },
+  {
+   "venue": "polymarket",
    "event": "Which country will join Abraham Accords before 2027?",
    "n_legs": 12,
-   "gross": 0.745,
+   "gross": 0.751,
    "fees": 0.0,
-   "net": 0.745,
-   "capital": 0.255,
-   "roi": 2.9215686274509802,
+   "net": 0.751,
+   "capital": 0.249,
+   "roi": 3.0160642570281126,
    "url": "https://polymarket.com/event/which-country-will-join-abraham-accords-before-2027",
    "neg_risk": false,
    "coverage": "12/12",
@@ -1568,7 +1664,7 @@
     },
     {
      "label": "Somaliland",
-     "ask": 0.025,
+     "ask": 0.019,
      "fee": 0.0,
      "token": "70026524713009669538763377800911903794570186848119999786864842995489783143838"
     }
@@ -1578,67 +1674,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "SpaceX Q4 2026 rocket launches?",
-   "n_legs": 6,
-   "gross": 0.755,
-   "fees": 0.01170615,
-   "net": 0.74329385,
-   "capital": 0.25670615,
-   "roi": 2.8955046460710037,
-   "url": "https://polymarket.com/event/spacex-q4-2026-rocket-launches-above",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "38+",
-     "ask": 0.041,
-     "fee": 0.05,
-     "token": "111167877342521185011149458360002076434905965309774727142184317442761385561034"
-    },
-    {
-     "label": "40+",
-     "ask": 0.017,
-     "fee": 0.05,
-     "token": "68248390936664618163970523909660327797825065375891782353123450649509726177515"
-    },
-    {
-     "label": "42+",
-     "ask": 0.043,
-     "fee": 0.05,
-     "token": "102660075284101402062320078888872909950832630676911595333208462985417905896640"
-    },
-    {
-     "label": "44+",
-     "ask": 0.056,
-     "fee": 0.05,
-     "token": "9693685237525413962072539007447046973189496053719331296860562081203541660733"
-    },
-    {
-     "label": "46+",
-     "ask": 0.049,
-     "fee": 0.05,
-     "token": "45003789887431319601685309885466560604735258756873388400749290694297942218107"
-    },
-    {
-     "label": "48+",
-     "ask": 0.039,
-     "fee": 0.05,
-     "token": "33909672667555985119916044222155544543055681170885983378827651223802329677508"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "spacex-q4-2026-rocket-launches-above"
-  },
-  {
-   "venue": "polymarket",
    "event": "Abstract FDV above ___ one day after launch?",
    "n_legs": 9,
-   "gross": 0.6890000000000001,
-   "fees": 0.00299985,
-   "net": 0.68600015,
-   "capital": 0.31399985,
-   "roi": 2.184714897156798,
+   "gross": 0.694,
+   "fees": 0.00295328,
+   "net": 0.69104672,
+   "capital": 0.30895328,
+   "roi": 2.2367353406961725,
    "url": "https://polymarket.com/event/abstract-fdv-above-one-day-after-launch",
    "neg_risk": false,
    "coverage": "9/9",
@@ -1670,13 +1712,13 @@
     },
     {
      "label": "$1B",
-     "ask": 0.032,
+     "ask": 0.031,
      "fee": 0.01,
      "token": "29464984159527182226786284598084151852915087509927059755874912820881004290711"
     },
     {
      "label": "$1.5B",
-     "ask": 0.031,
+     "ask": 0.029,
      "fee": 0.01,
      "token": "34006275526941913730889063441517864419431100389141199685409808212815618919830"
     },
@@ -1694,7 +1736,7 @@
     },
     {
      "label": "$3B",
-     "ask": 0.041,
+     "ask": 0.039,
      "fee": 0.01,
      "token": "84988825932254561689139868984747462316935591007949837666629200635220289630271"
     }
@@ -1706,11 +1748,11 @@
    "venue": "polymarket",
    "event": "Which countries will join the Mecca Agreement by December 31?",
    "n_legs": 16,
-   "gross": 0.6819999999999999,
+   "gross": 0.681,
    "fees": 0.0,
-   "net": 0.6819999999999999,
-   "capital": 0.318,
-   "roi": 2.144654088050314,
+   "net": 0.681,
+   "capital": 0.319,
+   "roi": 2.134796238244514,
    "url": "https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31",
    "neg_risk": false,
    "coverage": "16/16",
@@ -1736,7 +1778,7 @@
     },
     {
      "label": "Egypt",
-     "ask": 0.009,
+     "ask": 0.01,
      "fee": 0.0,
      "token": "71394101186351864440570390726581579675331288558545561836324317116410400078757"
     },
@@ -1868,11 +1910,11 @@
    "venue": "polymarket",
    "event": "Which parties will leave the next Israeli government within 60 days of its formation?",
    "n_legs": 5,
-   "gross": 0.627,
-   "fees": 0.0034497700000000004,
-   "net": 0.62355023,
-   "capital": 0.37644977,
-   "roi": 1.656396894597651,
+   "gross": 0.642,
+   "fees": 0.00331962,
+   "net": 0.63868038,
+   "capital": 0.36131962,
+   "roi": 1.7676327125551612,
    "url": "https://polymarket.com/event/which-parties-will-leave-the-next-israeli-government-within-60-days-of-its-formation",
    "neg_risk": false,
    "coverage": "5/5",
@@ -1886,13 +1928,13 @@
     },
     {
      "label": "Yashar",
-     "ask": 0.067,
+     "ask": 0.056,
      "fee": 0.01,
      "token": "533362302576650966893497270659643443255371553941338300068461997009322115072"
     },
     {
      "label": "Yesh Atid",
-     "ask": 0.081,
+     "ask": 0.077,
      "fee": 0.01,
      "token": "603128833980553331901371509562759146807257199192074505953112120436558135296"
     },
@@ -1911,54 +1953,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "which-parties-will-leave-the-next-israeli-government-within-60-days-of-its-formation"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Pro Football: Ashton Jeanty 2026-27 Regular Season Rushing Touchdowns",
-   "n_legs": 5,
-   "gross": 0.635,
-   "fees": 0.015669350000000002,
-   "net": 0.61933065,
-   "capital": 0.38066935,
-   "roi": 1.626951710191535,
-   "url": "https://polymarket.com/event/ashton-jeanty-rushing-touchdowns-2026-27",
-   "neg_risk": false,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "3.5+ rushing TDs",
-     "ask": 0.2,
-     "fee": 0.05,
-     "token": "45795892197990442667215970590413586538451342942763622142472078679864294372644"
-    },
-    {
-     "label": "5.5+ rushing TDs",
-     "ask": 0.1,
-     "fee": 0.05,
-     "token": "9406921433696524012437693052295332734910542809481782898551199691509875187708"
-    },
-    {
-     "label": "7.5+ rushing TDs",
-     "ask": 0.027,
-     "fee": 0.05,
-     "token": "60922106435328024935825528874312839706887086191300842150649497636091649719505"
-    },
-    {
-     "label": "9.5+ rushing TDs",
-     "ask": 0.028,
-     "fee": 0.05,
-     "token": "6461242899444182732323835353355454791179321362730641024451036519384125593234"
-    },
-    {
-     "label": "11.5+ rushing TDs",
-     "ask": 0.01,
-     "fee": 0.05,
-     "token": "16089550073484441206437061829251303589991025054633226286761648015812783263493"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "ashton-jeanty-rushing-touchdowns-2026-27"
   },
   {
    "venue": "kalshi",
@@ -2022,57 +2016,51 @@
   },
   {
    "venue": "polymarket",
-   "event": "What will the average monthly Ethereum gas price hit before 2027?",
-   "n_legs": 6,
-   "gross": 0.604,
-   "fees": 0.00334532,
-   "net": 0.60065468,
-   "capital": 0.39934532,
-   "roi": 1.5040984579461203,
-   "url": "https://polymarket.com/event/what-will-the-average-monthly-ethereum-gas-price-hit-before-2027",
+   "event": "Pro Football: Ashton Jeanty 2026-27 Regular Season Rushing Touchdowns",
+   "n_legs": 5,
+   "gross": 0.628,
+   "fees": 0.015946900000000003,
+   "net": 0.6120531,
+   "capital": 0.3879469,
+   "roi": 1.5776723567065494,
+   "url": "https://polymarket.com/event/ashton-jeanty-rushing-touchdowns-2026-27",
    "neg_risk": false,
-   "coverage": "6/6",
+   "coverage": "5/5",
    "tier": 2,
    "legs": [
     {
-     "label": "5 Gwei",
-     "ask": 0.13,
-     "fee": 0.01,
-     "token": "40857835778606083269545737690918842295223704526175143893728294436131619750624"
+     "label": "3.5+ rushing TDs",
+     "ask": 0.2,
+     "fee": 0.05,
+     "token": "45795892197990442667215970590413586538451342942763622142472078679864294372644"
     },
     {
-     "label": "10 Gwei",
-     "ask": 0.209,
-     "fee": 0.01,
-     "token": "1838745771294831448190495448968644975418541349889644886835356979878842558421"
+     "label": "5.5+ rushing TDs",
+     "ask": 0.107,
+     "fee": 0.05,
+     "token": "9406921433696524012437693052295332734910542809481782898551199691509875187708"
     },
     {
-     "label": "15 Gwei",
-     "ask": 0.015,
-     "fee": 0.01,
-     "token": "22288924670908790384358006219813319304106510679078416485972366735854158827132"
+     "label": "7.5+ rushing TDs",
+     "ask": 0.027,
+     "fee": 0.05,
+     "token": "60922106435328024935825528874312839706887086191300842150649497636091649719505"
     },
     {
-     "label": "20 Gwei",
-     "ask": 0.017,
-     "fee": 0.01,
-     "token": "98781440823957607611119310151867652433846300646102154027323388160906374652595"
+     "label": "9.5+ rushing TDs",
+     "ask": 0.028,
+     "fee": 0.05,
+     "token": "6461242899444182732323835353355454791179321362730641024451036519384125593234"
     },
     {
-     "label": "25 Gwei",
-     "ask": 0.018,
-     "fee": 0.01,
-     "token": "4948120852309116508091614170839376668966884700948989771484997808380844459394"
-    },
-    {
-     "label": "40 Gwei",
-     "ask": 0.007,
-     "fee": 0.01,
-     "token": "33175309972016000248263528387301108568617815485472844061570583804671647075556"
+     "label": "11.5+ rushing TDs",
+     "ask": 0.01,
+     "fee": 0.05,
+     "token": "16089550073484441206437061829251303589991025054633226286761648015812783263493"
     }
    ],
    "kind": "intra-event",
-   "event_slug": "what-will-the-average-monthly-ethereum-gas-price-hit-before-2027"
+   "event_slug": "ashton-jeanty-rushing-touchdowns-2026-27"
   },
   {
    "venue": "polymarket",
@@ -2124,103 +2112,67 @@
   },
   {
    "venue": "polymarket",
-   "event": "What will GPT Sol's output token price hit in 2026?",
-   "n_legs": 4,
-   "gross": 0.54,
-   "fees": 0.0,
-   "net": 0.54,
-   "capital": 0.46,
-   "roi": 1.173913043478261,
-   "url": "https://polymarket.com/event/what-will-gpt-sol-output-token-price-hit-in-2026",
+   "event": "What will the average monthly Ethereum gas price hit before 2027?",
+   "n_legs": 6,
+   "gross": 0.591,
+   "fees": 0.00342741,
+   "net": 0.58757259,
+   "capital": 0.41242741000000005,
+   "roi": 1.4246691072254385,
+   "url": "https://polymarket.com/event/what-will-the-average-monthly-ethereum-gas-price-hit-before-2027",
    "neg_risk": false,
-   "coverage": "4/4",
+   "coverage": "6/6",
    "tier": 2,
    "legs": [
     {
-     "label": "\u2191 $20",
-     "ask": 0.002,
-     "fee": 0.0,
-     "token": "2056007866582157125019950558264568538234050620225610541813777327634402923232"
+     "label": "5 Gwei",
+     "ask": 0.13,
+     "fee": 0.01,
+     "token": "40857835778606083269545737690918842295223704526175143893728294436131619750624"
     },
     {
-     "label": "\u2191 $15",
-     "ask": 0.069,
-     "fee": 0.0,
-     "token": "59130666714141180030157948391025743795190899159557147528660130615710716047425"
+     "label": "10 Gwei",
+     "ask": 0.22,
+     "fee": 0.01,
+     "token": "1838745771294831448190495448968644975418541349889644886835356979878842558421"
     },
     {
-     "label": "\u2193 $8",
-     "ask": 0.279,
-     "fee": 0.0,
-     "token": "102867289708059344688159513332120032165136434702818905090106877039746406574607"
+     "label": "15 Gwei",
+     "ask": 0.015,
+     "fee": 0.01,
+     "token": "22288924670908790384358006219813319304106510679078416485972366735854158827132"
     },
     {
-     "label": "\u2193 $5",
-     "ask": 0.11,
-     "fee": 0.0,
-     "token": "18663565033535942752306682284117058560944023539034231449027149786835819930906"
+     "label": "20 Gwei",
+     "ask": 0.019,
+     "fee": 0.01,
+     "token": "98781440823957607611119310151867652433846300646102154027323388160906374652595"
+    },
+    {
+     "label": "25 Gwei",
+     "ask": 0.018,
+     "fee": 0.01,
+     "token": "4948120852309116508091614170839376668966884700948989771484997808380844459394"
+    },
+    {
+     "label": "40 Gwei",
+     "ask": 0.007,
+     "fee": 0.01,
+     "token": "33175309972016000248263528387301108568617815485472844061570583804671647075556"
     }
    ],
    "kind": "intra-event",
-   "event_slug": "what-will-gpt-sol-output-token-price-hit-in-2026"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Pro Football: TreVeyon Henderson 2026-27 Regular Season Rushing Yards",
-   "n_legs": 5,
-   "gross": 0.538,
-   "fees": 0.0183898,
-   "net": 0.5196102,
-   "capital": 0.4803898,
-   "roi": 1.0816428658560195,
-   "url": "https://polymarket.com/event/treveyon-henderson-rushing-yards-2026-27",
-   "neg_risk": false,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "299.5+ rushing yards",
-     "ask": 0.292,
-     "fee": 0.05,
-     "token": "103832419711720865929370661834161035015114850629972807448746026378997438695156"
-    },
-    {
-     "label": "499.5+ rushing yards",
-     "ask": 0.072,
-     "fee": 0.05,
-     "token": "106584114034105929523213164869613186731228474533170668815297444235333760819808"
-    },
-    {
-     "label": "699.5+ rushing yards",
-     "ask": 0.046,
-     "fee": 0.05,
-     "token": "100461000244337886070960638455430236742797574363710136279036619141292510511887"
-    },
-    {
-     "label": "899.5+ rushing yards",
-     "ask": 0.038,
-     "fee": 0.05,
-     "token": "111401983708187405958262113698640024948349173044812136160011736351295315508309"
-    },
-    {
-     "label": "1,099.5+ rushing yards",
-     "ask": 0.014,
-     "fee": 0.05,
-     "token": "57443630485892922355359845380964762611644745758249409299097303589060024336152"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "treveyon-henderson-rushing-yards-2026-27"
+   "event_slug": "what-will-the-average-monthly-ethereum-gas-price-hit-before-2027"
   },
   {
    "venue": "polymarket",
    "event": "Who will Trump pardon before 2027?",
    "n_legs": 31,
-   "gross": 0.36,
-   "fees": 0.00613744,
-   "net": 0.35386256,
-   "capital": 0.6461374400000001,
-   "roi": 0.5476583434013667,
+   "gross": 0.44699999999999995,
+   "fees": 0.00534659,
+   "net": 0.44165340999999997,
+   "capital": 0.5583465900000001,
+   "roi": 0.7910022518450411,
    "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
    "neg_risk": false,
    "coverage": "31/31",
@@ -2246,7 +2198,7 @@
     },
     {
      "label": "Steve Bannon",
-     "ask": 0.031,
+     "ask": 0.029,
      "fee": 0.01,
      "token": "45280852200421703924405502712664717798347073835367209456512007465072983879058"
     },
@@ -2288,7 +2240,7 @@
     },
     {
      "label": "Young Thug",
-     "ask": 0.085,
+     "ask": 0.02,
      "fee": 0.01,
      "token": "104581597576139011386177902310104223406213651438550125086583470878579323994723"
     },
@@ -2366,7 +2318,7 @@
     },
     {
      "label": "Donald Brodie",
-     "ask": 0.038,
+     "ask": 0.015,
      "fee": 0.01,
      "token": "50447858928009009561418534945749121966643328538288158375192069123278565065877"
     },
@@ -2378,7 +2330,7 @@
     },
     {
      "label": "Keonne Rodriguez",
-     "ask": 0.04,
+     "ask": 0.043,
      "fee": 0.01,
      "token": "13351941411201917939675497543085003016933798838036374957804518207862927095696"
     },
@@ -2483,6 +2435,54 @@
    "event_slug": "KXBELGRADEMAYOR-28JUN30"
   },
   {
+   "venue": "polymarket",
+   "event": "How many coins launched in 2026 end the year in the top 100?",
+   "n_legs": 5,
+   "gross": 0.32199999999999995,
+   "fees": 0.00568714,
+   "net": 0.31631286,
+   "capital": 0.6836871400000001,
+   "roi": 0.46265732013037414,
+   "url": "https://polymarket.com/event/how-many-coins-launched-in-2026-end-the-year-in-the-top-100",
+   "neg_risk": false,
+   "coverage": "5/5",
+   "tier": 2,
+   "legs": [
+    {
+     "label": ">4",
+     "ask": 0.079,
+     "fee": 0.01,
+     "token": "106459243067430730107818261433965400409552932179716531685277042055109617959703"
+    },
+    {
+     "label": ">6",
+     "ask": 0.121,
+     "fee": 0.01,
+     "token": "53043904596062816104948150364173503494245705509008027735515755235396867238346"
+    },
+    {
+     "label": ">8",
+     "ask": 0.1,
+     "fee": 0.01,
+     "token": "63271703080288866973690300405121493220226991310963851141739839680676284016989"
+    },
+    {
+     "label": ">10",
+     "ask": 0.13,
+     "fee": 0.01,
+     "token": "110486377076262087907774954988222234826795036785584470386395866418600700954798"
+    },
+    {
+     "label": ">12",
+     "ask": 0.248,
+     "fee": 0.01,
+     "token": "85498321770476963365060947363609735048337630857953945488068007956346226568888"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "how-many-coins-launched-in-2026-end-the-year-in-the-top-100"
+  },
+  {
    "venue": "kalshi",
    "event": "Who will be the next COO of Goldman Sachs?",
    "n_legs": 5,
@@ -2532,115 +2532,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "Highest Grok score on Humanity\u2019s Last Exam in 2026?",
-   "n_legs": 6,
-   "gross": 0.30499999999999994,
-   "fees": 0.030064150000000005,
-   "net": 0.2749358499999999,
-   "capital": 0.72506415,
-   "roi": 0.37918831044122087,
-   "url": "https://polymarket.com/event/highest-grok-score-on-humanitys-last-exam-in-2026-20260723191502948",
-   "neg_risk": false,
-   "coverage": "6/6",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "45%+",
-     "ask": 0.096,
-     "fee": 0.05,
-     "token": "71970265423171613408428666644865836185052293713391876091332849893886357291521"
-    },
-    {
-     "label": "50%+",
-     "ask": 0.14,
-     "fee": 0.05,
-     "token": "93464525010862355481151663660248645089577262509978130149063117228627855678760"
-    },
-    {
-     "label": "55%+",
-     "ask": 0.12,
-     "fee": 0.05,
-     "token": "71753375926780946732248732570091389893959052154449628568357738182707915095375"
-    },
-    {
-     "label": "60%+",
-     "ask": 0.049,
-     "fee": 0.05,
-     "token": "10747191722215343765946163257330228393035500370564226916622123716043770871941"
-    },
-    {
-     "label": "65%+",
-     "ask": 0.09,
-     "fee": 0.05,
-     "token": "109307201969202480309436381913661002197649249598645780860931629881052805131904"
-    },
-    {
-     "label": "42%+",
-     "ask": 0.2,
-     "fee": 0.05,
-     "token": "65481537034521802825006306560538511475620829804710761662504847734234357713373"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "highest-grok-score-on-humanitys-last-exam-in-2026-20260723191502948"
-  },
-  {
-   "venue": "polymarket",
-   "event": "How many coins launched in 2026 end the year in the top 100?",
-   "n_legs": 5,
-   "gross": 0.20499999999999996,
-   "fees": 0.00648721,
-   "net": 0.19851278999999997,
-   "capital": 0.80148721,
-   "roi": 0.24768054626848002,
-   "url": "https://polymarket.com/event/how-many-coins-launched-in-2026-end-the-year-in-the-top-100",
-   "neg_risk": false,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": ">4",
-     "ask": 0.079,
-     "fee": 0.01,
-     "token": "106459243067430730107818261433965400409552932179716531685277042055109617959703"
-    },
-    {
-     "label": ">6",
-     "ask": 0.19,
-     "fee": 0.01,
-     "token": "53043904596062816104948150364173503494245705509008027735515755235396867238346"
-    },
-    {
-     "label": ">8",
-     "ask": 0.1,
-     "fee": 0.01,
-     "token": "63271703080288866973690300405121493220226991310963851141739839680676284016989"
-    },
-    {
-     "label": ">10",
-     "ask": 0.173,
-     "fee": 0.01,
-     "token": "110486377076262087907774954988222234826795036785584470386395866418600700954798"
-    },
-    {
-     "label": ">12",
-     "ask": 0.253,
-     "fee": 0.01,
-     "token": "85498321770476963365060947363609735048337630857953945488068007956346226568888"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "how-many-coins-launched-in-2026-end-the-year-in-the-top-100"
-  },
-  {
-   "venue": "polymarket",
    "event": "Pro Football: Matthew Stafford 2026-27 Regular Season Passing Touchdowns",
    "n_legs": 5,
-   "gross": 0.20499999999999996,
-   "fees": 0.026988750000000006,
-   "net": 0.17801124999999995,
-   "capital": 0.82198875,
-   "roi": 0.21656166218819897,
+   "gross": 0.28500000000000003,
+   "fees": 0.025808750000000005,
+   "net": 0.25919125000000004,
+   "capital": 0.74080875,
+   "roi": 0.3498760645038278,
    "url": "https://polymarket.com/event/matthew-stafford-passing-touchdowns-2026-27",
    "neg_risk": false,
    "coverage": "5/5",
@@ -2648,19 +2546,19 @@
    "legs": [
     {
      "label": "24.5+ passing TDs",
-     "ask": 0.45,
+     "ask": 0.39,
      "fee": 0.05,
      "token": "110071748633949149749187507503036979080261986379502686960468659628383440427077"
     },
     {
      "label": "27.5+ passing TDs",
-     "ask": 0.2,
+     "ask": 0.19,
      "fee": 0.05,
      "token": "42992227740269147689839275890138712960684521257655738224982558048735082120591"
     },
     {
      "label": "30.5+ passing TDs",
-     "ask": 0.11,
+     "ask": 0.1,
      "fee": 0.05,
      "token": "28523478327669093563097978010193357034784582703362707556587611347171623279788"
     },
@@ -2682,51 +2580,57 @@
   },
   {
    "venue": "polymarket",
-   "event": "Pro Football: Breece Hall 2026-27 Regular Season Rushing Touchdowns",
-   "n_legs": 5,
-   "gross": 0.18199999999999994,
-   "fees": 0.0260133,
-   "net": 0.15598669999999995,
-   "capital": 0.8440133000000001,
-   "roi": 0.1848154525527026,
-   "url": "https://polymarket.com/event/breece-hall-rushing-touchdowns-2026-27",
+   "event": "Highest Grok score on Humanity\u2019s Last Exam in 2026?",
+   "n_legs": 6,
+   "gross": 0.275,
+   "fees": 0.031035650000000005,
+   "net": 0.24396435000000002,
+   "capital": 0.75603565,
+   "roi": 0.32268894991922675,
+   "url": "https://polymarket.com/event/highest-grok-score-on-humanitys-last-exam-in-2026-20260723191502948",
    "neg_risk": false,
-   "coverage": "5/5",
+   "coverage": "6/6",
    "tier": 2,
    "legs": [
     {
-     "label": "1.5+ rushing TDs",
-     "ask": 0.52,
+     "label": "45%+",
+     "ask": 0.085,
      "fee": 0.05,
-     "token": "9664113033902511303719524285511031990700092280632879958779010473872570022868"
+     "token": "71970265423171613408428666644865836185052293713391876091332849893886357291521"
     },
     {
-     "label": "3.5+ rushing TDs",
-     "ask": 0.13,
+     "label": "50%+",
+     "ask": 0.14,
      "fee": 0.05,
-     "token": "75153151324269027719160202552967436135944345310839884179004808982453098112344"
+     "token": "93464525010862355481151663660248645089577262509978130149063117228627855678760"
     },
     {
-     "label": "5.5+ rushing TDs",
-     "ask": 0.08,
+     "label": "55%+",
+     "ask": 0.19,
      "fee": 0.05,
-     "token": "38193731341748948003097121334645069038932794475703335054563926021771470925494"
+     "token": "71753375926780946732248732570091389893959052154449628568357738182707915095375"
     },
     {
-     "label": "7.5+ rushing TDs",
-     "ask": 0.053,
+     "label": "60%+",
+     "ask": 0.049,
      "fee": 0.05,
-     "token": "16334429355341598977857155772612968136187746718316318640811634505932517283048"
+     "token": "10747191722215343765946163257330228393035500370564226916622123716043770871941"
     },
     {
-     "label": "9.5+ rushing TDs",
-     "ask": 0.035,
+     "label": "65%+",
+     "ask": 0.081,
      "fee": 0.05,
-     "token": "32885476538160001633307993948884509237920112002418928445758557210264578208843"
+     "token": "109307201969202480309436381913661002197649249598645780860931629881052805131904"
+    },
+    {
+     "label": "42%+",
+     "ask": 0.18,
+     "fee": 0.05,
+     "token": "65481537034521802825006306560538511475620829804710761662504847734234357713373"
     }
    ],
    "kind": "intra-event",
-   "event_slug": "breece-hall-rushing-touchdowns-2026-27"
+   "event_slug": "highest-grok-score-on-humanitys-last-exam-in-2026-20260723191502948"
   },
   {
    "venue": "polymarket",
@@ -2774,11 +2678,11 @@
    "venue": "kalshi",
    "event": "Who will be named as Xi Jinping's successor?",
    "n_legs": 16,
-   "gross": 0.24,
+   "gross": 0.237,
    "fees": 0.16,
-   "net": 0.07999999999999999,
-   "capital": 0.92,
-   "roi": 0.08695652173913042,
+   "net": 0.07699999999999999,
+   "capital": 0.923,
+   "roi": 0.08342361863488622,
    "url": "https://kalshi.com/events/KXXISUCCESSOR-45JAN01",
    "neg_risk": null,
    "coverage": "16/16",
@@ -2822,7 +2726,7 @@
     },
     {
      "label": "Li Ganjie",
-     "ask": 0.018,
+     "ask": 0.019,
      "fee": 0.07,
      "ticker": "KXXISUCCESSOR-45JAN01-LGAN"
     },
@@ -2834,7 +2738,7 @@
     },
     {
      "label": "Wang Huning",
-     "ask": 0.018,
+     "ask": 0.019,
      "fee": 0.07,
      "ticker": "KXXISUCCESSOR-45JAN01-WHUN"
     },
@@ -2846,7 +2750,7 @@
     },
     {
      "label": "Ma Xingrui",
-     "ask": 0.018,
+     "ask": 0.019,
      "fee": 0.07,
      "ticker": "KXXISUCCESSOR-45JAN01-MXIN"
     },
@@ -2888,11 +2792,11 @@
    "venue": "polymarket",
    "event": "Swiss National Bank Decision in September?",
    "n_legs": 5,
-   "gross": 0.06700000000000006,
-   "fees": 0.00499769,
-   "net": 0.06200231000000006,
-   "capital": 0.93799769,
-   "roi": 0.06610070649534336,
+   "gross": 0.08000000000000007,
+   "fees": 0.00498314,
+   "net": 0.07501686000000007,
+   "capital": 0.9249831399999999,
+   "roi": 0.08110078633433263,
    "url": "https://polymarket.com/event/swiss-national-bank-decision-in-september-2027",
    "neg_risk": true,
    "coverage": "5/5",
@@ -2900,7 +2804,7 @@
    "legs": [
     {
      "label": "50+ bps decrease",
-     "ask": 0.009,
+     "ask": 0.006,
      "fee": 0.01,
      "token": "964019135995668634506847557250748026553076814250815889648794068124667215872"
     },
@@ -2912,7 +2816,7 @@
     },
     {
      "label": "No Change",
-     "ask": 0.58,
+     "ask": 0.57,
      "fee": 0.01,
      "token": "964019135995668634506847557250748026553076814250815889648794068124667216384"
     },
@@ -2931,6 +2835,198 @@
    ],
    "kind": "intra-event",
    "event_slug": "swiss-national-bank-decision-in-september-2027"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Which countries will Clavicular visit in 2026?",
+   "n_legs": 12,
+   "gross": 0.08199999999999996,
+   "fees": 0.00809994,
+   "net": 0.07390005999999996,
+   "capital": 0.9260999400000001,
+   "roi": 0.07979706812204303,
+   "url": "https://polymarket.com/event/which-countries-will-clavicular-visit-in-2026-20260714153003043",
+   "neg_risk": false,
+   "coverage": "12/12",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "Thailand",
+     "ask": 0.13,
+     "fee": 0.01,
+     "token": "7870518860282741628725196835162613078489872565795568778576063971140781241105"
+    },
+    {
+     "label": "Philippines",
+     "ask": 0.014,
+     "fee": 0.01,
+     "token": "23854448926277414850387433402433663811954185957262232994126434779376469642279"
+    },
+    {
+     "label": "Colombia",
+     "ask": 0.031,
+     "fee": 0.01,
+     "token": "109937362152530014472813142066045200499464032134969161182156750177692750782313"
+    },
+    {
+     "label": "Brazil",
+     "ask": 0.096,
+     "fee": 0.01,
+     "token": "3387379135643367646937534416755635534879875172404279988631520258770269103041"
+    },
+    {
+     "label": "North Korea",
+     "ask": 0.005,
+     "fee": 0.01,
+     "token": "69600548852770590485365846172378882702038826215834795075052795312992719269891"
+    },
+    {
+     "label": "United Kingdom",
+     "ask": 0.03,
+     "fee": 0.01,
+     "token": "59773226881389166875649742067519465011527681950836995356906187393434750798526"
+    },
+    {
+     "label": "Japan",
+     "ask": 0.016,
+     "fee": 0.01,
+     "token": "85184968797853331234630087380690935870934232664467356105031568644132210006867"
+    },
+    {
+     "label": "Germany",
+     "ask": 0.19,
+     "fee": 0.01,
+     "token": "93226428754454570830777982295594145952215967399580801239420441680996562912404"
+    },
+    {
+     "label": "South Korea",
+     "ask": 0.089,
+     "fee": 0.01,
+     "token": "80691776104284025460651920252768276233674671943433811266384583013660299268155"
+    },
+    {
+     "label": "China",
+     "ask": 0.121,
+     "fee": 0.01,
+     "token": "68878498045818496090060416493454925415653276647267233478648542099520286886337"
+    },
+    {
+     "label": "Russia",
+     "ask": 0.069,
+     "fee": 0.01,
+     "token": "30363835642270149252071442742915471302792068686353107941741434096061391020542"
+    },
+    {
+     "label": "Iran",
+     "ask": 0.127,
+     "fee": 0.01,
+     "token": "75563042344050035569595305050673270650898697229444847263028040890852935687576"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "which-countries-will-clavicular-visit-in-2026-20260714153003043"
+  },
+  {
+   "venue": "polymarket",
+   "event": "How far below pre-Jensen-return low will NVDA close by March 31, 2027?",
+   "n_legs": 6,
+   "gross": 0.09999999999999998,
+   "fees": 0.03735,
+   "net": 0.06264999999999998,
+   "capital": 0.93735,
+   "roi": 0.06683736064436975,
+   "url": "https://polymarket.com/event/how-far-below-pre-jensen-return-low-will-nvda-close-by-march-31",
+   "neg_risk": false,
+   "coverage": "6/6",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "\u21935% ($119.25)",
+     "ask": 0.25,
+     "fee": 0.05,
+     "token": "809337240712522004793850979602753473453303676863231796255032451908172251136"
+    },
+    {
+     "label": "\u219310% ($112.98)",
+     "ask": 0.16,
+     "fee": 0.05,
+     "token": "520385102063248200893850229168942058043065987615632711968069769287799144448"
+    },
+    {
+     "label": "\u219315% ($106.70)",
+     "ask": 0.12,
+     "fee": 0.05,
+     "token": "829312585155129042692726804574389423084483861716980445107040011746099068928"
+    },
+    {
+     "label": "\u219320% ($100.42)",
+     "ask": 0.18,
+     "fee": 0.05,
+     "token": "670863886550165946204382251541724999966612348530360001882592061489567236096"
+    },
+    {
+     "label": "\u219325% ($94.15)",
+     "ask": 0.1,
+     "fee": 0.05,
+     "token": "622469546932102473624035627161328699316691448252090113473820804171117363200"
+    },
+    {
+     "label": "\u219330% ($87.87)",
+     "ask": 0.09,
+     "fee": 0.05,
+     "token": "468790483248558208316241134106442331731737141084964316989993559276602261504"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "how-far-below-pre-jensen-return-low-will-nvda-close-by-march-31"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Pro Football: Drake London 2026-27 Regular Season Receiving Touchdowns",
+   "n_legs": 5,
+   "gross": 0.08699999999999997,
+   "fees": 0.028591550000000004,
+   "net": 0.05840844999999996,
+   "capital": 0.94159155,
+   "roi": 0.06203162082327518,
+   "url": "https://polymarket.com/event/drake-london-receiving-touchdowns-2026-27",
+   "neg_risk": false,
+   "coverage": "5/5",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "3.5+ receiving TDs",
+     "ask": 0.54,
+     "fee": 0.05,
+     "token": "54172741590782245273234963047066234742160805904661984471286272465575100511255"
+    },
+    {
+     "label": "5.5+ receiving TDs",
+     "ask": 0.1,
+     "fee": 0.05,
+     "token": "52621772820765494702496981446964776978806294567207067639023541236588502570367"
+    },
+    {
+     "label": "7.5+ receiving TDs",
+     "ask": 0.045,
+     "fee": 0.05,
+     "token": "97135189878386088773472177359523018882046581234716335473924642216673196441831"
+    },
+    {
+     "label": "9.5+ receiving TDs",
+     "ask": 0.19,
+     "fee": 0.05,
+     "token": "95141018849751632374965259391785405594450136832123896925469190982924142824866"
+    },
+    {
+     "label": "11.5+ receiving TDs",
+     "ask": 0.038,
+     "fee": 0.05,
+     "token": "21812674892630266304628461599773712545355035659149221458819731821797401432031"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "drake-london-receiving-touchdowns-2026-27"
   },
   {
    "venue": "kalshi",
@@ -2964,93 +3060,51 @@
   },
   {
    "venue": "polymarket",
-   "event": "Pro Football: Jayden Daniels 2026-27 Regular Season Passing Touchdowns",
+   "event": "Pro Football: Breece Hall 2026-27 Regular Season Rushing Touchdowns",
    "n_legs": 5,
-   "gross": 0.050000000000000044,
-   "fees": 0.021938600000000003,
-   "net": 0.028061400000000042,
-   "capital": 0.9719386,
-   "roi": 0.028871576867098438,
-   "url": "https://polymarket.com/event/jayden-daniels-passing-touchdowns-2026-27",
+   "gross": 0.07399999999999995,
+   "fees": 0.030386500000000004,
+   "net": 0.04361349999999995,
+   "capital": 0.9563865,
+   "roi": 0.04560237937277445,
+   "url": "https://polymarket.com/event/breece-hall-rushing-touchdowns-2026-27",
    "neg_risk": false,
    "coverage": "5/5",
    "tier": 2,
    "legs": [
     {
-     "label": "15.5+ passing TDs",
-     "ask": 0.7,
+     "label": "1.5+ rushing TDs",
+     "ask": 0.52,
      "fee": 0.05,
-     "token": "82931297888173905977872880366600734454256764269698823002602341710038091546283"
+     "token": "9664113033902511303719524285511031990700092280632879958779010473872570022868"
     },
     {
-     "label": "18.5+ passing TDs",
-     "ask": 0.11,
+     "label": "3.5+ rushing TDs",
+     "ask": 0.14,
      "fee": 0.05,
-     "token": "66094377713188230304333878376200781686154118615369779833230710460504867316137"
+     "token": "75153151324269027719160202552967436135944345310839884179004808982453098112344"
     },
     {
-     "label": "21.5+ passing TDs",
-     "ask": 0.088,
+     "label": "5.5+ rushing TDs",
+     "ask": 0.129,
      "fee": 0.05,
-     "token": "114111291646390434228370036649676064915415999155325553105806990097836467263167"
+     "token": "38193731341748948003097121334645069038932794475703335054563926021771470925494"
     },
     {
-     "label": "24.5+ passing TDs",
-     "ask": 0.022,
+     "label": "7.5+ rushing TDs",
+     "ask": 0.102,
      "fee": 0.05,
-     "token": "70556986124169694962948140964005932755657914790816808939534164426033603376148"
+     "token": "16334429355341598977857155772612968136187746718316318640811634505932517283048"
     },
     {
-     "label": "27.5+ passing TDs",
-     "ask": 0.03,
+     "label": "9.5+ rushing TDs",
+     "ask": 0.035,
      "fee": 0.05,
-     "token": "78666962040196531295887416000307854314535149105364648471524913088481610295077"
+     "token": "32885476538160001633307993948884509237920112002418928445758557210264578208843"
     }
    ],
    "kind": "intra-event",
-   "event_slug": "jayden-daniels-passing-touchdowns-2026-27"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Raphael Warnock 2028 election exact outcome?",
-   "n_legs": 4,
-   "gross": 0.028000000000000025,
-   "fees": 0.0054468,
-   "net": 0.022553200000000023,
-   "capital": 0.9774468,
-   "roi": 0.023073583135164007,
-   "url": "https://polymarket.com/event/raphael-warnock-2028-election-exact-outcome",
-   "neg_risk": true,
-   "coverage": "4/4",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "Doesn't announce Dem run before 2028",
-     "ask": 0.38,
-     "fee": 0.01,
-     "token": "979220163182478889591402274105895001490712224637486378324257589050803748864"
-    },
-    {
-     "label": "Runs and loses Dem nomination",
-     "ask": 0.53,
-     "fee": 0.01,
-     "token": "979220163182478889591402274105895001490712224637486378324257589050803749120"
-    },
-    {
-     "label": "Wins Dem nomination and loses general",
-     "ask": 0.024,
-     "fee": 0.01,
-     "token": "979220163182478889591402274105895001490712224637486378324257589050803749376"
-    },
-    {
-     "label": "Wins presidency",
-     "ask": 0.038,
-     "fee": 0.01,
-     "token": "979220163182478889591402274105895001490712224637486378324257589050803749632"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "raphael-warnock-2028-election-exact-outcome"
+   "event_slug": "breece-hall-rushing-touchdowns-2026-27"
   },
   {
    "venue": "kalshi",
@@ -3111,6 +3165,54 @@
    ],
    "kind": "intra-event",
    "event_slug": "KXDEELRIP-40"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Pro Football: Jayden Daniels 2026-27 Regular Season Passing Touchdowns",
+   "n_legs": 5,
+   "gross": 0.040000000000000036,
+   "fees": 0.021733600000000002,
+   "net": 0.018266400000000033,
+   "capital": 0.9817336,
+   "roi": 0.018606269562333442,
+   "url": "https://polymarket.com/event/jayden-daniels-passing-touchdowns-2026-27",
+   "neg_risk": false,
+   "coverage": "5/5",
+   "tier": 2,
+   "legs": [
+    {
+     "label": "15.5+ passing TDs",
+     "ask": 0.71,
+     "fee": 0.05,
+     "token": "82931297888173905977872880366600734454256764269698823002602341710038091546283"
+    },
+    {
+     "label": "18.5+ passing TDs",
+     "ask": 0.11,
+     "fee": 0.05,
+     "token": "66094377713188230304333878376200781686154118615369779833230710460504867316137"
+    },
+    {
+     "label": "21.5+ passing TDs",
+     "ask": 0.088,
+     "fee": 0.05,
+     "token": "114111291646390434228370036649676064915415999155325553105806990097836467263167"
+    },
+    {
+     "label": "24.5+ passing TDs",
+     "ask": 0.022,
+     "fee": 0.05,
+     "token": "70556986124169694962948140964005932755657914790816808939534164426033603376148"
+    },
+    {
+     "label": "27.5+ passing TDs",
+     "ask": 0.03,
+     "fee": 0.05,
+     "token": "78666962040196531295887416000307854314535149105364648471524913088481610295077"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "jayden-daniels-passing-touchdowns-2026-27"
   },
   {
    "venue": "polymarket",
@@ -3308,11 +3410,11 @@
    "venue": "polymarket",
    "event": "USD x Iranian rials End of December?",
    "n_legs": 6,
-   "gross": 0.010000000000000009,
-   "fees": 0.0017605599999999998,
-   "net": 0.00823944000000001,
-   "capital": 0.99176056,
-   "roi": 0.008307892380798052,
+   "gross": 0.007000000000000006,
+   "fees": 0.0017901699999999998,
+   "net": 0.0052098300000000064,
+   "capital": 0.99479017,
+   "roi": 0.005237114476111084,
    "url": "https://polymarket.com/event/usd-x-iranian-rials-end-of-december",
    "neg_risk": true,
    "coverage": "6/6",
@@ -3326,7 +3428,7 @@
     },
     {
      "label": "2.0 - 2.5M",
-     "ask": 0.006,
+     "ask": 0.008,
      "fee": 0.01,
      "token": "63557449040254542330123724354063800968050104014367382887112204440662604773172"
     },
@@ -3350,7 +3452,7 @@
     },
     {
      "label": "4.0M+",
-     "ask": 0.005,
+     "ask": 0.006,
      "fee": 0.01,
      "token": "32552859477895868085291715691248245315129234570828849722632986368310027938765"
     }
@@ -3408,205 +3510,13 @@
   },
   {
    "venue": "polymarket",
-   "event": "How many Fed rate cuts in 2027?",
-   "n_legs": 13,
-   "gross": 0.010000000000000009,
-   "fees": 0.0067864,
-   "net": 0.003213600000000009,
-   "capital": 0.9967864,
-   "roi": 0.003223960519525557,
-   "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027",
-   "neg_risk": true,
-   "coverage": "13/13",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "0",
-     "ask": 0.47,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152278016"
-    },
-    {
-     "label": "1",
-     "ask": 0.25,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152278272"
-    },
-    {
-     "label": "2",
-     "ask": 0.146,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152278528"
-    },
-    {
-     "label": "3",
-     "ask": 0.08,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152278784"
-    },
-    {
-     "label": "4",
-     "ask": 0.007,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152279040"
-    },
-    {
-     "label": "5",
-     "ask": 0.004,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152279296"
-    },
-    {
-     "label": "6",
-     "ask": 0.004,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152279552"
-    },
-    {
-     "label": "7",
-     "ask": 0.003,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152279808"
-    },
-    {
-     "label": "8",
-     "ask": 0.005,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152280064"
-    },
-    {
-     "label": "9",
-     "ask": 0.004,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152280320"
-    },
-    {
-     "label": "10",
-     "ask": 0.004,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152280576"
-    },
-    {
-     "label": "11",
-     "ask": 0.004,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152280832"
-    },
-    {
-     "label": "12+",
-     "ask": 0.009,
-     "fee": 0.01,
-     "token": "1090668195765017598783640964513758995537765949283957928360974105854152281088"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "how-many-fed-rate-cuts-in-2027"
-  },
-  {
-   "venue": "polymarket",
-   "event": "\"Dune: Part Three\" 2nd Weekend Box Office?",
-   "n_legs": 5,
-   "gross": 0.0020000000000000018,
-   "fees": 0.0016747599999999997,
-   "net": 0.00032524000000000203,
-   "capital": 0.99967476,
-   "roi": 0.0003253458154730265,
-   "url": "https://polymarket.com/event/dune-part-three-2nd-weekend-box-office",
-   "neg_risk": false,
-   "coverage": "5/5",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "$35M+",
-     "ask": 0.91,
-     "fee": 0.01,
-     "token": "2181166962240784611868373647437972856395456217093684358181145346824155964160"
-    },
-    {
-     "label": "$40M+",
-     "ask": 0.032,
-     "fee": 0.01,
-     "token": "2181166962240784611868373647437972856395456217093684358181145346824155965440"
-    },
-    {
-     "label": "$45M+",
-     "ask": 0.034,
-     "fee": 0.01,
-     "token": "2181166962240784611868373647437972856395456217093684358181145346824155966720"
-    },
-    {
-     "label": "$50M+",
-     "ask": 0.012,
-     "fee": 0.01,
-     "token": "2181166962240784611868373647437972856395456217093684358181145346824155968000"
-    },
-    {
-     "label": "$55M+",
-     "ask": 0.01,
-     "fee": 0.01,
-     "token": "2181166962240784611868373647437972856395456217093684358181145346824155969280"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "dune-part-three-2nd-weekend-box-office"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Central Bank of Chile Decision in March?",
-   "n_legs": 5,
-   "gross": 0.0020000000000000018,
-   "fees": 0.00545588,
-   "net": -0.003455879999999998,
-   "capital": 1.00345588,
-   "roi": -0.003443978025222193,
-   "url": "https://polymarket.com/event/central-bank-of-chile-decision-in-march-2027",
-   "neg_risk": true,
-   "coverage": "5/5",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "50+ bps decrease",
-     "ask": 0.014,
-     "fee": 0.01,
-     "token": "16858139859594967779610873414318020547187779594471846752594628635383131620035"
-    },
-    {
-     "label": "25 bps decrease",
-     "ask": 0.03,
-     "fee": 0.01,
-     "token": "49434894625394763506808891396088209121173210488161626921523975765927644356820"
-    },
-    {
-     "label": "No Change",
-     "ask": 0.48,
-     "fee": 0.01,
-     "token": "22010684079937903875246379375909601823656495758564954264920326833191882829910"
-    },
-    {
-     "label": "25 bps increase",
-     "ask": 0.47,
-     "fee": 0.01,
-     "token": "9061500930753785354001483645955134800137183431048264443074582089913944469254"
-    },
-    {
-     "label": "50+ bps increase",
-     "ask": 0.004,
-     "fee": 0.01,
-     "token": "90223853511994451245506711641640356823950070255646930746240679261117892643616"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "central-bank-of-chile-decision-in-march-2027"
-  },
-  {
-   "venue": "polymarket",
    "event": "Gavin Newsom 2028 election exact outcome?",
    "n_legs": 4,
-   "gross": 0.006000000000000005,
-   "fees": 0.0270162,
-   "net": -0.021016199999999995,
-   "capital": 1.0210162,
-   "roi": -0.020583610720378377,
+   "gross": 0.026000000000000023,
+   "fees": 0.0268862,
+   "net": -0.0008861999999999759,
+   "capital": 1.0008862,
+   "roi": -0.0008854153449213065,
    "url": "https://polymarket.com/event/gavin-newsom-2028-election-exact-outcome",
    "neg_risk": true,
    "coverage": "4/4",
@@ -3614,13 +3524,13 @@
    "legs": [
     {
      "label": "Doesn't announce Dem run before 2028",
-     "ask": 0.27,
+     "ask": 0.26,
      "fee": 0.05,
      "token": "78949052180175158734636384955956035386670392641344777460154306361466130816459"
     },
     {
      "label": "Runs and loses Dem nomination",
-     "ask": 0.61,
+     "ask": 0.6,
      "fee": 0.05,
      "token": "84580727511660850071087365002102780232031973865145893173492752021047351076795"
     },
