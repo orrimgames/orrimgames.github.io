@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T00:25:34Z",
-  "ts": 1798849534.2836657,
-  "scan_seconds": 9.6,
+  "generated_at": "2027-01-02T00:30:36Z",
+  "ts": 1798849836.826881,
+  "scan_seconds": 9.3,
   "schema": 2,
-  "stats": "polymarket: 2100 events -> 318 binary + 1699 multi | kalshi: 5000 events -> 77 binary + 4712 mutual-excl multi",
+  "stats": "polymarket: 2100 events -> 314 binary + 1700 multi | kalshi: 5000 events -> 77 binary + 4712 mutual-excl multi",
   "fee_models": {
    "polymarket": "taker fee = rate*p*(1-p) per share, rate from market feeSchedule (0-0.07, geopolitics 0)",
    "kalshi": "taker fee = ceil(0.07*p*(1-p)*100)/100 per contract"
@@ -554,11 +554,11 @@
    "venue": "kalshi",
    "event": "Who will be the next COO of Goldman Sachs?",
    "n_legs": 5,
-   "gross": 0.36,
+   "gross": 0.37,
    "fees": 0.05,
-   "net": 0.31,
-   "capital": 0.6900000000000001,
-   "roi": 0.4492753623188405,
+   "net": 0.32,
+   "capital": 0.68,
+   "roi": 0.47058823529411764,
    "url": "https://kalshi.com/events/KXNEWROLEGS-30DEC",
    "neg_risk": null,
    "coverage": "5/5",
@@ -578,7 +578,7 @@
     },
     {
      "label": "Ashok Varadhan",
-     "ask": 0.14,
+     "ask": 0.13,
      "fee": 0.07,
      "ticker": "KXNEWROLEGS-30DEC-AVA"
     },
@@ -834,54 +834,6 @@
   },
   {
    "venue": "polymarket",
-   "event": "Swiss National Bank Decision in September?",
-   "n_legs": 5,
-   "gross": 0.04600000000000004,
-   "fees": 0.00508926,
-   "net": 0.04091074000000004,
-   "capital": 0.9590892599999999,
-   "roi": 0.042655821211051874,
-   "url": "https://polymarket.com/event/swiss-national-bank-decision-in-september-2027",
-   "neg_risk": true,
-   "coverage": "5/5",
-   "tier": 1,
-   "legs": [
-    {
-     "label": "50+ bps decrease",
-     "ask": 0.007,
-     "fee": 0.01,
-     "token": "964019135995668634506847557250748026553076814250815889648794068124667215872"
-    },
-    {
-     "label": "25 bps decrease",
-     "ask": 0.003,
-     "fee": 0.01,
-     "token": "964019135995668634506847557250748026553076814250815889648794068124667216128"
-    },
-    {
-     "label": "No Change",
-     "ask": 0.51,
-     "fee": 0.01,
-     "token": "964019135995668634506847557250748026553076814250815889648794068124667216384"
-    },
-    {
-     "label": "25 bps increase",
-     "ask": 0.43,
-     "fee": 0.01,
-     "token": "964019135995668634506847557250748026553076814250815889648794068124667216640"
-    },
-    {
-     "label": "50+ bps increase",
-     "ask": 0.004,
-     "fee": 0.01,
-     "token": "964019135995668634506847557250748026553076814250815889648794068124667216896"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "swiss-national-bank-decision-in-september-2027"
-  },
-  {
-   "venue": "polymarket",
    "event": "Bank of England Decision in April?",
    "n_legs": 5,
    "gross": 0.041000000000000036,
@@ -981,6 +933,54 @@
    ],
    "kind": "intra-event",
    "event_slug": "ship-traffic-through-the-suez-canal-week-of-december-28"
+  },
+  {
+   "venue": "polymarket",
+   "event": "Swiss National Bank Decision in September?",
+   "n_legs": 5,
+   "gross": 0.03600000000000003,
+   "fees": 0.00508626,
+   "net": 0.03091374000000003,
+   "capital": 0.96908626,
+   "roi": 0.031899884742974303,
+   "url": "https://polymarket.com/event/swiss-national-bank-decision-in-september-2027",
+   "neg_risk": true,
+   "coverage": "5/5",
+   "tier": 1,
+   "legs": [
+    {
+     "label": "50+ bps decrease",
+     "ask": 0.007,
+     "fee": 0.01,
+     "token": "964019135995668634506847557250748026553076814250815889648794068124667215872"
+    },
+    {
+     "label": "25 bps decrease",
+     "ask": 0.003,
+     "fee": 0.01,
+     "token": "964019135995668634506847557250748026553076814250815889648794068124667216128"
+    },
+    {
+     "label": "No Change",
+     "ask": 0.52,
+     "fee": 0.01,
+     "token": "964019135995668634506847557250748026553076814250815889648794068124667216384"
+    },
+    {
+     "label": "25 bps increase",
+     "ask": 0.43,
+     "fee": 0.01,
+     "token": "964019135995668634506847557250748026553076814250815889648794068124667216640"
+    },
+    {
+     "label": "50+ bps increase",
+     "ask": 0.004,
+     "fee": 0.01,
+     "token": "964019135995668634506847557250748026553076814250815889648794068124667216896"
+    }
+   ],
+   "kind": "intra-event",
+   "event_slug": "swiss-national-bank-decision-in-september-2027"
   },
   {
    "venue": "kalshi",
@@ -1161,48 +1161,6 @@
    ],
    "kind": "intra-event",
    "event_slug": "december-inflation-china-annual-2026"
-  },
-  {
-   "venue": "polymarket",
-   "event": "Next GPT Sol Model (6.3+): Text Arena Rank Debut?",
-   "n_legs": 4,
-   "gross": 0.02100000000000002,
-   "fees": 0.03270095,
-   "net": -0.01170094999999998,
-   "capital": 1.01170095,
-   "roi": -0.011565621244103784,
-   "url": "https://polymarket.com/event/next-gpt-sol-model-6pt3-text-arena-rank-debut-20261208",
-   "neg_risk": false,
-   "coverage": "4/4",
-   "tier": 2,
-   "legs": [
-    {
-     "label": "Top 1",
-     "ask": 0.109,
-     "fee": 0.05,
-     "token": "563323376496930770874772913011257384304446139494622355930349801328930193408"
-    },
-    {
-     "label": "Top 5",
-     "ask": 0.09,
-     "fee": 0.05,
-     "token": "769252379661963927849708340633038780067818099976485339433387916476041658368"
-    },
-    {
-     "label": "Top 10",
-     "ask": 0.37,
-     "fee": 0.05,
-     "token": "760160749830539529708449403003391001009839469136146927064534747165287776256"
-    },
-    {
-     "label": "Top 20",
-     "ask": 0.41,
-     "fee": 0.05,
-     "token": "546245427256326650554231695616713786040362647436280971055438990551478697984"
-    }
-   ],
-   "kind": "intra-event",
-   "event_slug": "next-gpt-sol-model-6pt3-text-arena-rank-debut-20261208"
   },
   {
    "venue": "polymarket",
